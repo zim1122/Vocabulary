@@ -53,6 +53,7 @@ export async function POST(req) {
     res.cookies.set(AUTH_COOKIE_NAME, token, {
       httpOnly: true,
       sameSite: "lax",
+      secure: Boolean(process.env.VERCEL),
       path: "/",
       maxAge: 60 * 60 * 24 * 30,
     });

@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import crypto from "node:crypto";
 import { connectMongoIfConfigured } from "./db.js";
@@ -21,8 +22,16 @@ import {
   ContentAudit,
 } from "../models/index.js";
 
+const IS_SERVERLESS = Boolean(
+  process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME || process.env.NETLIFY
+);
 const DB_DIR = path.join(process.cwd(), "data", "db");
-const RUNTIME_DIR = path.join(process.cwd(), "data", "runtime");
+const DB_OVERLAY_DIR = IS_SERVERLESS
+  ? path.join(os.tmpdir(), "bd-vocab-platform", "db-overlay")
+  : DB_DIR;
+const RUNTIME_DIR = IS_SERVERLESS
+  ? path.join(os.tmpdir(), "bd-vocab-platform", "runtime")
+  : path.join(process.cwd(), "data", "runtime");
 
 // Static DB cache (invalidated when admin edits static files)
 let staticCache = null;
@@ -38,23 +47,37 @@ function readJsonSafe(filePath, fallback) {
 
 function writeJsonAtomic(filePath, data) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
-  const tmpPath = `${filePath}.${process.pid}.${Date.now()}.tmp`;
+  const tmpPath = `${filePath}.${process.pid}.${Date.now()}.${crypto.randomBytes(4).toString("hex")}.tmp`;
   fs.writeFileSync(tmpPath, JSON.stringify(data, null, 2), "utf8");
   fs.renameSync(tmpPath, filePath);
+}
+
+function readStaticDbFile(basePath, filename, fallback) {
+  if (IS_SERVERLESS) {
+    const overlayPath = path.join(DB_OVERLAY_DIR, filename);
+    if (fs.existsSync(overlayPath)) {
+      return readJsonSafe(overlayPath, fallback);
+    }
+  }
+  return readJsonSafe(basePath, fallback);
 }
 
 function loadStaticDb() {
   if (staticCache) return staticCache;
   staticCache = {
-    books: readJsonSafe(path.join(DB_DIR, "books.json"), []),
-    chapters: readJsonSafe(path.join(DB_DIR, "chapters.json"), []),
-    vocabulary: readJsonSafe(path.join(DB_DIR, "vocabulary.json"), []),
-    batches: readJsonSafe(path.join(DB_DIR, "batches.json"), []),
-    examinations: readJsonSafe(path.join(DB_DIR, "examinations.json"), []),
-    questions: readJsonSafe(path.join(DB_DIR, "questions.json"), []),
-    previousYearQuestions: readJsonSafe(path.join(DB_DIR, "previousYearQuestions.json"), []),
-    sources: readJsonSafe(path.join(DB_DIR, "sources.json"), []),
-    contentAudit: readJsonSafe(path.join(DB_DIR, "contentAudit.json"), []),
+    books: readStaticDbFile(path.join(DB_DIR, "books.json"), "books.json", []),
+    chapters: readStaticDbFile(path.join(DB_DIR, "chapters.json"), "chapters.json", []),
+    vocabulary: readStaticDbFile(path.join(DB_DIR, "vocabulary.json"), "vocabulary.json", []),
+    batches: readStaticDbFile(path.join(DB_DIR, "batches.json"), "batches.json", []),
+    examinations: readStaticDbFile(path.join(DB_DIR, "examinations.json"), "examinations.json", []),
+    questions: readStaticDbFile(path.join(DB_DIR, "questions.json"), "questions.json", []),
+    previousYearQuestions: readStaticDbFile(
+      path.join(DB_DIR, "previousYearQuestions.json"),
+      "previousYearQuestions.json",
+      []
+    ),
+    sources: readStaticDbFile(path.join(DB_DIR, "sources.json"), "sources.json", []),
+    contentAudit: readStaticDbFile(path.join(DB_DIR, "contentAudit.json"), "contentAudit.json", []),
   };
   return staticCache;
 }
@@ -256,7 +279,7 @@ export async function createBookRecord(bookPayload) {
   }
   const db = loadStaticDb();
   db.books.push(bookPayload);
-  writeJsonAtomic(path.join(DB_DIR, "books.json"), db.books);
+  writeJsonAtomic(path.join(DB_OVERLAY_DIR, "books.json"), db.books);
   invalidateStaticCache();
   return bookPayload;
 }
@@ -1386,7 +1409,7 @@ export async function updatePageAudit(pdfPage, updates, actor = "admin", auditId
     ...updates,
     auditTrail: [...(db.contentAudit[idx].auditTrail || []), trailEntry],
   };
-  writeJsonAtomic(path.join(DB_DIR, "contentAudit.json"), db.contentAudit);
+  writeJsonAtomic(path.join(DB_OVERLAY_DIR, "contentAudit.json"), db.contentAudit);
   invalidateStaticCache();
   return db.contentAudit[idx];
 }
@@ -1437,7 +1460,7 @@ export async function adminUpdateVocab(contentId, updates, actor = "admin") {
     enrichment: { ...existing.enrichment, ...(updates.enrichment || {}) },
   };
   db.vocabulary[idx] = mergedDoc;
-  writeJsonAtomic(path.join(DB_DIR, "vocabulary.json"), db.vocabulary);
+  writeJsonAtomic(path.join(DB_OVERLAY_DIR, "vocabulary.json"), db.vocabulary);
 
   if (existing.originalContent?.pdfPage) {
     const aIdx = db.contentAudit.findIndex((a) => a.pdfPage === existing.originalContent.pdfPage);
@@ -1452,7 +1475,7 @@ export async function adminUpdateVocab(contentId, updates, actor = "admin") {
           details: `Edited ${mergedDoc.headword} (OCR/meaning correction)`,
         },
       ];
-      writeJsonAtomic(path.join(DB_DIR, "contentAudit.json"), db.contentAudit);
+      writeJsonAtomic(path.join(DB_OVERLAY_DIR, "contentAudit.json"), db.contentAudit);
     }
   }
   invalidateStaticCache();
@@ -1538,7 +1561,7 @@ export async function adminBulkImportVocab(items = [], actor = "admin") {
   }
 
   if (!await connectMongoIfConfigured()) {
-    writeJsonAtomic(path.join(DB_DIR, "vocabulary.json"), db.vocabulary);
+    writeJsonAtomic(path.join(DB_OVERLAY_DIR, "vocabulary.json"), db.vocabulary);
     invalidateStaticCache();
   }
 
@@ -1565,7 +1588,7 @@ export async function adminCreateOrUpdatePyq(payload) {
   const idx = db.previousYearQuestions.findIndex((p) => p.pyqId === pyqId);
   if (idx >= 0) db.previousYearQuestions[idx] = { ...db.previousYearQuestions[idx], ...doc };
   else db.previousYearQuestions.unshift(doc);
-  writeJsonAtomic(path.join(DB_DIR, "previousYearQuestions.json"), db.previousYearQuestions);
+  writeJsonAtomic(path.join(DB_OVERLAY_DIR, "previousYearQuestions.json"), db.previousYearQuestions);
   invalidateStaticCache();
   return doc;
 }
@@ -1586,7 +1609,7 @@ export async function createSource(sourcePayload) {
   }
   const db = loadStaticDb();
   db.sources.push(doc);
-  writeJsonAtomic(path.join(DB_DIR, "sources.json"), db.sources);
+  writeJsonAtomic(path.join(DB_OVERLAY_DIR, "sources.json"), db.sources);
   invalidateStaticCache();
   return doc;
 }

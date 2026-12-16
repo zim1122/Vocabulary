@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import crypto from "node:crypto";
 import { NextResponse } from "next/server";
@@ -23,7 +24,12 @@ export async function POST(req) {
     }
 
     const buffer = Buffer.from(await file.arrayBuffer());
-    const uploadsDir = path.join(process.cwd(), "uploads");
+    const isServerless = Boolean(
+      process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME || process.env.NETLIFY
+    );
+    const uploadsDir = isServerless
+      ? path.join(os.tmpdir(), "bd-vocab-platform", "uploads")
+      : path.join(process.cwd(), "uploads");
     fs.mkdirSync(uploadsDir, { recursive: true });
     const safeName = `${Date.now()}-${file.name.replace(/[^a-zA-Z0-9._-]/g, "_")}`;
     const destPath = path.join(uploadsDir, safeName);

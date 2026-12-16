@@ -6,6 +6,7 @@ export async function POST() {
   res.cookies.set(AUTH_COOKIE_NAME, "", {
     httpOnly: true,
     sameSite: "lax",
+    secure: Boolean(process.env.VERCEL),
     path: "/",
     maxAge: 0,
   });
