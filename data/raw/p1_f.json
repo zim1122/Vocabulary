@@ -1,0 +1,4264 @@
+{
+  "batch": "p1_f",
+  "part": 1,
+  "pdfPages": [23, 24, 25, 26, 27],
+  "bookPages": ["i-42", "i-43", "i-44", "i-45", "i-46", "i-47", "i-48", "49", "50", "51"],
+  "sections": [
+    {
+      "sectionNumber": "1.145",
+      "pdfPage": 23,
+      "bookPage": "i-42",
+      "side": "L",
+      "originalHeading": "Southeast Bank Ltd. (TO) – 2016",
+      "normalizedExamName": "Southeast Bank Ltd. Trainee Officer (TO) - 2016",
+      "organization": "Southeast Bank Ltd.",
+      "position": "Trainee Officer (TO)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Fidelity – আনুগত্য; বিশ্বস্ততা । Loyalty – আনুগত্য; বিশ্বস্ততা ।",
+          "entries": [
+            {
+              "word": "Fidelity",
+              "meaning": "আনুগত্য; বিশ্বস্ততা",
+              "column": "single",
+              "rawEntry": "Fidelity – আনুগত্য; বিশ্বস্ততা ।"
+            },
+            {
+              "word": "Loyalty",
+              "meaning": "আনুগত্য; বিশ্বস্ততা",
+              "column": "single",
+              "rawEntry": "Loyalty – আনুগত্য; বিশ্বস্ততা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Ingenious – উদ্ভাবনকুশল; বিচক্ষণ । Inane – অসার; নিঃসার; বোকা; অর্থহীন ।",
+          "entries": [
+            {
+              "word": "Ingenious",
+              "meaning": "উদ্ভাবনকুশল; বিচক্ষণ",
+              "column": "single",
+              "rawEntry": "Ingenious – উদ্ভাবনকুশল; বিচক্ষণ ।"
+            },
+            {
+              "word": "Inane",
+              "meaning": "অসার; নিঃসার; বোকা; অর্থহীন",
+              "column": "single",
+              "rawEntry": "Inane – অসার; নিঃসার; বোকা; অর্থহীন ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Reptile – সরীসৃপ । Lizard – টিকটিকি ।",
+          "entries": [
+            {
+              "word": "Reptile",
+              "meaning": "সরীসৃপ",
+              "column": "single",
+              "rawEntry": "Reptile – সরীসৃপ ।"
+            },
+            {
+              "word": "Lizard",
+              "meaning": "টিকটিকি",
+              "column": "single",
+              "rawEntry": "Lizard – টিকটিকি ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Alligator – কুমির । Daisy – এক ধরনের ফুল বিশেষ ।",
+          "entries": [
+            {
+              "word": "Alligator",
+              "meaning": "কুমির",
+              "column": "single",
+              "rawEntry": "Alligator – কুমির ।"
+            },
+            {
+              "word": "Daisy",
+              "meaning": "এক ধরনের ফুল বিশেষ",
+              "column": "single",
+              "rawEntry": "Daisy – এক ধরনের ফুল বিশেষ ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.146",
+      "pdfPage": 23,
+      "bookPage": "i-42",
+      "side": "L",
+      "originalHeading": "Standard Bank Ltd. Officer (TAO) – 2016",
+      "normalizedExamName": "Standard Bank Ltd. Officer (TAO) - 2016",
+      "organization": "Standard Bank Ltd.",
+      "position": "Officer (TAO)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Lucid – স্বচ্ছ; স্পষ্ট; সহজবোধ্য । Embroil – কথা কাটাকাটি করা; ঝগড়ায় জড়িয়ে পড়া ।",
+          "entries": [
+            {
+              "word": "Lucid",
+              "meaning": "স্বচ্ছ; স্পষ্ট; সহজবোধ্য",
+              "column": "single",
+              "rawEntry": "Lucid – স্বচ্ছ; স্পষ্ট; সহজবোধ্য ।"
+            },
+            {
+              "word": "Embroil",
+              "meaning": "কথা কাটাকাটি করা; ঝগড়ায় জড়িয়ে পড়া",
+              "column": "single",
+              "rawEntry": "Embroil – কথা কাটাকাটি করা; ঝগড়ায় জড়িয়ে পড়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Enigmatic – বিভ্রান্তিকর; হেঁয়ালিমূলক । Unambiguous – দ্ব্যর্থহীন; সুস্পষ্ট ।",
+          "entries": [
+            {
+              "word": "Enigmatic",
+              "meaning": "বিভ্রান্তিকর; হেঁয়ালিমূলক",
+              "column": "single",
+              "rawEntry": "Enigmatic – বিভ্রান্তিকর; হেঁয়ালিমূলক ।"
+            },
+            {
+              "word": "Unambiguous",
+              "meaning": "দ্ব্যর্থহীন; সুস্পষ্ট",
+              "column": "single",
+              "rawEntry": "Unambiguous – দ্ব্যর্থহীন; সুস্পষ্ট ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Aloofness – উদাসীনতা; পৃথক; আলাদা । Exaggeration – অতিরঞ্জন । Concern – উদ্বিগ্ন; চিন্তিত ।",
+          "entries": [
+            {
+              "word": "Aloofness",
+              "meaning": "উদাসীনতা; পৃথক; আলাদা",
+              "column": "single",
+              "rawEntry": "Aloofness – উদাসীনতা; পৃথক; আলাদা ।"
+            },
+            {
+              "word": "Exaggeration",
+              "meaning": "অতিরঞ্জন",
+              "column": "single",
+              "rawEntry": "Exaggeration – অতিরঞ্জন ।"
+            },
+            {
+              "word": "Concern",
+              "meaning": "উদ্বিগ্ন; চিন্তিত",
+              "column": "single",
+              "rawEntry": "Concern – উদ্বিগ্ন; চিন্তিত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Concatenate – শ্রেণীবদ্ধ করা; সংগ্রন্থন; নিজের করা । Derail – লাইনচ্যুত হওয়া; পথ পরিবর্তন করা ।",
+          "entries": [
+            {
+              "word": "Concatenate",
+              "meaning": "শ্রেণীবদ্ধ করা; সংগ্রন্থন; নিজের করা",
+              "column": "single",
+              "rawEntry": "Concatenate – শ্রেণীবদ্ধ করা; সংগ্রন্থন; নিজের করা ।",
+              "editorialNote": "Book prints 'নিজের করা' (likely misprint for 'নিবদ্ধ করা' or 'সংযুক্ত করা')."
+            },
+            {
+              "word": "Derail",
+              "meaning": "লাইনচ্যুত হওয়া; পথ পরিবর্তন করা",
+              "column": "single",
+              "rawEntry": "Derail – লাইনচ্যুত হওয়া; পথ পরিবর্তন করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Vantage – এমন এক জায়গা যেখান থেকে কোন কাজ করতে সুবিধা হয় । Indefensible – অমার্জনীয় ।",
+          "entries": [
+            {
+              "word": "Vantage",
+              "meaning": "এমন এক জায়গা যেখান থেকে কোন কাজ করতে সুবিধা হয়",
+              "column": "single",
+              "rawEntry": "Vantage – এমন এক জায়গা যেখান থেকে কোন কাজ করতে সুবিধা হয় ।"
+            },
+            {
+              "word": "Indefensible",
+              "meaning": "অমার্জনীয়",
+              "column": "single",
+              "rawEntry": "Indefensible – অমার্জনীয় ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Pragmatic – বাস্তববাদী । Impartial – নিরপেক্ষ ।",
+          "entries": [
+            {
+              "word": "Pragmatic",
+              "meaning": "বাস্তববাদী",
+              "column": "single",
+              "rawEntry": "Pragmatic – বাস্তববাদী ।"
+            },
+            {
+              "word": "Impartial",
+              "meaning": "নিরপেক্ষ",
+              "column": "single",
+              "rawEntry": "Impartial – নিরপেক্ষ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Bibliography – কোন লেখকের বইয়ের তালিকা । Epitaph – সমাধিলিপি; কবরে যে লেখা থাকে ।",
+          "entries": [
+            {
+              "word": "Bibliography",
+              "meaning": "কোন লেখকের বইয়ের তালিকা",
+              "column": "single",
+              "rawEntry": "Bibliography – কোন লেখকের বইয়ের তালিকা ।"
+            },
+            {
+              "word": "Epitaph",
+              "meaning": "সমাধিলিপি; কবরে যে লেখা থাকে",
+              "column": "single",
+              "rawEntry": "Epitaph – সমাধিলিপি; কবরে যে লেখা থাকে ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Autonomous – স্বায়ত্তশাসন । Amorphous – আকারহীন; নিরাকার ।",
+          "entries": [
+            {
+              "word": "Autonomous",
+              "meaning": "স্বায়ত্তশাসন",
+              "column": "single",
+              "rawEntry": "Autonomous – স্বায়ত্তশাসন ।"
+            },
+            {
+              "word": "Amorphous",
+              "meaning": "আকারহীন; নিরাকার",
+              "column": "single",
+              "rawEntry": "Amorphous – আকারহীন; নিরাকার ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.147",
+      "pdfPage": 23,
+      "bookPage": "i-42",
+      "side": "L",
+      "originalHeading": "Standard Bank Ltd. (TAO) Cash – 2016",
+      "normalizedExamName": "Standard Bank Ltd. Trainee Assistant Officer (TAO) Cash - 2016",
+      "organization": "Standard Bank Ltd.",
+      "position": "Trainee Assistant Officer (TAO) Cash",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Voluble – দ্রুতভাষী; গড় গড় করে কথা বলে । Loquacious – বাচাল; বাকপটু; গাল গল্পকারী ।",
+          "entries": [
+            {
+              "word": "Voluble",
+              "meaning": "দ্রুতভাষী; গড় গড় করে কথা বলে",
+              "column": "single",
+              "rawEntry": "Voluble – দ্রুতভাষী; গড় গড় করে কথা বলে ।"
+            },
+            {
+              "word": "Loquacious",
+              "meaning": "বাচাল; বাকপটু; গাল গল্পকারী",
+              "column": "single",
+              "rawEntry": "Loquacious – বাচাল; বাকপটু; গাল গল্পকারী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Wanton – লম্পট; অসচ্চরিত্র । Unchaste – অসংযমী; অপবিত্র ।",
+          "entries": [
+            {
+              "word": "Wanton",
+              "meaning": "লম্পট; অসচ্চরিত্র",
+              "column": "single",
+              "rawEntry": "Wanton – লম্পট; অসচ্চরিত্র ।"
+            },
+            {
+              "word": "Unchaste",
+              "meaning": "অসংযমী; অপবিত্র",
+              "column": "single",
+              "rawEntry": "Unchaste – অসংযমী; অপবিত্র ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Warranty – কর্তৃত্ব; গ্যারান্টি; বদলে দেবার প্রতিজ্ঞা ।",
+          "entries": [
+            {
+              "word": "Warranty",
+              "meaning": "কর্তৃত্ব; গ্যারান্টি; বদলে দেবার প্রতিজ্ঞা",
+              "column": "single",
+              "rawEntry": "Warranty – কর্তৃত্ব; গ্যারান্টি; বদলে দেবার প্রতিজ্ঞা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Welter – গড়াগড়ি খাওয়া; বিশৃঙ্খলা; বিক্ষোভ । Tumult – শোরগোল; কোলাহল; দাঙ্গা; বিক্ষোভ ।",
+          "entries": [
+            {
+              "word": "Welter",
+              "meaning": "গড়াগড়ি খাওয়া; বিশৃঙ্খলা; বিক্ষোভ",
+              "column": "single",
+              "rawEntry": "Welter – গড়াগড়ি খাওয়া; বিশৃঙ্খলা; বিক্ষোভ ।"
+            },
+            {
+              "word": "Tumult",
+              "meaning": "শোরগোল; কোলাহল; দাঙ্গা; বিক্ষোভ",
+              "column": "single",
+              "rawEntry": "Tumult – শোরগোল; কোলাহল; দাঙ্গা; বিক্ষোভ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Zealot – একগুঁয়ে; একরোখা; গোঁড়া; অন্ধ সমর্থক । Fanatic – গোঁড়া ব্যক্তি; যুক্তিহীনভাবে উৎসাহ ।",
+          "entries": [
+            {
+              "word": "Zealot",
+              "meaning": "একগুঁয়ে; একরোখা; গোঁড়া; অন্ধ সমর্থক",
+              "column": "single",
+              "rawEntry": "Zealot – একগুঁয়ে; একরোখা; গোঁড়া; অন্ধ সমর্থক ।"
+            },
+            {
+              "word": "Fanatic",
+              "meaning": "গোঁড়া ব্যক্তি; যুক্তিহীনভাবে উৎসাহ",
+              "column": "single",
+              "rawEntry": "Fanatic – গোঁড়া ব্যক্তি; যুক্তিহীনভাবে উৎসাহ ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.148",
+      "pdfPage": 23,
+      "bookPage": "i-42",
+      "side": "L",
+      "originalHeading": "Janata Bank Ltd. Senior Officer (IT) – 2016",
+      "normalizedExamName": "Janata Bank Ltd. Senior Officer (IT) - 2016",
+      "organization": "Janata Bank Ltd.",
+      "position": "Senior Officer (IT)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Apology to – কারো কাছে ক্ষমা চাওয়া । Apology for – কোন কারণে ক্ষমা চাওয়া ।",
+          "entries": [
+            {
+              "word": "Apology to",
+              "meaning": "কারো কাছে ক্ষমা চাওয়া",
+              "column": "single",
+              "rawEntry": "Apology to – কারো কাছে ক্ষমা চাওয়া ।"
+            },
+            {
+              "word": "Apology for",
+              "meaning": "কোন কারণে ক্ষমা চাওয়া",
+              "column": "single",
+              "rawEntry": "Apology for – কোন কারণে ক্ষমা চাওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Inquiry into – কোন বিষয়ের তদন্ত করা । Pouring over – কোন কিছু সতর্কতার সাথে বারবার পড়া ।",
+          "entries": [
+            {
+              "word": "Inquiry into",
+              "meaning": "কোন বিষয়ের তদন্ত করা",
+              "column": "single",
+              "rawEntry": "Inquiry into – কোন বিষয়ের তদন্ত করা ।"
+            },
+            {
+              "word": "Pouring over",
+              "meaning": "কোন কিছু সতর্কতার সাথে বারবার পড়া",
+              "column": "single",
+              "rawEntry": "Pouring over – কোন কিছু সতর্কতার সাথে বারবার পড়া ।",
+              "editorialNote": "Book prints 'Pouring over' (variant/misprint for 'Poring over')."
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Lie down for a while – কিছুক্ষণের জন্য বিশ্রাম নেওয়া ।",
+          "entries": [
+            {
+              "word": "Lie down for a while",
+              "meaning": "কিছুক্ষণের জন্য বিশ্রাম নেওয়া",
+              "column": "single",
+              "rawEntry": "Lie down for a while – কিছুক্ষণের জন্য বিশ্রাম নেওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Raise – বাড়ানো; তোলা; উত্থাপন করা; গড়ে তোলা; লালন-পালন করা ।",
+          "entries": [
+            {
+              "word": "Raise",
+              "meaning": "বাড়ানো; তোলা; উত্থাপন করা; গড়ে তোলা; লালন-পালন করা",
+              "column": "single",
+              "rawEntry": "Raise – বাড়ানো; তোলা; উত্থাপন করা; গড়ে তোলা; লালন-পালন করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Rise of insurgent – জঙ্গিবাদের উত্থান । Rise – ওঠা; বৃদ্ধি পাওয়া ।",
+          "entries": [
+            {
+              "word": "Rise of insurgent",
+              "meaning": "জঙ্গিবাদের উত্থান",
+              "column": "single",
+              "rawEntry": "Rise of insurgent – জঙ্গিবাদের উত্থান ।"
+            },
+            {
+              "word": "Rise",
+              "meaning": "ওঠা; বৃদ্ধি পাওয়া",
+              "column": "single",
+              "rawEntry": "Rise – ওঠা; বৃদ্ধি পাওয়া ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.149",
+      "pdfPage": 23,
+      "bookPage": "i-43",
+      "side": "R",
+      "originalHeading": "Sonali Bank Ltd. Assistant Programmer – 2016",
+      "normalizedExamName": "Sonali Bank Ltd. Assistant Programmer - 2016",
+      "organization": "Sonali Bank Ltd.",
+      "position": "Assistant Programmer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "View through – কোনো কিছুর ভেতর দিয়ে দেখা ।",
+          "entries": [
+            {
+              "word": "View through",
+              "meaning": "কোনো কিছুর ভেতর দিয়ে দেখা",
+              "column": "single",
+              "rawEntry": "View through – কোনো কিছুর ভেতর দিয়ে দেখা ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.150",
+      "pdfPage": 23,
+      "bookPage": "i-43",
+      "side": "R",
+      "originalHeading": "Sonali Bank Ltd. Sub-Assistant Engineer (Architect) – 2016",
+      "normalizedExamName": "Sonali Bank Ltd. Sub-Assistant Engineer (Architect) - 2016",
+      "organization": "Sonali Bank Ltd.",
+      "position": "Sub-Assistant Engineer (Architect)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Convince of – বুঝানো; উপলব্ধি করানো । Doubt in – সন্দেহ, অনিশ্চিত ।",
+          "entries": [
+            {
+              "word": "Convince of",
+              "meaning": "বুঝানো; উপলব্ধি করানো",
+              "column": "single",
+              "rawEntry": "Convince of – বুঝানো; উপলব্ধি করানো ।"
+            },
+            {
+              "word": "Doubt in",
+              "meaning": "সন্দেহ, অনিশ্চিত",
+              "column": "single",
+              "rawEntry": "Doubt in – সন্দেহ, অনিশ্চিত ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.151",
+      "pdfPage": 23,
+      "bookPage": "i-43",
+      "side": "R",
+      "originalHeading": "Bangladesh Krishi Bank Ltd. (IT) – 2016",
+      "normalizedExamName": "Bangladesh Krishi Bank Ltd. (IT) - 2016",
+      "organization": "Bangladesh Krishi Bank Ltd.",
+      "position": "IT",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Categorical – নিঃশর্ত; চরম; বিশদ; স্পষ্ট । Preponderance – অধিকতর গুরুত্বপূর্ণ; ভারবাহী ।",
+          "entries": [
+            {
+              "word": "Categorical",
+              "meaning": "নিঃশর্ত; চরম; বিশদ; স্পষ্ট",
+              "column": "single",
+              "rawEntry": "Categorical – নিঃশর্ত; চরম; বিশদ; স্পষ্ট ।"
+            },
+            {
+              "word": "Preponderance",
+              "meaning": "অধিকতর গুরুত্বপূর্ণ; ভারবাহী",
+              "column": "single",
+              "rawEntry": "Preponderance – অধিকতর গুরুত্বপূর্ণ; ভারবাহী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Come with – কারো সাথে আসা । Solve through – কোন কিছুর মাধ্যমে সমাধান করা ।",
+          "entries": [
+            {
+              "word": "Come with",
+              "meaning": "কারো সাথে আসা",
+              "column": "single",
+              "rawEntry": "Come with – কারো সাথে আসা ।"
+            },
+            {
+              "word": "Solve through",
+              "meaning": "কোন কিছুর মাধ্যমে সমাধান করা",
+              "column": "single",
+              "rawEntry": "Solve through – কোন কিছুর মাধ্যমে সমাধান করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Sought after – বহুল প্রত্যাশিত । Absolve – (পাপ; দোষ ইত্যাদি থেকে) মুক্ত করা । Pardon – ক্ষমা; মার্জনা ।",
+          "entries": [
+            {
+              "word": "Sought after",
+              "meaning": "বহুল প্রত্যাশিত",
+              "column": "single",
+              "rawEntry": "Sought after – বহুল প্রত্যাশিত ।"
+            },
+            {
+              "word": "Absolve",
+              "meaning": "(পাপ; দোষ ইত্যাদি থেকে) মুক্ত করা",
+              "column": "single",
+              "rawEntry": "Absolve – (পাপ; দোষ ইত্যাদি থেকে) মুক্ত করা ।"
+            },
+            {
+              "word": "Pardon",
+              "meaning": "ক্ষমা; মার্জনা",
+              "column": "single",
+              "rawEntry": "Pardon – ক্ষমা; মার্জনা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Cohort – (একত্রে অবস্থিত ব্যক্তিদের) দল । Group – দল; গোষ্ঠী; উপদল ।",
+          "entries": [
+            {
+              "word": "Cohort",
+              "meaning": "(একত্রে অবস্থিত ব্যক্তিদের) দল",
+              "column": "single",
+              "rawEntry": "Cohort – (একত্রে অবস্থিত ব্যক্তিদের) দল ।"
+            },
+            {
+              "word": "Group",
+              "meaning": "দল; গোষ্ঠী; উপদল",
+              "column": "single",
+              "rawEntry": "Group – দল; গোষ্ঠী; উপদল ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Encumber – পথরোধ করা, ব্যাহত করা । Hinder – বাধা দেয়া; ব্যাহত করা; বিঘ্নিত করা ।",
+          "entries": [
+            {
+              "word": "Encumber",
+              "meaning": "পথরোধ করা, ব্যাহত করা",
+              "column": "single",
+              "rawEntry": "Encumber – পথরোধ করা, ব্যাহত করা ।"
+            },
+            {
+              "word": "Hinder",
+              "meaning": "বাধা দেয়া; ব্যাহত করা; বিঘ্নিত করা",
+              "column": "single",
+              "rawEntry": "Hinder – বাধা দেয়া; ব্যাহত করা; বিঘ্নিত করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Bemuse – হতবুদ্ধি করা বা হওয়া । Captivate – সম্মোহিত করা; মুগ্ধ করা ।",
+          "entries": [
+            {
+              "word": "Bemuse",
+              "meaning": "হতবুদ্ধি করা বা হওয়া",
+              "column": "single",
+              "rawEntry": "Bemuse – হতবুদ্ধি করা বা হওয়া ।"
+            },
+            {
+              "word": "Captivate",
+              "meaning": "সম্মোহিত করা; মুগ্ধ করা",
+              "column": "single",
+              "rawEntry": "Captivate – সম্মোহিত করা; মুগ্ধ করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Ephemeral – ক্ষণস্থায়ী; স্বল্পজীবী । Temporary – ক্ষণস্থায়ী; অস্থায়ী; সাময়িক ।",
+          "entries": [
+            {
+              "word": "Ephemeral",
+              "meaning": "ক্ষণস্থায়ী; স্বল্পজীবী",
+              "column": "single",
+              "rawEntry": "Ephemeral – ক্ষণস্থায়ী; স্বল্পজীবী ।"
+            },
+            {
+              "word": "Temporary",
+              "meaning": "ক্ষণস্থায়ী; অস্থায়ী; সাময়িক",
+              "column": "single",
+              "rawEntry": "Temporary – ক্ষণস্থায়ী; অস্থায়ী; সাময়িক ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.152",
+      "pdfPage": 23,
+      "bookPage": "i-43",
+      "side": "R",
+      "originalHeading": "Bangladesh Bank. Assistant Director (General Side) – 2016",
+      "normalizedExamName": "Bangladesh Bank Assistant Director (General Side) - 2016",
+      "organization": "Bangladesh Bank",
+      "position": "Assistant Director (General Side)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Melee = Brawl – ঝগড়া; বিবাদ; দ্বন্দ্ব । Limpid = Transparent – স্বচ্ছ, নির্মল ইত্যাদি ।",
+          "entries": [
+            {
+              "word": "Melee",
+              "synonyms": ["Brawl"],
+              "meaning": "ঝগড়া; বিবাদ; দ্বন্দ্ব",
+              "column": "single",
+              "rawEntry": "Melee = Brawl – ঝগড়া; বিবাদ; দ্বন্দ্ব ।",
+              "relation": "synonym_pair"
+            },
+            {
+              "word": "Brawl",
+              "synonyms": ["Melee"],
+              "meaning": "ঝগড়া; বিবাদ; দ্বন্দ্ব",
+              "column": "single",
+              "rawEntry": "Melee = Brawl – ঝগড়া; বিবাদ; দ্বন্দ্ব ।",
+              "relation": "synonym_pair"
+            },
+            {
+              "word": "Limpid",
+              "synonyms": ["Transparent"],
+              "meaning": "স্বচ্ছ, নির্মল ইত্যাদি",
+              "column": "single",
+              "rawEntry": "Limpid = Transparent – স্বচ্ছ, নির্মল ইত্যাদি ।",
+              "relation": "synonym_pair"
+            },
+            {
+              "word": "Transparent",
+              "synonyms": ["Limpid"],
+              "meaning": "স্বচ্ছ, নির্মল ইত্যাদি",
+              "column": "single",
+              "rawEntry": "Limpid = Transparent – স্বচ্ছ, নির্মল ইত্যাদি ।",
+              "relation": "synonym_pair"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Obtuse – ভোঁতা; বোকা; স্থূল । Blunt – ভোঁতা ।",
+          "entries": [
+            {
+              "word": "Obtuse",
+              "meaning": "ভোঁতা; বোকা; স্থূল",
+              "column": "single",
+              "rawEntry": "Obtuse – ভোঁতা; বোকা; স্থূল ।"
+            },
+            {
+              "word": "Blunt",
+              "meaning": "ভোঁতা",
+              "column": "single",
+              "rawEntry": "Blunt – ভোঁতা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Mystical – দুর্বোধ্য; অস্পষ্ট; রহস্যময় । Spiritually symbolic – আধ্যাত্মিক সংকেত ।",
+          "entries": [
+            {
+              "word": "Mystical",
+              "meaning": "দুর্বোধ্য; অস্পষ্ট; রহস্যময়",
+              "column": "single",
+              "rawEntry": "Mystical – দুর্বোধ্য; অস্পষ্ট; রহস্যময় ।"
+            },
+            {
+              "word": "Spiritually symbolic",
+              "meaning": "আধ্যাত্মিক সংকেত",
+              "column": "single",
+              "rawEntry": "Spiritually symbolic – আধ্যাত্মিক সংকেত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Ostentation – জাঁকজমক; দম্ভ ।",
+          "entries": [
+            {
+              "word": "Ostentation",
+              "meaning": "জাঁকজমক; দম্ভ",
+              "column": "single",
+              "rawEntry": "Ostentation – জাঁকজমক; দম্ভ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Showy – চটকদার; জমকালো । Indigent – দারিদ্র্য ।",
+          "entries": [
+            {
+              "word": "Showy",
+              "meaning": "চটকদার; জমকালো",
+              "column": "single",
+              "rawEntry": "Showy – চটকদার; জমকালো ।"
+            },
+            {
+              "word": "Indigent",
+              "meaning": "দারিদ্র্য",
+              "column": "single",
+              "rawEntry": "Indigent – দারিদ্র্য ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Spoil – গোল্লায় যাওয়া বা বখে যাওয়া; নষ্ট হওয়া ।",
+          "entries": [
+            {
+              "word": "Spoil",
+              "meaning": "গোল্লায় যাওয়া বা বখে যাওয়া; নষ্ট হওয়া",
+              "column": "single",
+              "rawEntry": "Spoil – গোল্লায় যাওয়া বা বখে যাওয়া; নষ্ট হওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Blemish – কলঙ্ক; ত্রুটি; দোষ; খুঁত ।",
+          "entries": [
+            {
+              "word": "Blemish",
+              "meaning": "কলঙ্ক; ত্রুটি; দোষ; খুঁত",
+              "column": "single",
+              "rawEntry": "Blemish – কলঙ্ক; ত্রুটি; দোষ; খুঁত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Avarice – লোভ; লালসা; স্পৃহা; কৃপণতা ।",
+          "entries": [
+            {
+              "word": "Avarice",
+              "meaning": "লোভ; লালসা; স্পৃহা; কৃপণতা",
+              "column": "single",
+              "rawEntry": "Avarice – লোভ; লালসা; স্পৃহা; কৃপণতা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "rawText": "Generosity – বদান্যতা; মহত্ত্ব । Inert – জড়; নিষ্ক্রিয়; মন্থর; অলস; স্থির ।",
+          "entries": [
+            {
+              "word": "Generosity",
+              "meaning": "বদান্যতা; মহত্ত্ব",
+              "column": "single",
+              "rawEntry": "Generosity – বদান্যতা; মহত্ত্ব ।"
+            },
+            {
+              "word": "Inert",
+              "meaning": "জড়; নিষ্ক্রিয়; মন্থর; অলস; স্থির",
+              "column": "single",
+              "rawEntry": "Inert – জড়; নিষ্ক্রিয়; মন্থর; অলস; স্থির ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "rawText": "Tender – কোমল; নরম, পেশ করা, দাখিল করা ।",
+          "entries": [
+            {
+              "word": "Tender",
+              "meaning": "কোমল; নরম, পেশ করা, দাখিল করা",
+              "column": "single",
+              "rawEntry": "Tender – কোমল; নরম, পেশ করা, দাখিল করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 11,
+          "rawText": "Hardened – শক্ত বা মজবুত করা ।",
+          "entries": [
+            {
+              "word": "Hardened",
+              "meaning": "শক্ত বা মজবুত করা",
+              "column": "single",
+              "rawEntry": "Hardened – শক্ত বা মজবুত করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 12,
+          "rawText": "Cannibal – রাক্ষস; নরমাংসভোজী । Ancient – প্রাচীন ।",
+          "entries": [
+            {
+              "word": "Cannibal",
+              "meaning": "রাক্ষস; নরমাংসভোজী",
+              "column": "single",
+              "rawEntry": "Cannibal – রাক্ষস; নরমাংসভোজী ।"
+            },
+            {
+              "word": "Ancient",
+              "meaning": "প্রাচীন",
+              "column": "single",
+              "rawEntry": "Ancient – প্রাচীন ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.153",
+      "pdfPage": 24,
+      "bookPage": "i-44",
+      "side": "L",
+      "originalHeading": "Bangladesh Development Bank Ltd. Officer (Cash) – 2016",
+      "normalizedExamName": "Bangladesh Development Bank Ltd. Officer (Cash) - 2016",
+      "organization": "Bangladesh Development Bank Ltd.",
+      "position": "Officer (Cash)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Reprimand – কঠোরভাবে তিরস্কার করা ।",
+          "entries": [
+            {
+              "word": "Reprimand",
+              "meaning": "কঠোরভাবে তিরস্কার করা",
+              "column": "single",
+              "rawEntry": "Reprimand – কঠোরভাবে তিরস্কার করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Repent of – অনুশোচনা করা বা হওয়া; অনুতপ্ত হওয়া ।",
+          "entries": [
+            {
+              "word": "Repent of",
+              "meaning": "অনুশোচনা করা বা হওয়া; অনুতপ্ত হওয়া",
+              "column": "single",
+              "rawEntry": "Repent of – অনুশোচনা করা বা হওয়া; অনুতপ্ত হওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Out and out – সম্পূর্ণ; পুরোপুরি; পুরাদস্তুর ।",
+          "entries": [
+            {
+              "word": "Out and out",
+              "meaning": "সম্পূর্ণ; পুরোপুরি; পুরাদস্তুর",
+              "column": "single",
+              "rawEntry": "Out and out – সম্পূর্ণ; পুরোপুরি; পুরাদস্তুর ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Goad – তাড়না বা তাগিদ দেয়া; প্রেরণা দেওয়া ।",
+          "entries": [
+            {
+              "word": "Goad",
+              "meaning": "তাড়না বা তাগিদ দেয়া; প্রেরণা দেওয়া",
+              "column": "single",
+              "rawEntry": "Goad – তাড়না বা তাগিদ দেয়া; প্রেরণা দেওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Raconteur – হাসিখুশি; আমুদে; গল্পকথক ।",
+          "entries": [
+            {
+              "word": "Raconteur",
+              "meaning": "হাসিখুশি; আমুদে; গল্পকথক",
+              "column": "single",
+              "rawEntry": "Raconteur – হাসিখুশি; আমুদে; গল্পকথক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Inimical – প্রতিকূল; বৈরী; ক্ষতিকর; শত্রুতাপূর্ণ ।",
+          "entries": [
+            {
+              "word": "Inimical",
+              "meaning": "প্রতিকূল; বৈরী; ক্ষতিকর; শত্রুতাপূর্ণ",
+              "column": "single",
+              "rawEntry": "Inimical – প্রতিকূল; বৈরী; ক্ষতিকর; শত্রুতাপূর্ণ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Committee – কমিটি; সমিতি; কর্মীদল ।",
+          "entries": [
+            {
+              "word": "Committee",
+              "meaning": "কমিটি; সমিতি; কর্মীদল",
+              "column": "single",
+              "rawEntry": "Committee – কমিটি; সমিতি; কর্মীদল ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Be in hot water – মুশকিলে পড়া ।",
+          "entries": [
+            {
+              "word": "Be in hot water",
+              "meaning": "মুশকিলে পড়া",
+              "column": "single",
+              "rawEntry": "Be in hot water – মুশকিলে পড়া ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.154",
+      "pdfPage": 24,
+      "bookPage": "i-44",
+      "side": "L",
+      "originalHeading": "Sonali Bank Ltd. Sub-Assistant Engineer (Civil) – 2016",
+      "normalizedExamName": "Sonali Bank Ltd. Sub-Assistant Engineer (Civil) - 2016",
+      "organization": "Sonali Bank Ltd.",
+      "position": "Sub-Assistant Engineer (Civil)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Credential – প্রশংসাপত্র; পরিচয়-পত্র ।",
+          "entries": [
+            {
+              "word": "Credential",
+              "meaning": "প্রশংসাপত্র; পরিচয়-পত্র",
+              "column": "single",
+              "rawEntry": "Credential – প্রশংসাপত্র; পরিচয়-পত্র ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Capable – যোগ্য; সমর্থ; উপযুক্ত; দক্ষ; সক্ষম ।",
+          "entries": [
+            {
+              "word": "Capable",
+              "meaning": "যোগ্য; সমর্থ; উপযুক্ত; দক্ষ; সক্ষম",
+              "column": "single",
+              "rawEntry": "Capable – যোগ্য; সমর্থ; উপযুক্ত; দক্ষ; সক্ষম ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Carry on – চালিয়ে যাওয়া; অব্যাহত রাখা ।",
+          "entries": [
+            {
+              "word": "Carry on",
+              "meaning": "চালিয়ে যাওয়া; অব্যাহত রাখা",
+              "column": "single",
+              "rawEntry": "Carry on – চালিয়ে যাওয়া; অব্যাহত রাখা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Discover – আবিষ্কার করা; আবরণমুক্ত করা ।",
+          "entries": [
+            {
+              "word": "Discover",
+              "meaning": "আবিষ্কার করা; আবরণমুক্ত করা",
+              "column": "single",
+              "rawEntry": "Discover – আবিষ্কার করা; আবরণমুক্ত করা ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.155",
+      "pdfPage": 24,
+      "bookPage": "i-44",
+      "side": "L",
+      "originalHeading": "Islami Bank Bangladesh Ltd. Field Officer (RDS) – 2016",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Field Officer (RDS) - 2016",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Field Officer (RDS)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Tiny – ক্ষুদ্র, অল্প । Out of out = Thoroughly – পুরোপুরি ।",
+          "entries": [
+            {
+              "word": "Tiny",
+              "meaning": "ক্ষুদ্র, অল্প",
+              "column": "single",
+              "rawEntry": "Tiny – ক্ষুদ্র, অল্প ।"
+            },
+            {
+              "word": "Out of out",
+              "synonyms": ["Thoroughly"],
+              "meaning": "পুরোপুরি",
+              "column": "single",
+              "rawEntry": "Out of out = Thoroughly – পুরোপুরি ।",
+              "relation": "synonym_pair",
+              "editorialNote": "Book prints 'Out of out' (likely misprint for 'Out and out')."
+            },
+            {
+              "word": "Thoroughly",
+              "synonyms": ["Out of out"],
+              "meaning": "পুরোপুরি",
+              "column": "single",
+              "rawEntry": "Out of out = Thoroughly – পুরোপুরি ।",
+              "relation": "synonym_pair"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.156",
+      "pdfPage": 24,
+      "bookPage": "i-44",
+      "side": "L",
+      "originalHeading": "Islami Bank Bangladesh Ltd. Messenger-Cum-Guard – 2016",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Messenger-Cum-Guard - 2016",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Messenger-Cum-Guard",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "In spite of – সত্ত্বেও । Die by – কোন কিছুর দ্বারা মারা যাওয়া ।",
+          "entries": [
+            {
+              "word": "In spite of",
+              "meaning": "সত্ত্বেও",
+              "column": "single",
+              "rawEntry": "In spite of – সত্ত্বেও ।"
+            },
+            {
+              "word": "Die by",
+              "meaning": "কোন কিছুর দ্বারা মারা যাওয়া",
+              "column": "single",
+              "rawEntry": "Die by – কোন কিছুর দ্বারা মারা যাওয়া ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.157",
+      "pdfPage": 24,
+      "bookPage": "i-44",
+      "side": "L",
+      "originalHeading": "Pubali Bank Ltd. Junior Officer (Cash) – 2016",
+      "normalizedExamName": "Pubali Bank Ltd. Junior Officer (Cash) - 2016",
+      "organization": "Pubali Bank Ltd.",
+      "position": "Junior Officer (Cash)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Favourite – প্রিয় ।",
+          "entries": [
+            {
+              "word": "Favourite",
+              "meaning": "প্রিয়",
+              "column": "single",
+              "rawEntry": "Favourite – প্রিয় ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Suggest – প্রস্তাব করা; ইঙ্গিত দেওয়া; সংকেত দেওয়া ।",
+          "entries": [
+            {
+              "word": "Suggest",
+              "meaning": "প্রস্তাব করা; ইঙ্গিত দেওয়া; সংকেত দেওয়া",
+              "column": "single",
+              "rawEntry": "Suggest – প্রস্তাব করা; ইঙ্গিত দেওয়া; সংকেত দেওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Strategy – পরিচালনা দক্ষতা; রণকৌশল ।",
+          "entries": [
+            {
+              "word": "Strategy",
+              "meaning": "পরিচালনা দক্ষতা; রণকৌশল",
+              "column": "single",
+              "rawEntry": "Strategy – পরিচালনা দক্ষতা; রণকৌশল ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Bad for – অসুস্থ; পীড়িত । Depart from – প্রস্থান করা; চলে যাওয়া ।",
+          "entries": [
+            {
+              "word": "Bad for",
+              "meaning": "অসুস্থ; পীড়িত",
+              "column": "single",
+              "rawEntry": "Bad for – অসুস্থ; পীড়িত ।"
+            },
+            {
+              "word": "Depart from",
+              "meaning": "প্রস্থান করা; চলে যাওয়া",
+              "column": "single",
+              "rawEntry": "Depart from – প্রস্থান করা; চলে যাওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Amenable – বাধ্য; অনুগত । Unwilling – অনিচ্ছুক ।",
+          "entries": [
+            {
+              "word": "Amenable",
+              "meaning": "বাধ্য; অনুগত",
+              "column": "single",
+              "rawEntry": "Amenable – বাধ্য; অনুগত ।"
+            },
+            {
+              "word": "Unwilling",
+              "meaning": "অনিচ্ছুক",
+              "column": "single",
+              "rawEntry": "Unwilling – অনিচ্ছুক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Domain – রাজ্য; এলাকা বা ক্ষেত্র ।",
+          "entries": [
+            {
+              "word": "Domain",
+              "meaning": "রাজ্য; এলাকা বা ক্ষেত্র",
+              "column": "single",
+              "rawEntry": "Domain – রাজ্য; এলাকা বা ক্ষেত্র ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.158",
+      "pdfPage": 24,
+      "bookPage": "i-45",
+      "side": "R",
+      "originalHeading": "Bangladesh Commarce Bank Ltd. Assistant Officer (General) – 2016",
+      "normalizedExamName": "Bangladesh Commerce Bank Ltd. Assistant Officer (General) - 2016",
+      "organization": "Bangladesh Commerce Bank Ltd.",
+      "position": "Assistant Officer (General)",
+      "year": 2016,
+      "editorialNote": "Original heading prints 'Commarce' instead of 'Commerce'.",
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Guarantee – জামানত; জামিন হওয়া; অঙ্গীকার পত্র । Leisure – অবকাশ; অবসর ।",
+          "entries": [
+            {
+              "word": "Guarantee",
+              "meaning": "জামানত; জামিন হওয়া; অঙ্গীকার পত্র",
+              "column": "single",
+              "rawEntry": "Guarantee – জামানত; জামিন হওয়া; অঙ্গীকার পত্র ।"
+            },
+            {
+              "word": "Leisure",
+              "meaning": "অবকাশ; অবসর",
+              "column": "single",
+              "rawEntry": "Leisure – অবকাশ; অবসর ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Irresistible – অপ্রতিরোধ্য; দুর্নিবার; অপ্রতিহত; যাকে নিষেধ করা যায় না ।",
+          "entries": [
+            {
+              "word": "Irresistible",
+              "meaning": "অপ্রতিরোধ্য; দুর্নিবার; অপ্রতিহত; যাকে নিষেধ করা যায় না",
+              "column": "single",
+              "rawEntry": "Irresistible – অপ্রতিরোধ্য; দুর্নিবার; অপ্রতিহত; যাকে নিষেধ করা যায় না ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Hanker after – কিছুর জন্য অত্যন্ত লোভ পোষণ করা । | Appeared to be – প্রতীয়মান হয়েছিল ।",
+          "entries": [
+            {
+              "word": "Hanker after",
+              "meaning": "কিছুর জন্য অত্যন্ত লোভ পোষণ করা",
+              "column": "left",
+              "rawEntry": "Hanker after – কিছুর জন্য অত্যন্ত লোভ পোষণ করা ।"
+            },
+            {
+              "word": "Appeared to be",
+              "meaning": "প্রতীয়মান হয়েছিল",
+              "column": "right",
+              "rawEntry": "Appeared to be – প্রতীয়মান হয়েছিল ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Cursory – তড়িঘড়ি করা বা দায়সারা গোছের কাজ । | Envy – হিংসা করা ।",
+          "entries": [
+            {
+              "word": "Cursory",
+              "meaning": "তড়িঘড়ি করা বা দায়সারা গোছের কাজ",
+              "column": "left",
+              "rawEntry": "Cursory – তড়িঘড়ি করা বা দায়সারা গোছের কাজ ।"
+            },
+            {
+              "word": "Envy",
+              "meaning": "হিংসা করা",
+              "column": "right",
+              "rawEntry": "Envy – হিংসা করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Cynical – নৈরাশ্যবাদী আচরণসম্পন্ন । | Sarcastic – শ্লেষপূর্ণ; শ্লেষাত্মক; তীব্র ব্যঙ্গপূর্ণ ।",
+          "entries": [
+            {
+              "word": "Cynical",
+              "meaning": "নৈরাশ্যবাদী আচরণসম্পন্ন",
+              "column": "left",
+              "rawEntry": "Cynical – নৈরাশ্যবাদী আচরণসম্পন্ন ।"
+            },
+            {
+              "word": "Sarcastic",
+              "meaning": "শ্লেষপূর্ণ; শ্লেষাত্মক; তীব্র ব্যঙ্গপূর্ণ",
+              "column": "right",
+              "rawEntry": "Sarcastic – শ্লেষপূর্ণ; শ্লেষাত্মক; তীব্র ব্যঙ্গপূর্ণ ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.159",
+      "pdfPage": 24,
+      "bookPage": "i-45",
+      "side": "R",
+      "originalHeading": "EXIM Bank Ltd. Trainee Officer – 2016",
+      "normalizedExamName": "EXIM Bank Ltd. Trainee Officer - 2016",
+      "organization": "EXIM Bank Ltd.",
+      "position": "Trainee Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Downward – নিম্নগামী । | Rush – বেপরোয়াভাবে সামনের দিকে যাওয়া ।",
+          "entries": [
+            {
+              "word": "Downward",
+              "meaning": "নিম্নগামী",
+              "column": "left",
+              "rawEntry": "Downward – নিম্নগামী ।"
+            },
+            {
+              "word": "Rush",
+              "meaning": "বেপরোয়াভাবে সামনের দিকে যাওয়া",
+              "column": "right",
+              "rawEntry": "Rush – বেপরোয়াভাবে সামনের দিকে যাওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Gregarious – মিশুক । Terror – ত্রাস; সন্ত্রাস । | Jovial – সদানন্দ; আমুদে ।",
+          "entries": [
+            {
+              "word": "Gregarious",
+              "meaning": "মিশুক",
+              "column": "left",
+              "rawEntry": "Gregarious – মিশুক ।"
+            },
+            {
+              "word": "Terror",
+              "meaning": "ত্রাস; সন্ত্রাস",
+              "column": "left",
+              "rawEntry": "Terror – ত্রাস; সন্ত্রাস ।"
+            },
+            {
+              "word": "Jovial",
+              "meaning": "সদানন্দ; আমুদে",
+              "column": "right",
+              "rawEntry": "Jovial – সদানন্দ; আমুদে ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Soliloquy – নিজের সাথে কথা বলা । | Plaintiff – বাদী; ফরিয়াদী ।",
+          "entries": [
+            {
+              "word": "Soliloquy",
+              "meaning": "নিজের সাথে কথা বলা",
+              "column": "left",
+              "rawEntry": "Soliloquy – নিজের সাথে কথা বলা ।"
+            },
+            {
+              "word": "Plaintiff",
+              "meaning": "বাদী; ফরিয়াদী",
+              "column": "right",
+              "rawEntry": "Plaintiff – বাদী; ফরিয়াদী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Defendant – প্রতিবাদী; বাদী । | Ernest – খুবই Sincere বা দয়ালু ধরনের লোক; আন্তরিক ।",
+          "entries": [
+            {
+              "word": "Defendant",
+              "meaning": "প্রতিবাদী; বাদী",
+              "column": "left",
+              "rawEntry": "Defendant – প্রতিবাদী; বাদী ।"
+            },
+            {
+              "word": "Ernest",
+              "meaning": "খুবই Sincere বা দয়ালু ধরনের লোক; আন্তরিক",
+              "column": "right",
+              "rawEntry": "Ernest – খুবই Sincere বা দয়ালু ধরনের লোক; আন্তরিক ।",
+              "editorialNote": "Book prints 'Ernest' (variant/misprint for 'Earnest')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.160",
+      "pdfPage": 24,
+      "bookPage": "i-45",
+      "side": "R",
+      "originalHeading": "EXIM Bank Ltd. Trainee Officer (Cash) – 2016",
+      "normalizedExamName": "EXIM Bank Ltd. Trainee Officer (Cash) - 2016",
+      "organization": "EXIM Bank Ltd.",
+      "position": "Trainee Officer (Cash)",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Inhibit – বাধাগ্রস্ত করা । | Hamper – বাধা দান করা ।",
+          "entries": [
+            {
+              "word": "Inhibit",
+              "meaning": "বাধাগ্রস্ত করা",
+              "column": "left",
+              "rawEntry": "Inhibit – বাধাগ্রস্ত করা ।"
+            },
+            {
+              "word": "Hamper",
+              "meaning": "বাধা দান করা",
+              "column": "right",
+              "rawEntry": "Hamper – বাধা দান করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Annul – আইন, চুক্তি ইত্যাদি বাতিল হওয়া । | Exotic – বিদেশী । Lucid – স্পষ্ট ।",
+          "entries": [
+            {
+              "word": "Annul",
+              "meaning": "আইন, চুক্তি ইত্যাদি বাতিল হওয়া",
+              "column": "left",
+              "rawEntry": "Annul – আইন, চুক্তি ইত্যাদি বাতিল হওয়া ।"
+            },
+            {
+              "word": "Exotic",
+              "meaning": "বিদেশী",
+              "column": "right",
+              "rawEntry": "Exotic – বিদেশী ।"
+            },
+            {
+              "word": "Lucid",
+              "meaning": "স্পষ্ট",
+              "column": "right",
+              "rawEntry": "Lucid – স্পষ্ট ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Spurious – মেকি; জাল । | Make out – বুঝতে পারা ।",
+          "entries": [
+            {
+              "word": "Spurious",
+              "meaning": "মেকি; জাল",
+              "column": "left",
+              "rawEntry": "Spurious – মেকি; জাল ।"
+            },
+            {
+              "word": "Make out",
+              "meaning": "বুঝতে পারা",
+              "column": "right",
+              "rawEntry": "Make out – বুঝতে পারা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Run out – ফুরিয়ে যাওয়া; শেষ হওয়া । | Animosity – শত্রুতা ।",
+          "entries": [
+            {
+              "word": "Run out",
+              "meaning": "ফুরিয়ে যাওয়া; শেষ হওয়া",
+              "column": "left",
+              "rawEntry": "Run out – ফুরিয়ে যাওয়া; শেষ হওয়া ।"
+            },
+            {
+              "word": "Animosity",
+              "meaning": "শত্রুতা",
+              "column": "right",
+              "rawEntry": "Animosity – শত্রুতা ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.161",
+      "pdfPage": 24,
+      "bookPage": "i-45",
+      "side": "R",
+      "originalHeading": "Dutch-Bangla Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "Dutch-Bangla Bank Ltd. Probationary Officer - 2016",
+      "organization": "Dutch-Bangla Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Retreat – প্রত্যাহার করা; ফিরে যাওয়া; পিছিয়ে আসা । Inborn – সহজাত ।",
+          "entries": [
+            {
+              "word": "Retreat",
+              "meaning": "প্রত্যাহার করা; ফিরে যাওয়া; পিছিয়ে আসা",
+              "column": "single",
+              "rawEntry": "Retreat – প্রত্যাহার করা; ফিরে যাওয়া; পিছিয়ে আসা ।"
+            },
+            {
+              "word": "Inborn",
+              "meaning": "সহজাত",
+              "column": "single",
+              "rawEntry": "Inborn – সহজাত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Outline – আকার বা সীমানা চিহ্নিতকারী রেখা; রূপরেখা । Aristocratic – অভিজাত; আভিজাত্যপূর্ণ ।",
+          "entries": [
+            {
+              "word": "Outline",
+              "meaning": "আকার বা সীমানা চিহ্নিতকারী রেখা; রূপরেখা",
+              "column": "single",
+              "rawEntry": "Outline – আকার বা সীমানা চিহ্নিতকারী রেখা; রূপরেখা ।"
+            },
+            {
+              "word": "Aristocratic",
+              "meaning": "অভিজাত; আভিজাত্যপূর্ণ",
+              "column": "single",
+              "rawEntry": "Aristocratic – অভিজাত; আভিজাত্যপূর্ণ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Inclination towards – কোন কিছুর প্রতি বিশেষ ঝোঁক । Casualties – দুর্ঘটনা; বিশেষত যাতে প্রাণহানী ঘটে ।",
+          "entries": [
+            {
+              "word": "Inclination towards",
+              "meaning": "কোন কিছুর প্রতি বিশেষ ঝোঁক",
+              "column": "single",
+              "rawEntry": "Inclination towards – কোন কিছুর প্রতি বিশেষ ঝোঁক ।"
+            },
+            {
+              "word": "Casualties",
+              "meaning": "দুর্ঘটনা; বিশেষত যাতে প্রাণহানী ঘটে",
+              "column": "single",
+              "rawEntry": "Casualties – দুর্ঘটনা; বিশেষত যাতে প্রাণহানী ঘটে ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Implacable – শান্ত করা যায় না এমন; নির্দয় । Restrained – সংযত; যে ব্যক্তি সংযম করে ।",
+          "entries": [
+            {
+              "word": "Implacable",
+              "meaning": "শান্ত করা যায় না এমন; নির্দয়",
+              "column": "single",
+              "rawEntry": "Implacable – শান্ত করা যায় না এমন; নির্দয় ।"
+            },
+            {
+              "word": "Restrained",
+              "meaning": "সংযত; যে ব্যক্তি সংযম করে",
+              "column": "single",
+              "rawEntry": "Restrained – সংযত; যে ব্যক্তি সংযম করে ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.162",
+      "pdfPage": 24,
+      "bookPage": "i-45",
+      "side": "R",
+      "originalHeading": "Southeast Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "Southeast Bank Ltd. Probationary Officer - 2016",
+      "organization": "Southeast Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Belt – বলয় । | Along – সম্মুখগামিতা বুঝাতে Verb এর সাথে ব্যবহৃত হয় ।",
+          "entries": [
+            {
+              "word": "Belt",
+              "meaning": "বলয়",
+              "column": "left",
+              "rawEntry": "Belt – বলয় ।"
+            },
+            {
+              "word": "Along",
+              "meaning": "সম্মুখগামিতা বুঝাতে Verb এর সাথে ব্যবহৃত হয়",
+              "column": "right",
+              "rawEntry": "Along – সম্মুখগামিতা বুঝাতে Verb এর সাথে ব্যবহৃত হয় ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Strength – শক্তি; শক্তিমত্তা; তেজ । | Ambivalent – দ্বৈত অর্থবোধক; দ্বিমুখী; দ্বিধান্বিত ।",
+          "entries": [
+            {
+              "word": "Strength",
+              "meaning": "শক্তি; শক্তিমত্তা; তেজ",
+              "column": "left",
+              "rawEntry": "Strength – শক্তি; শক্তিমত্তা; তেজ ।"
+            },
+            {
+              "word": "Ambivalent",
+              "meaning": "দ্বৈত অর্থবোধক; দ্বিমুখী; দ্বিধান্বিত",
+              "column": "right",
+              "rawEntry": "Ambivalent – দ্বৈত অর্থবোধক; দ্বিমুখী; দ্বিধান্বিত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Harmonize – সমন্বয় সাধন করা; মিল করা । | Tiny – ক্ষুদ্র ।",
+          "entries": [
+            {
+              "word": "Harmonize",
+              "meaning": "সমন্বয় সাধন করা; মিল করা",
+              "column": "left",
+              "rawEntry": "Harmonize – সমন্বয় সাধন করা; মিল করা ।"
+            },
+            {
+              "word": "Tiny",
+              "meaning": "ক্ষুদ্র",
+              "column": "right",
+              "rawEntry": "Tiny – ক্ষুদ্র ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Hierarchy – নিম্ন থেকে উচ্চ পর্যায় পর্যন্ত ক্রমবিভক্ত সংগঠন । | Get the axe – চাকরী হতে বরখাস্ত হওয়া ।",
+          "entries": [
+            {
+              "word": "Hierarchy",
+              "meaning": "নিম্ন থেকে উচ্চ পর্যায় পর্যন্ত ক্রমবিভক্ত সংগঠন",
+              "column": "left",
+              "rawEntry": "Hierarchy – নিম্ন থেকে উচ্চ পর্যায় পর্যন্ত ক্রমবিভক্ত সংগঠন ।"
+            },
+            {
+              "word": "Get the axe",
+              "meaning": "চাকরী হতে বরখাস্ত হওয়া",
+              "column": "right",
+              "rawEntry": "Get the axe – চাকরী হতে বরখাস্ত হওয়া ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.163",
+      "pdfPage": 25,
+      "bookPage": "i-46",
+      "side": "L",
+      "originalHeading": "Trust Bank Ltd. Management Trainee Officer – 2016",
+      "normalizedExamName": "Trust Bank Ltd. Management Trainee Officer - 2016",
+      "organization": "Trust Bank Ltd.",
+      "position": "Management Trainee Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Come in – কোনো কিছু মনে আসা । Incitement – খেপানো; উত্তেজক । Leave – ত্যাগ করা; বিরত হওয়া ।",
+          "entries": [
+            {
+              "word": "Come in",
+              "meaning": "কোনো কিছু মনে আসা",
+              "column": "single",
+              "rawEntry": "Come in – কোনো কিছু মনে আসা ।"
+            },
+            {
+              "word": "Incitement",
+              "meaning": "খেপানো; উত্তেজক",
+              "column": "single",
+              "rawEntry": "Incitement – খেপানো; উত্তেজক ।"
+            },
+            {
+              "word": "Leave",
+              "meaning": "ত্যাগ করা; বিরত হওয়া",
+              "column": "single",
+              "rawEntry": "Leave – ত্যাগ করা; বিরত হওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Inculcate – (ভাব, আদর্শ ইত্যাদি) হৃদয়ে নিবিষ্ট করা । Curator – অধ্যক্ষ; অভিভাবক; তত্ত্বাবধায়ক ।",
+          "entries": [
+            {
+              "word": "Inculcate",
+              "meaning": "(ভাব, আদর্শ ইত্যাদি) হৃদয়ে নিবিষ্ট করা",
+              "column": "single",
+              "rawEntry": "Inculcate – (ভাব, আদর্শ ইত্যাদি) হৃদয়ে নিবিষ্ট করা ।"
+            },
+            {
+              "word": "Curator",
+              "meaning": "অধ্যক্ষ; অভিভাবক; তত্ত্বাবধায়ক",
+              "column": "single",
+              "rawEntry": "Curator – অধ্যক্ষ; অভিভাবক; তত্ত্বাবধায়ক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Archivist – সংরক্ষক । Abacus – গণনা যন্ত্র । Sextant – জাহাজ/ বিমানের অবস্থান নির্ণয়ের যন্ত্র ।",
+          "entries": [
+            {
+              "word": "Archivist",
+              "meaning": "সংরক্ষক",
+              "column": "single",
+              "rawEntry": "Archivist – সংরক্ষক ।"
+            },
+            {
+              "word": "Abacus",
+              "meaning": "গণনা যন্ত্র",
+              "column": "single",
+              "rawEntry": "Abacus – গণনা যন্ত্র ।"
+            },
+            {
+              "word": "Sextant",
+              "meaning": "জাহাজ/ বিমানের অবস্থান নির্ণয়ের যন্ত্র",
+              "column": "single",
+              "rawEntry": "Sextant – জাহাজ/ বিমানের অবস্থান নির্ণয়ের যন্ত্র ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Escape – পালিয়ে যাওয়া, মুক্তি পাওয়া । Bankruptcy – দেউলিয়া অবস্থা । Cordon – বেষ্টনী ।",
+          "entries": [
+            {
+              "word": "Escape",
+              "meaning": "পালিয়ে যাওয়া, মুক্তি পাওয়া",
+              "column": "single",
+              "rawEntry": "Escape – পালিয়ে যাওয়া, মুক্তি পাওয়া ।"
+            },
+            {
+              "word": "Bankruptcy",
+              "meaning": "দেউলিয়া অবস্থা",
+              "column": "single",
+              "rawEntry": "Bankruptcy – দেউলিয়া অবস্থা ।"
+            },
+            {
+              "word": "Cordon",
+              "meaning": "বেষ্টনী",
+              "column": "single",
+              "rawEntry": "Cordon – বেষ্টনী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Levee – বন্যা প্রতিরোধ করার জন্য নদীর তীরে নির্মিত মাটির বাঁধ । Dispute – ঝগড়া করা; তর্ক করা ।",
+          "entries": [
+            {
+              "word": "Levee",
+              "meaning": "বন্যা প্রতিরোধ করার জন্য নদীর তীরে নির্মিত মাটির বাঁধ",
+              "column": "single",
+              "rawEntry": "Levee – বন্যা প্রতিরোধ করার জন্য নদীর তীরে নির্মিত মাটির বাঁধ ।"
+            },
+            {
+              "word": "Dispute",
+              "meaning": "ঝগড়া করা; তর্ক করা",
+              "column": "single",
+              "rawEntry": "Dispute – ঝগড়া করা; তর্ক করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Dormancy – সুপ্তাবস্থা । Unfounded – অমূল; ভিত্তিহীন; নির্মূল । Desirable – আকাঙ্ক্ষিত ।",
+          "entries": [
+            {
+              "word": "Dormancy",
+              "meaning": "সুপ্তাবস্থা",
+              "column": "single",
+              "rawEntry": "Dormancy – সুপ্তাবস্থা ।"
+            },
+            {
+              "word": "Unfounded",
+              "meaning": "অমূল; ভিত্তিহীন; নির্মূল",
+              "column": "single",
+              "rawEntry": "Unfounded – অমূল; ভিত্তিহীন; নির্মূল ।"
+            },
+            {
+              "word": "Desirable",
+              "meaning": "আকাঙ্ক্ষিত",
+              "column": "single",
+              "rawEntry": "Desirable – আকাঙ্ক্ষিত ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.164",
+      "pdfPage": 25,
+      "bookPage": "i-46",
+      "side": "L",
+      "originalHeading": "Shajalal Islami Bank Ltd. Trainee Officer (Cash) – 2016",
+      "normalizedExamName": "Shahjalal Islami Bank Ltd. Trainee Officer (Cash) - 2016",
+      "organization": "Shahjalal Islami Bank Ltd.",
+      "position": "Trainee Officer (Cash)",
+      "year": 2016,
+      "editorialNote": "Original heading prints 'Shajalal' instead of 'Shahjalal'.",
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Intestate – মৃত্যুর আগে মৃত্যুপত্র বা উইল না রেখে মারা যাওয়া । | Rustic – গ্রামীণ; সাদাসিধে; অমার্জিত ।",
+          "entries": [
+            {
+              "word": "Intestate",
+              "meaning": "মৃত্যুর আগে মৃত্যুপত্র বা উইল না রেখে মারা যাওয়া",
+              "column": "left",
+              "rawEntry": "Intestate – মৃত্যুর আগে মৃত্যুপত্র বা উইল না রেখে মারা যাওয়া ।"
+            },
+            {
+              "word": "Rustic",
+              "meaning": "গ্রামীণ; সাদাসিধে; অমার্জিত",
+              "column": "right",
+              "rawEntry": "Rustic – গ্রামীণ; সাদাসিধে; অমার্জিত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Jockey – ঘোড়দৌড়ের পেশাদার ঘোড়সওয়ার । | Sojourn – কারো সাথে কোথাও কিছু কালের জন্য থাকা ।",
+          "entries": [
+            {
+              "word": "Jockey",
+              "meaning": "ঘোড়দৌড়ের পেশাদার ঘোড়সওয়ার",
+              "column": "left",
+              "rawEntry": "Jockey – ঘোড়দৌড়ের পেশাদার ঘোড়সওয়ার ।"
+            },
+            {
+              "word": "Sojourn",
+              "meaning": "কারো সাথে কোথাও কিছু কালের জন্য থাকা",
+              "column": "right",
+              "rawEntry": "Sojourn – কারো সাথে কোথাও কিছু কালের জন্য থাকা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Taciturn – অল্পভাষী । Intrepid – অকুতোভয়; শঙ্কাহীন । | Shout at – কারো সাথে চিৎকার-চেঁচামেচি করা ।",
+          "entries": [
+            {
+              "word": "Taciturn",
+              "meaning": "অল্পভাষী",
+              "column": "left",
+              "rawEntry": "Taciturn – অল্পভাষী ।"
+            },
+            {
+              "word": "Intrepid",
+              "meaning": "অকুতোভয়; শঙ্কাহীন",
+              "column": "left",
+              "rawEntry": "Intrepid – অকুতোভয়; শঙ্কাহীন ।"
+            },
+            {
+              "word": "Shout at",
+              "meaning": "কারো সাথে চিৎকার-চেঁচামেচি করা",
+              "column": "right",
+              "rawEntry": "Shout at – কারো সাথে চিৎকার-চেঁচামেচি করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Die by – দুর্ঘটনায় মারা যাওয়া । | Sporadic – মাঝে-মাঝে ঘটে কিংবা দেখা যায় এমন; বিক্ষিপ্ত ।",
+          "entries": [
+            {
+              "word": "Die by",
+              "meaning": "দুর্ঘটনায় মারা যাওয়া",
+              "column": "left",
+              "rawEntry": "Die by – দুর্ঘটনায় মারা যাওয়া ।"
+            },
+            {
+              "word": "Sporadic",
+              "meaning": "মাঝে-মাঝে ঘটে কিংবা দেখা যায় এমন; বিক্ষিপ্ত",
+              "column": "right",
+              "rawEntry": "Sporadic – মাঝে-মাঝে ঘটে কিংবা দেখা যায় এমন; বিক্ষিপ্ত ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.165",
+      "pdfPage": 25,
+      "bookPage": "i-46",
+      "side": "L",
+      "originalHeading": "Bank Asia Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "Bank Asia Ltd. Probationary Officer - 2016",
+      "organization": "Bank Asia Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Horizon – দিক-সীমা; চক্রবাল । | Stoic – নির্বিকার; গ্রিক দার্শনিক জেনোর মতাবলম্বী দার্শনিক ।",
+          "entries": [
+            {
+              "word": "Horizon",
+              "meaning": "দিক-সীমা; চক্রবাল",
+              "column": "left",
+              "rawEntry": "Horizon – দিক-সীমা; চক্রবাল ।"
+            },
+            {
+              "word": "Stoic",
+              "meaning": "নির্বিকার; গ্রিক দার্শনিক জেনোর মতাবলম্বী দার্শনিক",
+              "column": "right",
+              "rawEntry": "Stoic – নির্বিকার; গ্রিক দার্শনিক জেনোর মতাবলম্বী দার্শনিক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Insolvent – ঋণ পরিশোধে অসমর্থ; দেউলিয়া । | Anthropology – নৃ-বিজ্ঞান; নৃতত্ত্ব ।",
+          "entries": [
+            {
+              "word": "Insolvent",
+              "meaning": "ঋণ পরিশোধে অসমর্থ; দেউলিয়া",
+              "column": "left",
+              "rawEntry": "Insolvent – ঋণ পরিশোধে অসমর্থ; দেউলিয়া ।"
+            },
+            {
+              "word": "Anthropology",
+              "meaning": "নৃ-বিজ্ঞান; নৃতত্ত্ব",
+              "column": "right",
+              "rawEntry": "Anthropology – নৃ-বিজ্ঞান; নৃতত্ত্ব ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Imposter – ভণ্ড; প্রতারক । | Overt – প্রকাশ্য; প্রত্যক্ষ ।",
+          "entries": [
+            {
+              "word": "Imposter",
+              "meaning": "ভণ্ড; প্রতারক",
+              "column": "left",
+              "rawEntry": "Imposter – ভণ্ড; প্রতারক ।"
+            },
+            {
+              "word": "Overt",
+              "meaning": "প্রকাশ্য; প্রত্যক্ষ",
+              "column": "right",
+              "rawEntry": "Overt – প্রকাশ্য; প্রত্যক্ষ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Secret – গোপন; গোপনীয়; গুপ্ত । | Violent – প্রচণ্ড; প্রবল; তীব্র; হিংস্র; উগ্র ।",
+          "entries": [
+            {
+              "word": "Secret",
+              "meaning": "গোপন; গোপনীয়; গুপ্ত",
+              "column": "left",
+              "rawEntry": "Secret – গোপন; গোপনীয়; গুপ্ত ।"
+            },
+            {
+              "word": "Violent",
+              "meaning": "প্রচণ্ড; প্রবল; তীব্র; হিংস্র; উগ্র",
+              "column": "right",
+              "rawEntry": "Violent – প্রচণ্ড; প্রবল; তীব্র; হিংস্র; উগ্র ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Pride – অহঙ্কার; গৌরব । | Shame – লজ্জা; শরম ।",
+          "entries": [
+            {
+              "word": "Pride",
+              "meaning": "অহঙ্কার; গৌরব",
+              "column": "left",
+              "rawEntry": "Pride – অহঙ্কার; গৌরব ।"
+            },
+            {
+              "word": "Shame",
+              "meaning": "লজ্জা; শরম",
+              "column": "right",
+              "rawEntry": "Shame – লজ্জা; শরম ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Haughty – উদ্ধত; অহঙ্কারী; দাম্ভিক; অবিনয়ী ।",
+          "entries": [
+            {
+              "word": "Haughty",
+              "meaning": "উদ্ধত; অহঙ্কারী; দাম্ভিক; অবিনয়ী",
+              "column": "single",
+              "rawEntry": "Haughty – উদ্ধত; অহঙ্কারী; দাম্ভিক; অবিনয়ী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Humble – বিনয়ী; নম্র; নগণ্য; সামান্য; অখ্যাত; বিনম্র; বিনীত; নিরভিমান; বিনয়নম্র ।",
+          "entries": [
+            {
+              "word": "Humble",
+              "meaning": "বিনয়ী; নম্র; নগণ্য; সামান্য; অখ্যাত; বিনম্র; বিনীত; নিরভিমান; বিনয়নম্র",
+              "column": "single",
+              "rawEntry": "Humble – বিনয়ী; নম্র; নগণ্য; সামান্য; অখ্যাত; বিনম্র; বিনীত; নিরভিমান; বিনয়নম্র ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Moist – ভিজা । | Dry – শুষ্ক; নীরস ।",
+          "entries": [
+            {
+              "word": "Moist",
+              "meaning": "ভিজা",
+              "column": "left",
+              "rawEntry": "Moist – ভিজা ।"
+            },
+            {
+              "word": "Dry",
+              "meaning": "শুষ্ক; নীরস",
+              "column": "right",
+              "rawEntry": "Dry – শুষ্ক; নীরস ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.166",
+      "pdfPage": 25,
+      "bookPage": "i-46",
+      "side": "L",
+      "originalHeading": "City Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "City Bank Ltd. Probationary Officer - 2016",
+      "organization": "City Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Refrain – বিরত থাকা; নিরস্ত হওয়া । | Impose – চাপিয়ে দেওয়া ।",
+          "entries": [
+            {
+              "word": "Refrain",
+              "meaning": "বিরত থাকা; নিরস্ত হওয়া",
+              "column": "left",
+              "rawEntry": "Refrain – বিরত থাকা; নিরস্ত হওয়া ।"
+            },
+            {
+              "word": "Impose",
+              "meaning": "চাপিয়ে দেওয়া",
+              "column": "right",
+              "rawEntry": "Impose – চাপিয়ে দেওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Against – বিরুদ্ধে; বিপক্ষে; প্রতিকূলে । | Accept – গ্রহণ করা; একমত হওয়া; রাজি হওয়া ।",
+          "entries": [
+            {
+              "word": "Against",
+              "meaning": "বিরুদ্ধে; বিপক্ষে; প্রতিকূলে",
+              "column": "left",
+              "rawEntry": "Against – বিরুদ্ধে; বিপক্ষে; প্রতিকূলে ।"
+            },
+            {
+              "word": "Accept",
+              "meaning": "গ্রহণ করা; একমত হওয়া; রাজি হওয়া",
+              "column": "right",
+              "rawEntry": "Accept – গ্রহণ করা; একমত হওয়া; রাজি হওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Manage – নিয়ন্ত্রণ করা; বশে আনা । | Tactfully – কৌশলে; বিচক্ষণতার সঙ্গে ।",
+          "entries": [
+            {
+              "word": "Manage",
+              "meaning": "নিয়ন্ত্রণ করা; বশে আনা",
+              "column": "left",
+              "rawEntry": "Manage – নিয়ন্ত্রণ করা; বশে আনা ।"
+            },
+            {
+              "word": "Tactfully",
+              "meaning": "কৌশলে; বিচক্ষণতার সঙ্গে",
+              "column": "right",
+              "rawEntry": "Tactfully – কৌশলে; বিচক্ষণতার সঙ্গে ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Blemish – দাগ বা ত্রুটি; নৈতিক ত্রুটি; দোষ বা কলঙ্ক । | Arrogance – ঔদ্ধত্য; অহংকার ।",
+          "entries": [
+            {
+              "word": "Blemish",
+              "meaning": "দাগ বা ত্রুটি; নৈতিক ত্রুটি; দোষ বা কলঙ্ক",
+              "column": "left",
+              "rawEntry": "Blemish – দাগ বা ত্রুটি; নৈতিক ত্রুটি; দোষ বা কলঙ্ক ।"
+            },
+            {
+              "word": "Arrogance",
+              "meaning": "ঔদ্ধত্য; অহংকার",
+              "column": "right",
+              "rawEntry": "Arrogance – ঔদ্ধত্য; অহংকার ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Narrow-minded – সঙ্কীর্ণমনা; সঙ্কীর্ণচিত্ত । | Informal – অনানুষ্ঠানিক ।",
+          "entries": [
+            {
+              "word": "Narrow-minded",
+              "meaning": "সঙ্কীর্ণমনা; সঙ্কীর্ণচিত্ত",
+              "column": "left",
+              "rawEntry": "Narrow-minded – সঙ্কীর্ণমনা; সঙ্কীর্ণচিত্ত ।"
+            },
+            {
+              "word": "Informal",
+              "meaning": "অনানুষ্ঠানিক",
+              "column": "right",
+              "rawEntry": "Informal – অনানুষ্ঠানিক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Criticism – শিল্প-সাহিত্য সমালোচনা; খুঁতসন্ধান । | Archaic – প্রাচীন; সেকেলে ।",
+          "entries": [
+            {
+              "word": "Criticism",
+              "meaning": "শিল্প-সাহিত্য সমালোচনা; খুঁতসন্ধান",
+              "column": "left",
+              "rawEntry": "Criticism – শিল্প-সাহিত্য সমালোচনা; খুঁতসন্ধান ।"
+            },
+            {
+              "word": "Archaic",
+              "meaning": "প্রাচীন; সেকেলে",
+              "column": "right",
+              "rawEntry": "Archaic – প্রাচীন; সেকেলে ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.167",
+      "pdfPage": 25,
+      "bookPage": "i-47",
+      "side": "R",
+      "originalHeading": "Dhaka Bank Ltd. Trainee Officer – 2016",
+      "normalizedExamName": "Dhaka Bank Ltd. Trainee Officer - 2016",
+      "organization": "Dhaka Bank Ltd.",
+      "position": "Trainee Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "On purpose – ইচ্ছাকৃতভাবে । | Learn by heart – মুখস্থ করে শেখা ।",
+          "entries": [
+            {
+              "word": "On purpose",
+              "meaning": "ইচ্ছাকৃতভাবে",
+              "column": "left",
+              "rawEntry": "On purpose – ইচ্ছাকৃতভাবে ।"
+            },
+            {
+              "word": "Learn by heart",
+              "meaning": "মুখস্থ করে শেখা",
+              "column": "right",
+              "rawEntry": "Learn by heart – মুখস্থ করে শেখা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Abide by – কোন নিয়ম মেনে চলা । | Obstinate – জেদী ।",
+          "entries": [
+            {
+              "word": "Abide by",
+              "meaning": "কোন নিয়ম মেনে চলা",
+              "column": "left",
+              "rawEntry": "Abide by – কোন নিয়ম মেনে চলা ।"
+            },
+            {
+              "word": "Obstinate",
+              "meaning": "জেদী",
+              "column": "right",
+              "rawEntry": "Obstinate – জেদী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Plethora – প্রয়োজনের চেয়ে অত্যধিক পরিমাণ । | Brigade – বিশেষ উদ্দেশ্যে গঠিত কোনো দল ।",
+          "entries": [
+            {
+              "word": "Plethora",
+              "meaning": "প্রয়োজনের চেয়ে অত্যধিক পরিমাণ",
+              "column": "left",
+              "rawEntry": "Plethora – প্রয়োজনের চেয়ে অত্যধিক পরিমাণ ।"
+            },
+            {
+              "word": "Brigade",
+              "meaning": "বিশেষ উদ্দেশ্যে গঠিত কোনো দল",
+              "column": "right",
+              "rawEntry": "Brigade – বিশেষ উদ্দেশ্যে গঠিত কোনো দল ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Adequate – পর্যাপ্ত । | Unwanted – অবাঞ্ছিত; অনাবশ্যক ।",
+          "entries": [
+            {
+              "word": "Adequate",
+              "meaning": "পর্যাপ্ত",
+              "column": "left",
+              "rawEntry": "Adequate – পর্যাপ্ত ।"
+            },
+            {
+              "word": "Unwanted",
+              "meaning": "অবাঞ্ছিত; অনাবশ্যক",
+              "column": "right",
+              "rawEntry": "Unwanted – অবাঞ্ছিত; অনাবশ্যক ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.168",
+      "pdfPage": 25,
+      "bookPage": "i-47",
+      "side": "R",
+      "originalHeading": "Modhumoti Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "Modhumoti Bank Ltd. Probationary Officer - 2016",
+      "organization": "Modhumoti Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Propose – প্রস্তাব করা । | Stipulate – জোর দিয়ে বলা ।",
+          "entries": [
+            {
+              "word": "Propose",
+              "meaning": "প্রস্তাব করা",
+              "column": "left",
+              "rawEntry": "Propose – প্রস্তাব করা ।"
+            },
+            {
+              "word": "Stipulate",
+              "meaning": "জোর দিয়ে বলা",
+              "column": "right",
+              "rawEntry": "Stipulate – জোর দিয়ে বলা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Renounce – (কোন দাবি) ছেড়ে দেয়া । | Pledge – অঙ্গীকার ।",
+          "entries": [
+            {
+              "word": "Renounce",
+              "meaning": "(কোন দাবি) ছেড়ে দেয়া",
+              "column": "left",
+              "rawEntry": "Renounce – (কোন দাবি) ছেড়ে দেয়া ।"
+            },
+            {
+              "word": "Pledge",
+              "meaning": "অঙ্গীকার",
+              "column": "right",
+              "rawEntry": "Pledge – অঙ্গীকার ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Dupe – প্রতারণা করা; বোকা বানানো । | Habituation – খাপ খাইয়ে নেয়া ।",
+          "entries": [
+            {
+              "word": "Dupe",
+              "meaning": "প্রতারণা করা; বোকা বানানো",
+              "column": "left",
+              "rawEntry": "Dupe – প্রতারণা করা; বোকা বানানো ।"
+            },
+            {
+              "word": "Habituation",
+              "meaning": "খাপ খাইয়ে নেয়া",
+              "column": "right",
+              "rawEntry": "Habituation – খাপ খাইয়ে নেয়া ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.169",
+      "pdfPage": 25,
+      "bookPage": "i-47",
+      "side": "R",
+      "originalHeading": "Mutual Trust Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "Mutual Trust Bank Ltd. Probationary Officer - 2016",
+      "organization": "Mutual Trust Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Lead to – কোনো কিছু ঘটানো । | Pore over – সতর্কতার/ নিবিষ্টভাবে সাথে (বই) পড়া ।",
+          "entries": [
+            {
+              "word": "Lead to",
+              "meaning": "কোনো কিছু ঘটানো",
+              "column": "left",
+              "rawEntry": "Lead to – কোনো কিছু ঘটানো ।"
+            },
+            {
+              "word": "Pore over",
+              "meaning": "সতর্কতার/ নিবিষ্টভাবে সাথে (বই) পড়া",
+              "column": "right",
+              "rawEntry": "Pore over – সতর্কতার/ নিবিষ্টভাবে সাথে (বই) পড়া ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.170",
+      "pdfPage": 25,
+      "bookPage": "i-47",
+      "side": "R",
+      "originalHeading": "UCBL Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "United Commercial Bank Ltd. (UCBL) Probationary Officer - 2016",
+      "organization": "United Commercial Bank Ltd. (UCBL)",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Apathetic – উদাসীন; আগ্রহহীন । | Indifferent – উদাসীন ।",
+          "entries": [
+            {
+              "word": "Apathetic",
+              "meaning": "উদাসীন; আগ্রহহীন",
+              "column": "left",
+              "rawEntry": "Apathetic – উদাসীন; আগ্রহহীন ।"
+            },
+            {
+              "word": "Indifferent",
+              "meaning": "উদাসীন",
+              "column": "right",
+              "rawEntry": "Indifferent – উদাসীন ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Jostle – কুনই দিয়ে ধাক্কা দেয়া । | Bump – কোন কিছুর সাথে ধাক্কা খাওয়া ।",
+          "entries": [
+            {
+              "word": "Jostle",
+              "meaning": "কুনই দিয়ে ধাক্কা দেয়া",
+              "column": "left",
+              "rawEntry": "Jostle – কুনই দিয়ে ধাক্কা দেয়া ।"
+            },
+            {
+              "word": "Bump",
+              "meaning": "কোন কিছুর সাথে ধাক্কা খাওয়া",
+              "column": "right",
+              "rawEntry": "Bump – কোন কিছুর সাথে ধাক্কা খাওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Relinquish – ত্যাগ করা । | Yield – ত্যাগ করা ।",
+          "entries": [
+            {
+              "word": "Relinquish",
+              "meaning": "ত্যাগ করা",
+              "column": "left",
+              "rawEntry": "Relinquish – ত্যাগ করা ।"
+            },
+            {
+              "word": "Yield",
+              "meaning": "ত্যাগ করা",
+              "column": "right",
+              "rawEntry": "Yield – ত্যাগ করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Phobic – তীব্র অপছন্দ বা ভীতি প্রদর্শন করে এমন । | Fearful – খুঁতখুঁতে ।",
+          "entries": [
+            {
+              "word": "Phobic",
+              "meaning": "তীব্র অপছন্দ বা ভীতি প্রদর্শন করে এমন",
+              "column": "left",
+              "rawEntry": "Phobic – তীব্র অপছন্দ বা ভীতি প্রদর্শন করে এমন ।"
+            },
+            {
+              "word": "Fearful",
+              "meaning": "খুঁতখুঁতে",
+              "column": "right",
+              "rawEntry": "Fearful – খুঁতখুঁতে ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Obsession – আবিষ্টতা । | Fantasy – অলীক কল্পনা ।",
+          "entries": [
+            {
+              "word": "Obsession",
+              "meaning": "আবিষ্টতা",
+              "column": "left",
+              "rawEntry": "Obsession – আবিষ্টতা ।"
+            },
+            {
+              "word": "Fantasy",
+              "meaning": "অলীক কল্পনা",
+              "column": "right",
+              "rawEntry": "Fantasy – অলীক কল্পনা ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.171",
+      "pdfPage": 25,
+      "bookPage": "i-47",
+      "side": "R",
+      "originalHeading": "Janata Bank Ltd. Executive Officer (Engineer) Electrical – 2017",
+      "normalizedExamName": "Janata Bank Ltd. Executive Officer (Engineer) Electrical - 2017",
+      "organization": "Janata Bank Ltd.",
+      "position": "Executive Officer (Engineer) Electrical",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Crisis – সঙ্কটকাল; চূড়ান্ত পর্যায়; সন্ধিক্ষণ । | Commodity – পণ্যদ্রব্য; প্রয়োজনীয় সামগ্রী ।",
+          "entries": [
+            {
+              "word": "Crisis",
+              "meaning": "সঙ্কটকাল; চূড়ান্ত পর্যায়; সন্ধিক্ষণ",
+              "column": "left",
+              "rawEntry": "Crisis – সঙ্কটকাল; চূড়ান্ত পর্যায়; সন্ধিক্ষণ ।"
+            },
+            {
+              "word": "Commodity",
+              "meaning": "পণ্যদ্রব্য; প্রয়োজনীয় সামগ্রী",
+              "column": "right",
+              "rawEntry": "Commodity – পণ্যদ্রব্য; প্রয়োজনীয় সামগ্রী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Reemerge – পুনরায় প্রকাশিত/ আবির্ভূত হওয়া । | Extend – প্রসারিত করা বা হওয়া ।",
+          "entries": [
+            {
+              "word": "Reemerge",
+              "meaning": "পুনরায় প্রকাশিত/ আবির্ভূত হওয়া",
+              "column": "left",
+              "rawEntry": "Reemerge – পুনরায় প্রকাশিত/ আবির্ভূত হওয়া ।"
+            },
+            {
+              "word": "Extend",
+              "meaning": "প্রসারিত করা বা হওয়া",
+              "column": "right",
+              "rawEntry": "Extend – প্রসারিত করা বা হওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Pertinent – প্রাসঙ্গিক । | Superfluity – বাহুল্য; আতিশয্য; অতিরিক্ত ।",
+          "entries": [
+            {
+              "word": "Pertinent",
+              "meaning": "প্রাসঙ্গিক",
+              "column": "left",
+              "rawEntry": "Pertinent – প্রাসঙ্গিক ।"
+            },
+            {
+              "word": "Superfluity",
+              "meaning": "বাহুল্য; আতিশয্য; অতিরিক্ত",
+              "column": "right",
+              "rawEntry": "Superfluity – বাহুল্য; আতিশয্য; অতিরিক্ত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Vindictive – ক্ষমাহীন; ক্ষমাশূন্য । | Trustfulness – আস্থাশীলতা ।",
+          "entries": [
+            {
+              "word": "Vindictive",
+              "meaning": "ক্ষমাহীন; ক্ষমাশূন্য",
+              "column": "left",
+              "rawEntry": "Vindictive – ক্ষমাহীন; ক্ষমাশূন্য ।"
+            },
+            {
+              "word": "Trustfulness",
+              "meaning": "আস্থাশীলতা",
+              "column": "right",
+              "rawEntry": "Trustfulness – আস্থাশীলতা ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.172",
+      "pdfPage": 25,
+      "bookPage": "i-47",
+      "side": "R",
+      "originalHeading": "Janata Bank Ltd. Executive Officer (Engineer) Civil – 2017",
+      "normalizedExamName": "Janata Bank Ltd. Executive Officer (Engineer) Civil - 2017",
+      "organization": "Janata Bank Ltd.",
+      "position": "Executive Officer (Engineer) Civil",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Ridiculous – হাস্যকর । | Precinct – প্রাঙ্গণ; পরিসর ।",
+          "entries": [
+            {
+              "word": "Ridiculous",
+              "meaning": "হাস্যকর",
+              "column": "left",
+              "rawEntry": "Ridiculous – হাস্যকর ।"
+            },
+            {
+              "word": "Precinct",
+              "meaning": "প্রাঙ্গণ; পরিসর",
+              "column": "right",
+              "rawEntry": "Precinct – প্রাঙ্গণ; পরিসর ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Remittance – অর্থ প্রেরণ; প্রেরিত অর্থ । | Devoid of – বঞ্চিত; বিহীন বা বর্জিত ।",
+          "entries": [
+            {
+              "word": "Remittance",
+              "meaning": "অর্থ প্রেরণ; প্রেরিত অর্থ",
+              "column": "left",
+              "rawEntry": "Remittance – অর্থ প্রেরণ; প্রেরিত অর্থ ।"
+            },
+            {
+              "word": "Devoid of",
+              "meaning": "বঞ্চিত; বিহীন বা বর্জিত",
+              "column": "right",
+              "rawEntry": "Devoid of – বঞ্চিত; বিহীন বা বর্জিত ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.173",
+      "pdfPage": 26,
+      "bookPage": "i-48",
+      "side": "L",
+      "originalHeading": "Bangladesh Krishi Bank Ltd. (SO) – 2017",
+      "normalizedExamName": "Bangladesh Krishi Bank Ltd. Senior Officer (SO) - 2017",
+      "organization": "Bangladesh Krishi Bank Ltd.",
+      "position": "Senior Officer (SO)",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Indigent – দরিদ্র; নির্ধন । | Obsession – আচ্ছন্নতা; আবিষ্টতা ।",
+          "entries": [
+            {
+              "word": "Indigent",
+              "meaning": "দরিদ্র; নির্ধন",
+              "column": "left",
+              "rawEntry": "Indigent – দরিদ্র; নির্ধন ।"
+            },
+            {
+              "word": "Obsession",
+              "meaning": "আচ্ছন্নতা; আবিষ্টতা",
+              "column": "right",
+              "rawEntry": "Obsession – আচ্ছন্নতা; আবিষ্টতা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Hold your head high – খুব আত্মবিশ্বাসী ও গর্বিত হওয়া ।",
+          "entries": [
+            {
+              "word": "Hold your head high",
+              "meaning": "খুব আত্মবিশ্বাসী ও গর্বিত হওয়া",
+              "column": "single",
+              "rawEntry": "Hold your head high – খুব আত্মবিশ্বাসী ও গর্বিত হওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Acrimonious – (যুক্তিতর্ক, বাকবিতণ্ডা, শব্দ ইত্যাদি সম্বন্ধে) তিক্ত; কটু ।",
+          "entries": [
+            {
+              "word": "Acrimonious",
+              "meaning": "(যুক্তিতর্ক, বাকবিতণ্ডা, শব্দ ইত্যাদি সম্বন্ধে) তিক্ত; কটু",
+              "column": "single",
+              "rawEntry": "Acrimonious – (যুক্তিতর্ক, বাকবিতণ্ডা, শব্দ ইত্যাদি সম্বন্ধে) তিক্ত; কটু ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.174",
+      "pdfPage": 26,
+      "bookPage": "i-48",
+      "side": "L",
+      "originalHeading": "Janata Bank Ltd. Executive Officer (Morning) – 2017",
+      "normalizedExamName": "Janata Bank Ltd. Executive Officer (Morning) - 2017",
+      "organization": "Janata Bank Ltd.",
+      "position": "Executive Officer (Morning)",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Concealed – গোপন; লুকায়িত । | Quickness – দ্রুতগতিসম্পন্ন ।",
+          "entries": [
+            {
+              "word": "Concealed",
+              "meaning": "গোপন; লুকায়িত",
+              "column": "left",
+              "rawEntry": "Concealed – গোপন; লুকায়িত ।"
+            },
+            {
+              "word": "Quickness",
+              "meaning": "দ্রুতগতিসম্পন্ন",
+              "column": "right",
+              "rawEntry": "Quickness – দ্রুতগতিসম্পন্ন ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Ostentation – লোক দেখানো; জাঁকালো; প্রদর্শন । | Morose – গোমড়া; খিটখিটে; কটুস্ব-ভাব ।",
+          "entries": [
+            {
+              "word": "Ostentation",
+              "meaning": "লোক দেখানো; জাঁকালো; প্রদর্শন",
+              "column": "left",
+              "rawEntry": "Ostentation – লোক দেখানো; জাঁকালো; প্রদর্শন ।"
+            },
+            {
+              "word": "Morose",
+              "meaning": "গোমড়া; খিটখিটে; কটুস্ব-ভাব",
+              "column": "right",
+              "rawEntry": "Morose – গোমড়া; খিটখিটে; কটুস্ব-ভাব ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Sundry – বিবিধ; নানাবিধ । | Depressed – বিষণ্ণ; হতাশ ।",
+          "entries": [
+            {
+              "word": "Sundry",
+              "meaning": "বিবিধ; নানাবিধ",
+              "column": "left",
+              "rawEntry": "Sundry – বিবিধ; নানাবিধ ।"
+            },
+            {
+              "word": "Depressed",
+              "meaning": "বিষণ্ণ; হতাশ",
+              "column": "right",
+              "rawEntry": "Depressed – বিষণ্ণ; হতাশ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Accommodate – আবাসিত করা । | Demurrage – এক ধরনের শুল্ক ।",
+          "entries": [
+            {
+              "word": "Accommodate",
+              "meaning": "আবাসিত করা",
+              "column": "left",
+              "rawEntry": "Accommodate – আবাসিত করা ।"
+            },
+            {
+              "word": "Demurrage",
+              "meaning": "এক ধরনের শুল্ক",
+              "column": "right",
+              "rawEntry": "Demurrage – এক ধরনের শুল্ক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Erroneously – অশুদ্ধভাবে; ভ্রান্তভাবে । | Occurred – মনে হওয়া; দৃষ্ট হওয়া/ ঘটা ।",
+          "entries": [
+            {
+              "word": "Erroneously",
+              "meaning": "অশুদ্ধভাবে; ভ্রান্তভাবে",
+              "column": "left",
+              "rawEntry": "Erroneously – অশুদ্ধভাবে; ভ্রান্তভাবে ।"
+            },
+            {
+              "word": "Occurred",
+              "meaning": "মনে হওয়া; দৃষ্ট হওয়া/ ঘটা",
+              "column": "right",
+              "rawEntry": "Occurred – মনে হওয়া; দৃষ্ট হওয়া/ ঘটা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Acquaintance – অভিজ্ঞতালব্ধ জ্ঞান বা তথ্য; পরিচয় । | Impatience – অধৈর্য; অসহিষ্ণুতা ।",
+          "entries": [
+            {
+              "word": "Acquaintance",
+              "meaning": "অভিজ্ঞতালব্ধ জ্ঞান বা তথ্য; পরিচয়",
+              "column": "left",
+              "rawEntry": "Acquaintance – অভিজ্ঞতালব্ধ জ্ঞান বা তথ্য; পরিচয় ।"
+            },
+            {
+              "word": "Impatience",
+              "meaning": "অধৈর্য; অসহিষ্ণুতা",
+              "column": "right",
+              "rawEntry": "Impatience – অধৈর্য; অসহিষ্ণুতা ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.175",
+      "pdfPage": 26,
+      "bookPage": "i-48",
+      "side": "L",
+      "originalHeading": "Janata Bank Ltd. Executive Officer (Afternoon) – 2017",
+      "normalizedExamName": "Janata Bank Ltd. Executive Officer (Afternoon) - 2017",
+      "organization": "Janata Bank Ltd.",
+      "position": "Executive Officer (Afternoon)",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Execrable – খুব খারাপ; জঘন্য । | Laudable – প্রশংসার যোগ্য ।",
+          "entries": [
+            {
+              "word": "Execrable",
+              "meaning": "খুব খারাপ; জঘন্য",
+              "column": "left",
+              "rawEntry": "Execrable – খুব খারাপ; জঘন্য ।"
+            },
+            {
+              "word": "Laudable",
+              "meaning": "প্রশংসার যোগ্য",
+              "column": "right",
+              "rawEntry": "Laudable – প্রশংসার যোগ্য ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Frugality – মিতব্যয়িতা । | Generosity – উদারতা; মহত্ত্ব; সহৃদয়তা ।",
+          "entries": [
+            {
+              "word": "Frugality",
+              "meaning": "মিতব্যয়িতা",
+              "column": "left",
+              "rawEntry": "Frugality – মিতব্যয়িতা ।"
+            },
+            {
+              "word": "Generosity",
+              "meaning": "উদারতা; মহত্ত্ব; সহৃদয়তা",
+              "column": "right",
+              "rawEntry": "Generosity – উদারতা; মহত্ত্ব; সহৃদয়তা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Applaud – করতালি দিয়ে অভিনন্দন জানানো । | Flatter – চাটুক্তি করা; তোষামোদ করা ।",
+          "entries": [
+            {
+              "word": "Applaud",
+              "meaning": "করতালি দিয়ে অভিনন্দন জানানো",
+              "column": "left",
+              "rawEntry": "Applaud – করতালি দিয়ে অভিনন্দন জানানো ।"
+            },
+            {
+              "word": "Flatter",
+              "meaning": "চাটুক্তি করা; তোষামোদ করা",
+              "column": "right",
+              "rawEntry": "Flatter – চাটুক্তি করা; তোষামোদ করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Triumph – বিজয়; সাফল্য । | Failure – ব্যর্থতা; অসফলতা; বিফলতা ।",
+          "entries": [
+            {
+              "word": "Triumph",
+              "meaning": "বিজয়; সাফল্য",
+              "column": "left",
+              "rawEntry": "Triumph – বিজয়; সাফল্য ।"
+            },
+            {
+              "word": "Failure",
+              "meaning": "ব্যর্থতা; অসফলতা; বিফলতা",
+              "column": "right",
+              "rawEntry": "Failure – ব্যর্থতা; অসফলতা; বিফলতা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Aberration – নীতিভ্রংশ; বিপথগমন; বিচ্যুতি । | Typical behavior – বিশিষ্ট আচরণ বা ব্যবহার",
+          "entries": [
+            {
+              "word": "Aberration",
+              "meaning": "নীতিভ্রংশ; বিপথগমন; বিচ্যুতি",
+              "column": "left",
+              "rawEntry": "Aberration – নীতিভ্রংশ; বিপথগমন; বিচ্যুতি ।"
+            },
+            {
+              "word": "Typical behavior",
+              "meaning": "বিশিষ্ট আচরণ বা ব্যবহার",
+              "column": "right",
+              "rawEntry": "Typical behavior – বিশিষ্ট আচরণ বা ব্যবহার"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Manumit – (প্রাচীনকালে ক্রীতদাসকে) মুক্ত করা । | Enslave – ক্রীতদাসে পরিণত করা ।",
+          "entries": [
+            {
+              "word": "Manumit",
+              "meaning": "(প্রাচীনকালে ক্রীতদাসকে) মুক্ত করা",
+              "column": "left",
+              "rawEntry": "Manumit – (প্রাচীনকালে ক্রীতদাসকে) মুক্ত করা ।"
+            },
+            {
+              "word": "Enslave",
+              "meaning": "ক্রীতদাসে পরিণত করা",
+              "column": "right",
+              "rawEntry": "Enslave – ক্রীতদাসে পরিণত করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Repel – তাড়িয়ে দেওয়া । | Attract – আকর্ষণ করা ।",
+          "entries": [
+            {
+              "word": "Repel",
+              "meaning": "তাড়িয়ে দেওয়া",
+              "column": "left",
+              "rawEntry": "Repel – তাড়িয়ে দেওয়া ।"
+            },
+            {
+              "word": "Attract",
+              "meaning": "আকর্ষণ করা",
+              "column": "right",
+              "rawEntry": "Attract – আকর্ষণ করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Isolationist – স্বাতন্ত্র্যবাদী । | Aloof – দূরে দূরে থাকা ।",
+          "entries": [
+            {
+              "word": "Isolationist",
+              "meaning": "স্বাতন্ত্র্যবাদী",
+              "column": "left",
+              "rawEntry": "Isolationist – স্বাতন্ত্র্যবাদী ।"
+            },
+            {
+              "word": "Aloof",
+              "meaning": "দূরে দূরে থাকা",
+              "column": "right",
+              "rawEntry": "Aloof – দূরে দূরে থাকা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "rawText": "Mist – ভূপৃষ্ঠের উপর বা নিকটবর্তী হালকা জলীয় বাষ্প । | Mournful – শোকার্ত; শোকসন্তপ্ত ।",
+          "entries": [
+            {
+              "word": "Mist",
+              "meaning": "ভূপৃষ্ঠের উপর বা নিকটবর্তী হালকা জলীয় বাষ্প",
+              "column": "left",
+              "rawEntry": "Mist – ভূপৃষ্ঠের উপর বা নিকটবর্তী হালকা জলীয় বাষ্প ।"
+            },
+            {
+              "word": "Mournful",
+              "meaning": "শোকার্ত; শোকসন্তপ্ত",
+              "column": "right",
+              "rawEntry": "Mournful – শোকার্ত; শোকসন্তপ্ত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "rawText": "Suggest – প্রস্তাব করা; পরামর্শ দেওয়া; বাতলানো । | Dolorous – দুঃখপূর্ণ; বিষাদময় ।",
+          "entries": [
+            {
+              "word": "Suggest",
+              "meaning": "প্রস্তাব করা; পরামর্শ দেওয়া; বাতলানো",
+              "column": "left",
+              "rawEntry": "Suggest – প্রস্তাব করা; পরামর্শ দেওয়া; বাতলানো ।"
+            },
+            {
+              "word": "Dolorous",
+              "meaning": "দুঃখপূর্ণ; বিষাদময়",
+              "column": "right",
+              "rawEntry": "Dolorous – দুঃখপূর্ণ; বিষাদময় ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 11,
+          "rawText": "Sedate – (ব্যক্তি বা তার আচরণ সম্বন্ধে) অচঞ্চল; শান্ত; প্রসন্ন । | Canine – কুকুরসম্বন্ধী ।",
+          "entries": [
+            {
+              "word": "Sedate",
+              "meaning": "(ব্যক্তি বা তার আচরণ সম্বন্ধে) অচঞ্চল; শান্ত; প্রসন্ন",
+              "column": "left",
+              "rawEntry": "Sedate – (ব্যক্তি বা তার আচরণ সম্বন্ধে) অচঞ্চল; শান্ত; প্রসন্ন ।"
+            },
+            {
+              "word": "Canine",
+              "meaning": "কুকুরসম্বন্ধী",
+              "column": "right",
+              "rawEntry": "Canine – কুকুরসম্বন্ধী ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.176",
+      "pdfPage": 26,
+      "bookPage": "i-48",
+      "side": "L",
+      "originalHeading": "Islami Bank Bangladsh Ltd. (PO) – 2017",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Probationary Officer (PO) - 2017",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2017,
+      "editorialNote": "Original heading prints 'Bangladsh' instead of 'Bangladesh'.",
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Carry ahead – কোনো কাজে জড়িত হয়ে তা সামনের দিকে এগিয়ে নিয়ে যাওয়া ।",
+          "entries": [
+            {
+              "word": "Carry ahead",
+              "meaning": "কোনো কাজে জড়িত হয়ে তা সামনের দিকে এগিয়ে নিয়ে যাওয়া",
+              "column": "single",
+              "rawEntry": "Carry ahead – কোনো কাজে জড়িত হয়ে তা সামনের দিকে এগিয়ে নিয়ে যাওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Intelligible – বোধগম্য; বুদ্ধিগ্রাহ্য ।",
+          "entries": [
+            {
+              "word": "Intelligible",
+              "meaning": "বোধগম্য; বুদ্ধিগ্রাহ্য",
+              "column": "single",
+              "rawEntry": "Intelligible – বোধগম্য; বুদ্ধিগ্রাহ্য ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.177",
+      "pdfPage": 26,
+      "bookPage": "49",
+      "side": "R",
+      "originalHeading": "One Bank Ltd. (SCO) – 2017",
+      "normalizedExamName": "One Bank Ltd. (SCO) - 2017",
+      "organization": "One Bank Ltd.",
+      "position": "SCO",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Crass – ডাহা; হাঁদা; স্থূল । | Fair – চলন সই; বেশ ভালো; নির্মল ।",
+          "entries": [
+            {
+              "word": "Crass",
+              "meaning": "ডাহা; হাঁদা; স্থূল",
+              "column": "left",
+              "rawEntry": "Crass – ডাহা; হাঁদা; স্থূল ।"
+            },
+            {
+              "word": "Fair",
+              "meaning": "চলন সই; বেশ ভালো; নির্মল",
+              "column": "right",
+              "rawEntry": "Fair – চলন সই; বেশ ভালো; নির্মল ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Hasten – দ্রুত চলা বা করা । | Defile – নোংরা/দূষিত করা; গিরিসঙ্কট ।",
+          "entries": [
+            {
+              "word": "Hasten",
+              "meaning": "দ্রুত চলা বা করা",
+              "column": "left",
+              "rawEntry": "Hasten – দ্রুত চলা বা করা ।"
+            },
+            {
+              "word": "Defile",
+              "meaning": "নোংরা/দূষিত করা; গিরিসঙ্কট",
+              "column": "right",
+              "rawEntry": "Defile – নোংরা/দূষিত করা; গিরিসঙ্কট ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Diatribe – তীব্র এবং তীক্ষ্ণ ভাষায় ভর্ৎসনা । | Eulogy – উচ্চপ্রশংসা ।",
+          "entries": [
+            {
+              "word": "Diatribe",
+              "meaning": "তীব্র এবং তীক্ষ্ণ ভাষায় ভর্ৎসনা",
+              "column": "left",
+              "rawEntry": "Diatribe – তীব্র এবং তীক্ষ্ণ ভাষায় ভর্ৎসনা ।"
+            },
+            {
+              "word": "Eulogy",
+              "meaning": "উচ্চপ্রশংসা",
+              "column": "right",
+              "rawEntry": "Eulogy – উচ্চপ্রশংসা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Effeminacy – মেয়েলিস্বভাব; মেয়েলিপনা । | Manliness – পুরুষোচিত; পুরুষালি ।",
+          "entries": [
+            {
+              "word": "Effeminacy",
+              "meaning": "মেয়েলিস্বভাব; মেয়েলিপনা",
+              "column": "left",
+              "rawEntry": "Effeminacy – মেয়েলিস্বভাব; মেয়েলিপনা ।"
+            },
+            {
+              "word": "Manliness",
+              "meaning": "পুরুষোচিত; পুরুষালি",
+              "column": "right",
+              "rawEntry": "Manliness – পুরুষোচিত; পুরুষালি ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Bolster – সমর্থন ও উৎসাহ দেয়া । | Disprove – ভুল বা মিথ্যা প্রমাণ করা ।",
+          "entries": [
+            {
+              "word": "Bolster",
+              "meaning": "সমর্থন ও উৎসাহ দেয়া",
+              "column": "left",
+              "rawEntry": "Bolster – সমর্থন ও উৎসাহ দেয়া ।"
+            },
+            {
+              "word": "Disprove",
+              "meaning": "ভুল বা মিথ্যা প্রমাণ করা",
+              "column": "right",
+              "rawEntry": "Disprove – ভুল বা মিথ্যা প্রমাণ করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Itinerary – ভ্রমণের পরিকল্পনা; গমনপথ । | Agenda – আলোচ্যসূচি ।",
+          "entries": [
+            {
+              "word": "Itinerary",
+              "meaning": "ভ্রমণের পরিকল্পনা; গমনপথ",
+              "column": "left",
+              "rawEntry": "Itinerary – ভ্রমণের পরিকল্পনা; গমনপথ ।"
+            },
+            {
+              "word": "Agenda",
+              "meaning": "আলোচ্যসূচি",
+              "column": "right",
+              "rawEntry": "Agenda – আলোচ্যসূচি ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Offensive – কটু; অশোভন । | Sober – আত্মনিয়ন্ত্রিত; সংযমী; মিতাচারী ।",
+          "entries": [
+            {
+              "word": "Offensive",
+              "meaning": "কটু; অশোভন",
+              "column": "left",
+              "rawEntry": "Offensive – কটু; অশোভন ।"
+            },
+            {
+              "word": "Sober",
+              "meaning": "আত্মনিয়ন্ত্রিত; সংযমী; মিতাচারী",
+              "column": "right",
+              "rawEntry": "Sober – আত্মনিয়ন্ত্রিত; সংযমী; মিতাচারী ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.178",
+      "pdfPage": 26,
+      "bookPage": "49",
+      "side": "R",
+      "originalHeading": "Modhumoti Bank Ltd. (PO) – 2017",
+      "normalizedExamName": "Modhumoti Bank Ltd. Probationary Officer (PO) - 2017",
+      "organization": "Modhumoti Bank Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Frequency – পুনঃপুন সংঘটন; ঘন-ঘন । | Rarity – বিরল; বিরলতা ।",
+          "entries": [
+            {
+              "word": "Frequency",
+              "meaning": "পুনঃপুন সংঘটন; ঘন-ঘন",
+              "column": "left",
+              "rawEntry": "Frequency – পুনঃপুন সংঘটন; ঘন-ঘন ।"
+            },
+            {
+              "word": "Rarity",
+              "meaning": "বিরল; বিরলতা",
+              "column": "right",
+              "rawEntry": "Rarity – বিরল; বিরলতা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Amalgamate – (শ্রেণী, সমাজ, জাতি, ব্যবসায়িক প্রতিষ্ঠান সম্বন্ধে) মেশানো; যুক্ত করা; মিলিত করা ।",
+          "entries": [
+            {
+              "word": "Amalgamate",
+              "meaning": "(শ্রেণী, সমাজ, জাতি, ব্যবসায়িক প্রতিষ্ঠান সম্বন্ধে) মেশানো; যুক্ত করা; মিলিত করা",
+              "column": "single",
+              "rawEntry": "Amalgamate – (শ্রেণী, সমাজ, জাতি, ব্যবসায়িক প্রতিষ্ঠান সম্বন্ধে) মেশানো; যুক্ত করা; মিলিত করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Separate – বিভক্ত; পৃথক; বিচ্ছিন্ন; আলাদা । | Arrhythmic – অনিয়মিত ।",
+          "entries": [
+            {
+              "word": "Separate",
+              "meaning": "বিভক্ত; পৃথক; বিচ্ছিন্ন; আলাদা",
+              "column": "left",
+              "rawEntry": "Separate – বিভক্ত; পৃথক; বিচ্ছিন্ন; আলাদা ।"
+            },
+            {
+              "word": "Arrhythmic",
+              "meaning": "অনিয়মিত",
+              "column": "right",
+              "rawEntry": "Arrhythmic – অনিয়মিত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Blithe – হাসিখুশি; প্রফুল্ল; আনন্দিত । | Grave – গুরুতর; সমাধি; খোদাই করা ।",
+          "entries": [
+            {
+              "word": "Blithe",
+              "meaning": "হাসিখুশি; প্রফুল্ল; আনন্দিত",
+              "column": "left",
+              "rawEntry": "Blithe – হাসিখুশি; প্রফুল্ল; আনন্দিত ।"
+            },
+            {
+              "word": "Grave",
+              "meaning": "গুরুতর; সমাধি; খোদাই করা",
+              "column": "right",
+              "rawEntry": "Grave – গুরুতর; সমাধি; খোদাই করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Polemical – বিবাদপ্রিয়; বিতর্কমূলক । | Conciliatory – বিরোধ দূর করে এমন ।",
+          "entries": [
+            {
+              "word": "Polemical",
+              "meaning": "বিবাদপ্রিয়; বিতর্কমূলক",
+              "column": "left",
+              "rawEntry": "Polemical – বিবাদপ্রিয়; বিতর্কমূলক ।"
+            },
+            {
+              "word": "Conciliatory",
+              "meaning": "বিরোধ দূর করে এমন",
+              "column": "right",
+              "rawEntry": "Conciliatory – বিরোধ দূর করে এমন ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Fragile – ভঙ্গুর । | Erratic – আচরণে স্থূল; কথাবার্তায় অসাবধানী ।",
+          "entries": [
+            {
+              "word": "Fragile",
+              "meaning": "ভঙ্গুর",
+              "column": "left",
+              "rawEntry": "Fragile – ভঙ্গুর ।"
+            },
+            {
+              "word": "Erratic",
+              "meaning": "আচরণে স্থূল; কথাবার্তায় অসাবধানী",
+              "column": "right",
+              "rawEntry": "Erratic – আচরণে স্থূল; কথাবার্তায় অসাবধানী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Mutter – বিড়বিড় করে বলা । | Indistinct – অস্ফুট; অস্পষ্ট ।",
+          "entries": [
+            {
+              "word": "Mutter",
+              "meaning": "বিড়বিড় করে বলা",
+              "column": "left",
+              "rawEntry": "Mutter – বিড়বিড় করে বলা ।"
+            },
+            {
+              "word": "Indistinct",
+              "meaning": "অস্ফুট; অস্পষ্ট",
+              "column": "right",
+              "rawEntry": "Indistinct – অস্ফুট; অস্পষ্ট ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Drone – ক্লান্তিকর বা একঘেয়েভাবে কথা বলা । | Obligatory – আইন, বিধি অনুযায়ী বাধ্যতামূলক ।",
+          "entries": [
+            {
+              "word": "Drone",
+              "meaning": "ক্লান্তিকর বা একঘেয়েভাবে কথা বলা",
+              "column": "left",
+              "rawEntry": "Drone – ক্লান্তিকর বা একঘেয়েভাবে কথা বলা ।"
+            },
+            {
+              "word": "Obligatory",
+              "meaning": "আইন, বিধি অনুযায়ী বাধ্যতামূলক",
+              "column": "right",
+              "rawEntry": "Obligatory – আইন, বিধি অনুযায়ী বাধ্যতামূলক ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.179",
+      "pdfPage": 26,
+      "bookPage": "49",
+      "side": "R",
+      "originalHeading": "Bank Asia Ltd. (MT) – 2017",
+      "normalizedExamName": "Bank Asia Ltd. Management Trainee (MT) - 2017",
+      "organization": "Bank Asia Ltd.",
+      "position": "Management Trainee (MT)",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Adhere – লেগে থাকা/সংলগ্ন । | Detach – কোন কিছু খুলে ফেলা; পৃথক করা ।",
+          "entries": [
+            {
+              "word": "Adhere",
+              "meaning": "লেগে থাকা/সংলগ্ন",
+              "column": "left",
+              "rawEntry": "Adhere – লেগে থাকা/সংলগ্ন ।"
+            },
+            {
+              "word": "Detach",
+              "meaning": "কোন কিছু খুলে ফেলা; পৃথক করা",
+              "column": "right",
+              "rawEntry": "Detach – কোন কিছু খুলে ফেলা; পৃথক করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Effrontery – নির্লজ্জ সাহস; ঔদ্ধত্য । | Deference – অন্যের ইচ্ছার কাছে নতি স্বীকার ।",
+          "entries": [
+            {
+              "word": "Effrontery",
+              "meaning": "নির্লজ্জ সাহস; ঔদ্ধত্য",
+              "column": "left",
+              "rawEntry": "Effrontery – নির্লজ্জ সাহস; ঔদ্ধত্য ।"
+            },
+            {
+              "word": "Deference",
+              "meaning": "অন্যের ইচ্ছার কাছে নতি স্বীকার",
+              "column": "right",
+              "rawEntry": "Deference – অন্যের ইচ্ছার কাছে নতি স্বীকার ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Obdurate – একগুঁয়ে; অনমনীয় । | Complaisant – সৌজন্যপূর্ণ ।",
+          "entries": [
+            {
+              "word": "Obdurate",
+              "meaning": "একগুঁয়ে; অনমনীয়",
+              "column": "left",
+              "rawEntry": "Obdurate – একগুঁয়ে; অনমনীয় ।"
+            },
+            {
+              "word": "Complaisant",
+              "meaning": "সৌজন্যপূর্ণ",
+              "column": "right",
+              "rawEntry": "Complaisant – সৌজন্যপূর্ণ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Aver – দৃঢ় কণ্ঠে স্বীকার করা / নিশ্চয়তা সহকারে বলা । | Recent – সাম্প্রতিক; ইদানীন্তন ।",
+          "entries": [
+            {
+              "word": "Aver",
+              "meaning": "দৃঢ় কণ্ঠে স্বীকার করা / নিশ্চয়তা সহকারে বলা",
+              "column": "left",
+              "rawEntry": "Aver – দৃঢ় কণ্ঠে স্বীকার করা / নিশ্চয়তা সহকারে বলা ।"
+            },
+            {
+              "word": "Recent",
+              "meaning": "সাম্প্রতিক; ইদানীন্তন",
+              "column": "right",
+              "rawEntry": "Recent – সাম্প্রতিক; ইদানীন্তন ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Supine – নিষ্কর্মা; অকর্মা; অলস; শুয়ে থাকা । | Vigilant – সতর্ক ।",
+          "entries": [
+            {
+              "word": "Supine",
+              "meaning": "নিষ্কর্মা; অকর্মা; অলস; শুয়ে থাকা",
+              "column": "left",
+              "rawEntry": "Supine – নিষ্কর্মা; অকর্মা; অলস; শুয়ে থাকা ।"
+            },
+            {
+              "word": "Vigilant",
+              "meaning": "সতর্ক",
+              "column": "right",
+              "rawEntry": "Vigilant – সতর্ক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Prune – কাটা । | Trim – ছাঁটা/কাঁটা ।",
+          "entries": [
+            {
+              "word": "Prune",
+              "meaning": "কাটা",
+              "column": "left",
+              "rawEntry": "Prune – কাটা ।"
+            },
+            {
+              "word": "Trim",
+              "meaning": "ছাঁটা/কাঁটা",
+              "column": "right",
+              "rawEntry": "Trim – ছাঁটা/কাঁটা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Antibiotic – জীবাণু-নাশক । | Coagulant – জমাট বাঁধাতে সাহায্যকারক ।",
+          "entries": [
+            {
+              "word": "Antibiotic",
+              "meaning": "জীবাণু-নাশক",
+              "column": "left",
+              "rawEntry": "Antibiotic – জীবাণু-নাশক ।"
+            },
+            {
+              "word": "Coagulant",
+              "meaning": "জমাট বাঁধাতে সাহায্যকারক",
+              "column": "right",
+              "rawEntry": "Coagulant – জমাট বাঁধাতে সাহায্যকারক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Eulogy – প্রশংসামূলক কথা লেখা । | Praise – প্রশংসা করা; তারিফ করা ।",
+          "entries": [
+            {
+              "word": "Eulogy",
+              "meaning": "প্রশংসামূলক কথা লেখা",
+              "column": "left",
+              "rawEntry": "Eulogy – প্রশংসামূলক কথা লেখা ।"
+            },
+            {
+              "word": "Praise",
+              "meaning": "প্রশংসা করা; তারিফ করা",
+              "column": "right",
+              "rawEntry": "Praise – প্রশংসা করা; তারিফ করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "rawText": "Enzyme – এক ধরনের জৈব রাসায়নিক পদার্থ যা নিজে পরিবর্তিত না হয়ে অন্য পদার্থের পরিবর্তন সাধন করে ।",
+          "entries": [
+            {
+              "word": "Enzyme",
+              "meaning": "এক ধরনের জৈব রাসায়নিক পদার্থ যা নিজে পরিবর্তিত না হয়ে অন্য পদার্থের পরিবর্তন সাধন করে",
+              "column": "single",
+              "rawEntry": "Enzyme – এক ধরনের জৈব রাসায়নিক পদার্থ যা নিজে পরিবর্তিত না হয়ে অন্য পদার্থের পরিবর্তন সাধন করে ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.180",
+      "pdfPage": 27,
+      "bookPage": "50",
+      "side": "L",
+      "originalHeading": "Agrani Bank Ltd. (SO) – 2017",
+      "normalizedExamName": "Agrani Bank Ltd. Senior Officer (SO) - 2017",
+      "organization": "Agrani Bank Ltd.",
+      "position": "Senior Officer (SO)",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Judge – পরম বিচারক; বিচারকের কাজ করা । | Blueprint – নকশা ।",
+          "entries": [
+            {
+              "word": "Judge",
+              "meaning": "পরম বিচারক; বিচারকের কাজ করা",
+              "column": "left",
+              "rawEntry": "Judge – পরম বিচারক; বিচারকের কাজ করা ।"
+            },
+            {
+              "word": "Blueprint",
+              "meaning": "নকশা",
+              "column": "right",
+              "rawEntry": "Blueprint – নকশা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Obverse – উল্টা মুখ; প্রতিপক্ষ । | Reverse – পরস্পরবিরোধী ।",
+          "entries": [
+            {
+              "word": "Obverse",
+              "meaning": "উল্টা মুখ; প্রতিপক্ষ",
+              "column": "left",
+              "rawEntry": "Obverse – উল্টা মুখ; প্রতিপক্ষ ।"
+            },
+            {
+              "word": "Reverse",
+              "meaning": "পরস্পরবিরোধী",
+              "column": "right",
+              "rawEntry": "Reverse – পরস্পরবিরোধী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Denunciation – অভিযোগজ্ঞাপন; অভিযুক্তকরণ । | Perverse – (ব্যক্তির ক্ষেত্রে) স্বেচ্ছায় বিপথগামী ।",
+          "entries": [
+            {
+              "word": "Denunciation",
+              "meaning": "অভিযোগজ্ঞাপন; অভিযুক্তকরণ",
+              "column": "left",
+              "rawEntry": "Denunciation – অভিযোগজ্ঞাপন; অভিযুক্তকরণ ।"
+            },
+            {
+              "word": "Perverse",
+              "meaning": "(ব্যক্তির ক্ষেত্রে) স্বেচ্ছায় বিপথগামী",
+              "column": "right",
+              "rawEntry": "Perverse – (ব্যক্তির ক্ষেত্রে) স্বেচ্ছায় বিপথগামী ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.181",
+      "pdfPage": 27,
+      "bookPage": "50",
+      "side": "L",
+      "originalHeading": "Social Islami Bank Ltd. (PO) – 2017",
+      "normalizedExamName": "Social Islami Bank Ltd. Probationary Officer (PO) - 2017",
+      "organization": "Social Islami Bank Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Cadge – ভিক্ষা করা । | Conceal – গোপন করা; লুকিয়ে রাখা ।",
+          "entries": [
+            {
+              "word": "Cadge",
+              "meaning": "ভিক্ষা করা",
+              "column": "left",
+              "rawEntry": "Cadge – ভিক্ষা করা ।"
+            },
+            {
+              "word": "Conceal",
+              "meaning": "গোপন করা; লুকিয়ে রাখা",
+              "column": "right",
+              "rawEntry": "Conceal – গোপন করা; লুকিয়ে রাখা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Arbitrate – সালিস দ্বারা নিষ্পত্তি করা; মধ্যস্থতা করা । | Commingle – সহমিশ্রিত করা ।",
+          "entries": [
+            {
+              "word": "Arbitrate",
+              "meaning": "সালিস দ্বারা নিষ্পত্তি করা; মধ্যস্থতা করা",
+              "column": "left",
+              "rawEntry": "Arbitrate – সালিস দ্বারা নিষ্পত্তি করা; মধ্যস্থতা করা ।"
+            },
+            {
+              "word": "Commingle",
+              "meaning": "সহমিশ্রিত করা",
+              "column": "right",
+              "rawEntry": "Commingle – সহমিশ্রিত করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Specious – আপাত দৃষ্টিতে যথার্থ বা সত্য বলে মনে হলেও প্রতারণা মূলক ।",
+          "entries": [
+            {
+              "word": "Specious",
+              "meaning": "আপাত দৃষ্টিতে যথার্থ বা সত্য বলে মনে হলেও প্রতারণা মূলক",
+              "column": "single",
+              "rawEntry": "Specious – আপাত দৃষ্টিতে যথার্থ বা সত্য বলে মনে হলেও প্রতারণা মূলক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Unfeigned – অকৃত্রিম; অকপট । | Agreeable – মনোজ্ঞ; প্রীতিকর; মনোরম ।",
+          "entries": [
+            {
+              "word": "Unfeigned",
+              "meaning": "অকৃত্রিম; অকপট",
+              "column": "left",
+              "rawEntry": "Unfeigned – অকৃত্রিম; অকপট ।"
+            },
+            {
+              "word": "Agreeable",
+              "meaning": "মনোজ্ঞ; প্রীতিকর; মনোরম",
+              "column": "right",
+              "rawEntry": "Agreeable – মনোজ্ঞ; প্রীতিকর; মনোরম ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Quotidian – দৈনন্দিন; প্রাত্যহিক । | Extraordinary – অসাধারণ; সাধারণ নয় এমন বিশিষ্ট ।",
+          "entries": [
+            {
+              "word": "Quotidian",
+              "meaning": "দৈনন্দিন; প্রাত্যহিক",
+              "column": "left",
+              "rawEntry": "Quotidian – দৈনন্দিন; প্রাত্যহিক ।"
+            },
+            {
+              "word": "Extraordinary",
+              "meaning": "অসাধারণ; সাধারণ নয় এমন বিশিষ্ট",
+              "column": "right",
+              "rawEntry": "Extraordinary – অসাধারণ; সাধারণ নয় এমন বিশিষ্ট ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Dilate – প্রসারিত হওয়া বা বড়ো করা । | Bend – বাঁকানো; বাঁকা করা ।",
+          "entries": [
+            {
+              "word": "Dilate",
+              "meaning": "প্রসারিত হওয়া বা বড়ো করা",
+              "column": "left",
+              "rawEntry": "Dilate – প্রসারিত হওয়া বা বড়ো করা ।"
+            },
+            {
+              "word": "Bend",
+              "meaning": "বাঁকানো; বাঁকা করা",
+              "column": "right",
+              "rawEntry": "Bend – বাঁকানো; বাঁকা করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Jeer – উপহাস/বিদ্রূপ করা । | Derision – তামাসা; পরিহাস ।",
+          "entries": [
+            {
+              "word": "Jeer",
+              "meaning": "উপহাস/বিদ্রূপ করা",
+              "column": "left",
+              "rawEntry": "Jeer – উপহাস/বিদ্রূপ করা ।"
+            },
+            {
+              "word": "Derision",
+              "meaning": "তামাসা; পরিহাস",
+              "column": "right",
+              "rawEntry": "Derision – তামাসা; পরিহাস ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Censure – কাউকে (কোনো কিছুর জন্য) সমালোচনা করা । | Reprimand – কঠোর তিরস্কার করা ।",
+          "entries": [
+            {
+              "word": "Censure",
+              "meaning": "কাউকে (কোনো কিছুর জন্য) সমালোচনা করা",
+              "column": "left",
+              "rawEntry": "Censure – কাউকে (কোনো কিছুর জন্য) সমালোচনা করা ।"
+            },
+            {
+              "word": "Reprimand",
+              "meaning": "কঠোর তিরস্কার করা",
+              "column": "right",
+              "rawEntry": "Reprimand – কঠোর তিরস্কার করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "rawText": "Humility – বিনয়; বিনম্রতা । | Supplicant – যাচক; শরণার্থী ।",
+          "entries": [
+            {
+              "word": "Humility",
+              "meaning": "বিনয়; বিনম্রতা",
+              "column": "left",
+              "rawEntry": "Humility – বিনয়; বিনম্রতা ।"
+            },
+            {
+              "word": "Supplicant",
+              "meaning": "যাচক; শরণার্থী",
+              "column": "right",
+              "rawEntry": "Supplicant – যাচক; শরণার্থী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "rawText": "Resistance – প্রতিরোধক্ষমতা । | Adverse – প্রতিকূল; বিরুদ্ধে ।",
+          "entries": [
+            {
+              "word": "Resistance",
+              "meaning": "প্রতিরোধক্ষমতা",
+              "column": "left",
+              "rawEntry": "Resistance – প্রতিরোধক্ষমতা ।"
+            },
+            {
+              "word": "Adverse",
+              "meaning": "প্রতিকূল; বিরুদ্ধে",
+              "column": "right",
+              "rawEntry": "Adverse – প্রতিকূল; বিরুদ্ধে ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.182",
+      "pdfPage": 27,
+      "bookPage": "50",
+      "side": "L",
+      "originalHeading": "IFIC Bank Ltd. (MTO) – 2017",
+      "normalizedExamName": "IFIC Bank Ltd. Management Trainee Officer (MTO) - 2017",
+      "organization": "IFIC Bank Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Committee – বিশেষ কাজ সম্পাদনের জন্য নির্বাচিত ব্যক্তিবর্গ; সমিতি ।",
+          "entries": [
+            {
+              "word": "Committee",
+              "meaning": "বিশেষ কাজ সম্পাদনের জন্য নির্বাচিত ব্যক্তিবর্গ; সমিতি",
+              "column": "single",
+              "rawEntry": "Committee – বিশেষ কাজ সম্পাদনের জন্য নির্বাচিত ব্যক্তিবর্গ; সমিতি ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Humorous – রসাত্মক; সরস; হাস্য-রসাত্মক ।",
+          "entries": [
+            {
+              "word": "Humorous",
+              "meaning": "রসাত্মক; সরস; হাস্য-রসাত্মক",
+              "column": "single",
+              "rawEntry": "Humorous – রসাত্মক; সরস; হাস্য-রসাত্মক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Charge somebody with – কাউকে কোন কিছুর জন্য অভিযুক্ত করা ।",
+          "entries": [
+            {
+              "word": "Charge somebody with",
+              "meaning": "কাউকে কোন কিছুর জন্য অভিযুক্ত করা",
+              "column": "single",
+              "rawEntry": "Charge somebody with – কাউকে কোন কিছুর জন্য অভিযুক্ত করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Fire on/at – কাউকে লক্ষ্য করে গুলি নিক্ষেপ করা । | Head on – বিপদ আপদের মুখে অবিচলিত থাকা ।",
+          "entries": [
+            {
+              "word": "Fire on/at",
+              "meaning": "কাউকে লক্ষ্য করে গুলি নিক্ষেপ করা",
+              "column": "left",
+              "rawEntry": "Fire on/at – কাউকে লক্ষ্য করে গুলি নিক্ষেপ করা ।"
+            },
+            {
+              "word": "Head on",
+              "meaning": "বিপদ আপদের মুখে অবিচলিত থাকা",
+              "column": "right",
+              "rawEntry": "Head on – বিপদ আপদের মুখে অবিচলিত থাকা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Disavow – অস্বীকার করা । | Provide – যথাযথ প্রস্তুতি গ্রহণ করা; ভরণপোষণ করা ।",
+          "entries": [
+            {
+              "word": "Disavow",
+              "meaning": "অস্বীকার করা",
+              "column": "left",
+              "rawEntry": "Disavow – অস্বীকার করা ।"
+            },
+            {
+              "word": "Provide",
+              "meaning": "যথাযথ প্রস্তুতি গ্রহণ করা; ভরণপোষণ করা",
+              "column": "right",
+              "rawEntry": "Provide – যথাযথ প্রস্তুতি গ্রহণ করা; ভরণপোষণ করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Distinguished – বিশিষ্ট; স্বতন্ত্র; সম্মানিত । | Immature – অপরিপক্ক ।",
+          "entries": [
+            {
+              "word": "Distinguished",
+              "meaning": "বিশিষ্ট; স্বতন্ত্র; সম্মানিত",
+              "column": "left",
+              "rawEntry": "Distinguished – বিশিষ্ট; স্বতন্ত্র; সম্মানিত ।"
+            },
+            {
+              "word": "Immature",
+              "meaning": "অপরিপক্ক",
+              "column": "right",
+              "rawEntry": "Immature – অপরিপক্ক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Dormant – সুপ্ত; অবিকশিত । | Inactive – অকর্মঠ ।",
+          "entries": [
+            {
+              "word": "Dormant",
+              "meaning": "সুপ্ত; অবিকশিত",
+              "column": "left",
+              "rawEntry": "Dormant – সুপ্ত; অবিকশিত ।"
+            },
+            {
+              "word": "Inactive",
+              "meaning": "অকর্মঠ",
+              "column": "right",
+              "rawEntry": "Inactive – অকর্মঠ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Dog days – বছরের উষ্ণতম সময় (জুলাই-আগস্ট) । | Go to the dogs – গোল্লায় যাওয়া ।",
+          "entries": [
+            {
+              "word": "Dog days",
+              "meaning": "বছরের উষ্ণতম সময় (জুলাই-আগস্ট)",
+              "column": "left",
+              "rawEntry": "Dog days – বছরের উষ্ণতম সময় (জুলাই-আগস্ট) ।"
+            },
+            {
+              "word": "Go to the dogs",
+              "meaning": "গোল্লায় যাওয়া",
+              "column": "right",
+              "rawEntry": "Go to the dogs – গোল্লায় যাওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "rawText": "Dog body – কলুর বলদ । | Dog tired – অতিশয় ক্লান্ত ।",
+          "entries": [
+            {
+              "word": "Dog body",
+              "meaning": "কলুর বলদ",
+              "column": "left",
+              "rawEntry": "Dog body – কলুর বলদ ।"
+            },
+            {
+              "word": "Dog tired",
+              "meaning": "অতিশয় ক্লান্ত",
+              "column": "right",
+              "rawEntry": "Dog tired – অতিশয় ক্লান্ত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "rawText": "Dog watch – বিকেল ৪টা থেকে সন্ধ্যা ৬টা বা সন্ধ্যা ৬টা থেকে রাত ৮টা পর্যন্ত জাহাজের প্রহরা ।",
+          "entries": [
+            {
+              "word": "Dog watch",
+              "meaning": "বিকেল ৪টা থেকে সন্ধ্যা ৬টা বা সন্ধ্যা ৬টা থেকে রাত ৮টা পর্যন্ত জাহাজের প্রহরা",
+              "column": "single",
+              "rawEntry": "Dog watch – বিকেল ৪টা থেকে সন্ধ্যা ৬টা বা সন্ধ্যা ৬টা থেকে রাত ৮টা পর্যন্ত জাহাজের প্রহরা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 11,
+          "rawText": "Sow – জমিতে বীজ বপন করা । | Harvest – ফসল কাটা ও ঘরে তোলার কাজ ।",
+          "entries": [
+            {
+              "word": "Sow",
+              "meaning": "জমিতে বীজ বপন করা",
+              "column": "left",
+              "rawEntry": "Sow – জমিতে বীজ বপন করা ।"
+            },
+            {
+              "word": "Harvest",
+              "meaning": "ফসল কাটা ও ঘরে তোলার কাজ",
+              "column": "right",
+              "rawEntry": "Harvest – ফসল কাটা ও ঘরে তোলার কাজ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 12,
+          "rawText": "Menace – বিপদ; হুমকি; ভীতি । | Sanctuary – মসজিদের মতো পবিত্র স্থান ।",
+          "entries": [
+            {
+              "word": "Menace",
+              "meaning": "বিপদ; হুমকি; ভীতি",
+              "column": "left",
+              "rawEntry": "Menace – বিপদ; হুমকি; ভীতি ।"
+            },
+            {
+              "word": "Sanctuary",
+              "meaning": "মসজিদের মতো পবিত্র স্থান",
+              "column": "right",
+              "rawEntry": "Sanctuary – মসজিদের মতো পবিত্র স্থান ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.183",
+      "pdfPage": 27,
+      "bookPage": "51",
+      "side": "R",
+      "originalHeading": "Pubali Bank Ltd. (SO) – 2017",
+      "normalizedExamName": "Pubali Bank Ltd. Senior Officer (SO) - 2017",
+      "organization": "Pubali Bank Ltd.",
+      "position": "Senior Officer (SO)",
+      "year": 2017,
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Pacific – শান্তিপূর্ণ; শান্ত; শান্তিকামী বা শান্তিপ্রিয় । | Tranquil – শান্ত; চুপচাপ ।",
+          "entries": [
+            {
+              "word": "Pacific",
+              "meaning": "শান্তিপূর্ণ; শান্ত; শান্তিকামী বা শান্তিপ্রিয়",
+              "column": "left",
+              "rawEntry": "Pacific – শান্তিপূর্ণ; শান্ত; শান্তিকামী বা শান্তিপ্রিয় ।"
+            },
+            {
+              "word": "Tranquil",
+              "meaning": "শান্ত; চুপচাপ",
+              "column": "right",
+              "rawEntry": "Tranquil – শান্ত; চুপচাপ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Ponderous – ভারী; গুরুভার; স্থূলকার । | Unthoughtful – চিন্তার উদ্রেক করে না এমন ।",
+          "entries": [
+            {
+              "word": "Ponderous",
+              "meaning": "ভারী; গুরুভার; স্থূলকার",
+              "column": "left",
+              "rawEntry": "Ponderous – ভারী; গুরুভার; স্থূলকার ।",
+              "editorialNote": "Book prints 'স্থূলকার' (likely misprint for 'স্থূলকায়')."
+            },
+            {
+              "word": "Unthoughtful",
+              "meaning": "চিন্তার উদ্রেক করে না এমন",
+              "column": "right",
+              "rawEntry": "Unthoughtful – চিন্তার উদ্রেক করে না এমন ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Solace – সান্ত্বনা; প্রবোধ । | Consolation – সান্ত্বনা; প্রবোধ ।",
+          "entries": [
+            {
+              "word": "Solace",
+              "meaning": "সান্ত্বনা; প্রবোধ",
+              "column": "left",
+              "rawEntry": "Solace – সান্ত্বনা; প্রবোধ ।"
+            },
+            {
+              "word": "Consolation",
+              "meaning": "সান্ত্বনা; প্রবোধ",
+              "column": "right",
+              "rawEntry": "Consolation – সান্ত্বনা; প্রবোধ ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Tortuous – আঁকাবাঁকা, পেঁচানো । | Compound – দুই/ততোধিক সংযুক্ত অংশ নিয়ে গঠিত ।",
+          "entries": [
+            {
+              "word": "Tortuous",
+              "meaning": "আঁকাবাঁকা, পেঁচানো",
+              "column": "left",
+              "rawEntry": "Tortuous – আঁকাবাঁকা, পেঁচানো ।"
+            },
+            {
+              "word": "Compound",
+              "meaning": "দুই/ততোধিক সংযুক্ত অংশ নিয়ে গঠিত",
+              "column": "right",
+              "rawEntry": "Compound – দুই/ততোধিক সংযুক্ত অংশ নিয়ে গঠিত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Desiccate – শুষ্ক করা । | Dehydrate – জলশূন্য/ আর্দ্রতামুক্ত করা ।",
+          "entries": [
+            {
+              "word": "Desiccate",
+              "meaning": "শুষ্ক করা",
+              "column": "left",
+              "rawEntry": "Desiccate – শুষ্ক করা ।"
+            },
+            {
+              "word": "Dehydrate",
+              "meaning": "জলশূন্য/ আর্দ্রতামুক্ত করা",
+              "column": "right",
+              "rawEntry": "Dehydrate – জলশূন্য/ আর্দ্রতামুক্ত করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Inconsequent – তুচ্ছ; নগণ্য । | Doubtful – সন্দিগ্ধ; দ্বিধাগ্রস্থ; অনিশ্চিত ।",
+          "entries": [
+            {
+              "word": "Inconsequent",
+              "meaning": "তুচ্ছ; নগণ্য",
+              "column": "left",
+              "rawEntry": "Inconsequent – তুচ্ছ; নগণ্য ।"
+            },
+            {
+              "word": "Doubtful",
+              "meaning": "সন্দিগ্ধ; দ্বিধাগ্রস্থ; অনিশ্চিত",
+              "column": "right",
+              "rawEntry": "Doubtful – সন্দিগ্ধ; দ্বিধাগ্রস্থ; অনিশ্চিত ।",
+              "editorialNote": "Book prints 'দ্বিধাগ্রস্থ' (spelling variant of 'দ্বিধাগ্রস্ত')."
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Exacting – কঠোর; কড়া; অধিক চাহিদাসম্পন্ন । | Effortless – উদ্যমহীন; বিনা-প্রচেষ্টায় ।",
+          "entries": [
+            {
+              "word": "Exacting",
+              "meaning": "কঠোর; কড়া; অধিক চাহিদাসম্পন্ন",
+              "column": "left",
+              "rawEntry": "Exacting – কঠোর; কড়া; অধিক চাহিদাসম্পন্ন ।"
+            },
+            {
+              "word": "Effortless",
+              "meaning": "উদ্যমহীন; বিনা-প্রচেষ্টায়",
+              "column": "right",
+              "rawEntry": "Effortless – উদ্যমহীন; বিনা-প্রচেষ্টায় ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Fallow – পতিত (জমি) । | Barbaric – বর্বরোচিত; অমার্জিত; অসভ্য ।",
+          "entries": [
+            {
+              "word": "Fallow",
+              "meaning": "পতিত (জমি)",
+              "column": "left",
+              "rawEntry": "Fallow – পতিত (জমি) ।"
+            },
+            {
+              "word": "Barbaric",
+              "meaning": "বর্বরোচিত; অমার্জিত; অসভ্য",
+              "column": "right",
+              "rawEntry": "Barbaric – বর্বরোচিত; অমার্জিত; অসভ্য ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "rawText": "Misologist – শিক্ষা ও জ্ঞান অর্জনে অনিচ্ছুক ব্যক্তি । | Misogynist – নারী বিদ্বেষী ।",
+          "entries": [
+            {
+              "word": "Misologist",
+              "meaning": "শিক্ষা ও জ্ঞান অর্জনে অনিচ্ছুক ব্যক্তি",
+              "column": "left",
+              "rawEntry": "Misologist – শিক্ষা ও জ্ঞান অর্জনে অনিচ্ছুক ব্যক্তি ।"
+            },
+            {
+              "word": "Misogynist",
+              "meaning": "নারী বিদ্বেষী",
+              "column": "right",
+              "rawEntry": "Misogynist – নারী বিদ্বেষী ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "rawText": "Blizzard – ভয়ঙ্কর ও প্রবল তুষারঝড় । | Fog – কুয়াশা ।",
+          "entries": [
+            {
+              "word": "Blizzard",
+              "meaning": "ভয়ঙ্কর ও প্রবল তুষারঝড়",
+              "column": "left",
+              "rawEntry": "Blizzard – ভয়ঙ্কর ও প্রবল তুষারঝড় ।"
+            },
+            {
+              "word": "Fog",
+              "meaning": "কুয়াশা",
+              "column": "right",
+              "rawEntry": "Fog – কুয়াশা ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.184",
+      "pdfPage": 27,
+      "bookPage": "51",
+      "side": "R",
+      "originalHeading": "Mutual Bank Ltd. (MT) – 2017",
+      "normalizedExamName": "Mutual Trust Bank Ltd. Management Trainee (MT) - 2017",
+      "organization": "Mutual Trust Bank Ltd.",
+      "position": "Management Trainee (MT)",
+      "year": 2017,
+      "editorialNote": "Original heading omits 'Trust', printing 'Mutual Bank Ltd.'.",
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "rawText": "Pluck – সফল হতে প্রবল ইচ্ছা এবং সাহস । | Quit – হাল ছেড়ে দেয়া ।",
+          "entries": [
+            {
+              "word": "Pluck",
+              "meaning": "সফল হতে প্রবল ইচ্ছা এবং সাহস",
+              "column": "left",
+              "rawEntry": "Pluck – সফল হতে প্রবল ইচ্ছা এবং সাহস ।"
+            },
+            {
+              "word": "Quit",
+              "meaning": "হাল ছেড়ে দেয়া",
+              "column": "right",
+              "rawEntry": "Quit – হাল ছেড়ে দেয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "rawText": "Charm – আকর্ষণীয়তা; মনোহারিতা । | Grovel – নিজেকে ছোট করা ।",
+          "entries": [
+            {
+              "word": "Charm",
+              "meaning": "আকর্ষণীয়তা; মনোহারিতা",
+              "column": "left",
+              "rawEntry": "Charm – আকর্ষণীয়তা; মনোহারিতা ।"
+            },
+            {
+              "word": "Grovel",
+              "meaning": "নিজেকে ছোট করা",
+              "column": "right",
+              "rawEntry": "Grovel – নিজেকে ছোট করা ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "rawText": "Malapropism – শব্দের হাস্যকর অপব্যবহার । | Verbal – শব্দঘটিত, বাচক ।",
+          "entries": [
+            {
+              "word": "Malapropism",
+              "meaning": "শব্দের হাস্যকর অপব্যবহার",
+              "column": "left",
+              "rawEntry": "Malapropism – শব্দের হাস্যকর অপব্যবহার ।"
+            },
+            {
+              "word": "Verbal",
+              "meaning": "শব্দঘটিত, বাচক",
+              "column": "right",
+              "rawEntry": "Verbal – শব্দঘটিত, বাচক ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "rawText": "Feint – ভান করা । | Martial – যুদ্ধবিষয়ক; যুদ্ধসংক্রান্ত ।",
+          "entries": [
+            {
+              "word": "Feint",
+              "meaning": "ভান করা",
+              "column": "left",
+              "rawEntry": "Feint – ভান করা ।"
+            },
+            {
+              "word": "Martial",
+              "meaning": "যুদ্ধবিষয়ক; যুদ্ধসংক্রান্ত",
+              "column": "right",
+              "rawEntry": "Martial – যুদ্ধবিষয়ক; যুদ্ধসংক্রান্ত ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "rawText": "Lubricate – (যন্ত্রাংশে) তেল দেওয়া । | Abrasion – ঘষে-তোলা; ঘষটানি ।",
+          "entries": [
+            {
+              "word": "Lubricate",
+              "meaning": "(যন্ত্রাংশে) তেল দেওয়া",
+              "column": "left",
+              "rawEntry": "Lubricate – (যন্ত্রাংশে) তেল দেওয়া ।"
+            },
+            {
+              "word": "Abrasion",
+              "meaning": "ঘষে-তোলা; ঘষটানি",
+              "column": "right",
+              "rawEntry": "Abrasion – ঘষে-তোলা; ঘষটানি ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "rawText": "Seal – (গালা ইত্যাদি) মোহর; সিলমোহর । | Leakage – যে ছিদ্র দিয়ে তরল বা গ্যাস বের হয় ।",
+          "entries": [
+            {
+              "word": "Seal",
+              "meaning": "(গালা ইত্যাদি) মোহর; সিলমোহর",
+              "column": "left",
+              "rawEntry": "Seal – (গালা ইত্যাদি) মোহর; সিলমোহর ।"
+            },
+            {
+              "word": "Leakage",
+              "meaning": "যে ছিদ্র দিয়ে তরল বা গ্যাস বের হয়",
+              "column": "right",
+              "rawEntry": "Leakage – যে ছিদ্র দিয়ে তরল বা গ্যাস বের হয় ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "rawText": "Tamp – আস্তে আস্তে হালকা আঘাত করে নিচে বসিয়ে দেওয়া ।",
+          "entries": [
+            {
+              "word": "Tamp",
+              "meaning": "আস্তে আস্তে হালকা আঘাত করে নিচে বসিয়ে দেওয়া",
+              "column": "single",
+              "rawEntry": "Tamp – আস্তে আস্তে হালকা আঘাত করে নিচে বসিয়ে দেওয়া ।"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "rawText": "Decomposition – পৃথককরণ । | Adhesion – সংযুক্ত বা সংশ্লিষ্ট হওয়া ।",
+          "entries": [
+            {
+              "word": "Decomposition",
+              "meaning": "পৃথককরণ",
+              "column": "left",
+              "rawEntry": "Decomposition – পৃথককরণ ।"
+            },
+            {
+              "word": "Adhesion",
+              "meaning": "সংযুক্ত বা সংশ্লিষ্ট হওয়া",
+              "column": "right",
+              "rawEntry": "Adhesion – সংযুক্ত বা সংশ্লিষ্ট হওয়া ।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

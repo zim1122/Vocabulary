@@ -1,0 +1,2711 @@
+{
+  "batch": "p2_d",
+  "part": 2,
+  "bookPages": "32-41",
+  "pdfPages": "44-48",
+  "questionRange": "176-234",
+  "exams": [
+    {
+      "examOrderInBatch": 1,
+      "continuationOfExam": "Rupali Bank Ltd. (Officer) – 2010",
+      "originalHeading": null,
+      "normalizedExamName": "Rupali Bank Ltd. (Officer) – 2010",
+      "organization": "Rupali Bank Ltd.",
+      "position": "Officer",
+      "year": 2010,
+      "bankType": "govt_bank",
+      "bookPages": "32",
+      "pdfPages": ["44_L"],
+      "questionRange": "176-177",
+      "questions": [
+        {
+          "uniqueKey": "b1-q176",
+          "questionNumber": 176,
+          "bookPage": 32,
+          "pdfPage": "44_L",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "meaning",
+          "stem": "The term 'cereal' is used to mean",
+          "targetWord": "cereal",
+          "options": {
+            "a": "fish",
+            "b": "series",
+            "c": "order",
+            "d": "grain",
+            "e": "queue"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Cereal",
+                "meaning": "শস্যদানা",
+                "synonym": null,
+                "rawCell": "Cereal – শস্যদানা"
+              },
+              {
+                "word": "Grain",
+                "meaning": "শস্যকণা",
+                "synonym": null,
+                "rawCell": "Grain – শস্যকণা"
+              },
+              {
+                "word": "Queue",
+                "meaning": "লাইন",
+                "synonym": null,
+                "rawCell": "Queue – লাইন"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q177",
+          "questionNumber": 177,
+          "bookPage": 32,
+          "pdfPage": "44_L",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "meaning",
+          "stem": "The meaning of the word 'craft' is",
+          "targetWord": "craft",
+          "options": {
+            "a": "skill",
+            "b": "moral",
+            "c": "fabric",
+            "d": "sketch",
+            "e": "outline"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Craft",
+                "meaning": "দক্ষতা",
+                "synonym": null,
+                "rawCell": "Craft – দক্ষতা"
+              },
+              {
+                "word": "Moral",
+                "meaning": "নৈতিকতা",
+                "synonym": null,
+                "rawCell": "Moral – নৈতিকতা"
+              }
+            ],
+            "prose": null
+          }
+        }
+      ]
+    },
+    {
+      "examOrderInBatch": 2,
+      "originalHeading": "Islami Bank Bangladesh Ltd. (PO) – 2010",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Probationary Officer (PO) – 2010",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2010,
+      "bankType": "private_bank",
+      "bookPages": "32-33",
+      "pdfPages": ["44_L", "44_R"],
+      "questionRange": "178-183",
+      "questions": [
+        {
+          "uniqueKey": "b1-q178",
+          "questionNumber": 178,
+          "bookPage": 32,
+          "pdfPage": "44_L",
+          "direction": "Choose the word or set of words for each blank that best fits the meaning of the sentence as a whole.",
+          "sectionDirection": "Choose the word or set of words for each blank that best fits the meaning of the sentence as a whole.",
+          "questionType": "sentence_completion",
+          "stem": "The significance of the Magna Carta lies not in its — provisions, but in its broader impact : it made the king subject to the law.",
+          "targetWord": "Revolutionary",
+          "options": {
+            "a": "Specific",
+            "b": "Revolutionary",
+            "c": "Implicit",
+            "d": "Controversial"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Specific",
+                "meaning": "নির্দিষ্ট",
+                "synonym": null,
+                "rawCell": "Specific – নির্দিষ্ট"
+              },
+              {
+                "word": "Revolutionary",
+                "meaning": "বৈপ্লবিক",
+                "synonym": null,
+                "rawCell": "Revolutionary – বৈপ্লবিক"
+              },
+              {
+                "word": "Implicit",
+                "meaning": "অন্তর্নিহিত",
+                "synonym": null,
+                "rawCell": "Implicit – অন্তর্নিহিত"
+              },
+              {
+                "word": "Controversial",
+                "meaning": "বিতর্কিত; বিতর্ক তুলতে পারে এমন",
+                "synonym": null,
+                "rawCell": "Controversial – বিতর্কিত; বিতর্ক তুলতে পারে এমন"
+              }
+            ],
+            "prose": "অনুবাদঃ Magna Carta এর গুরুত্ব বৈপ্লবিক আইনের ধারার মধ্যেই সীমাবদ্ধ ছিল না কিন্তু এর গুরুত্ব হচ্ছে এর মাধ্যমে সম্রাটকে আইনের আওতায় নিয়ে আসা সম্ভব হয়েছে।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q179",
+          "questionNumber": 179,
+          "bookPage": 32,
+          "pdfPage": "44_L",
+          "direction": null,
+          "sectionDirection": "Choose the word or set of words for each blank that best fits the meaning of the sentence as a whole.",
+          "questionType": "sentence_completion",
+          "stem": "This poetry is not —; it is more likely to appeal to an international audience than is poetry with strictly regional themes.",
+          "targetWord": "Provincial",
+          "options": {
+            "a": "Familiar",
+            "b": "Provincial",
+            "c": "Technical",
+            "d": "Democratic"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Familiar",
+                "meaning": "সুপরিচিত",
+                "synonym": null,
+                "rawCell": "Familiar – সুপরিচিত"
+              },
+              {
+                "word": "Provincial",
+                "meaning": "প্রাদেশিক",
+                "synonym": null,
+                "rawCell": "Provincial – প্রাদেশিক"
+              },
+              {
+                "word": "Technical",
+                "meaning": "প্রযুক্তি বিষয়ক; প্রায়োগিক",
+                "synonym": null,
+                "rawCell": "Technical – প্রযুক্তি বিষয়ক; প্রায়োগিক"
+              },
+              {
+                "word": "Democratic",
+                "meaning": "গণতান্ত্রিক",
+                "synonym": null,
+                "rawCell": "Democratic – গণতান্ত্রিক"
+              }
+            ],
+            "prose": "অনুবাদঃ এই কবিতা আঞ্চলিক/প্রাদেশিক কবিতা নয়; এর আবেদন হচ্ছে আন্তর্জাতিক শ্রোতাদের জন্য যদিও এই কবিতার আলোচ্য বিষয় আঞ্চলিক।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q180",
+          "questionNumber": 180,
+          "bookPage": 32,
+          "pdfPage": "44_L",
+          "direction": null,
+          "sectionDirection": "Choose the word or set of words for each blank that best fits the meaning of the sentence as a whole.",
+          "questionType": "double_blank",
+          "stem": "Experienced employers recognize that business students who can — different points of view are ultimately more effectively as managers than are the brilliant and original students who — dogmatically to their own formulations.",
+          "targetWord": "Assimilate — adhere",
+          "options": {
+            "a": "Discredit — revert",
+            "b": "Assimilate — adhere",
+            "c": "Impose — refer",
+            "d": "Advocate — relate"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": "Book prints 'more effectively as managers' (for 'more effective as managers') in the stem.",
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Discredit",
+                "meaning": "অখ্যাতি বা দুর্নাম",
+                "synonym": null,
+                "rawCell": "Discredit – অখ্যাতি বা দুর্নাম"
+              },
+              {
+                "word": "Revert",
+                "meaning": "(আগের অবস্থায়; বিষয়ে) প্রত্যাবর্তন করা",
+                "synonym": null,
+                "rawCell": "Revert – (আগের অবস্থায়; বিষয়ে) প্রত্যাবর্তন করা"
+              },
+              {
+                "word": "Assimilate",
+                "meaning": "(ভাব; চিন্তা ইত্যাদি) আত্মস্থ করা; নিজের করা",
+                "synonym": null,
+                "rawCell": "Assimilate – (ভাব; চিন্তা ইত্যাদি) আত্মস্থ করা; নিজের করা"
+              },
+              {
+                "word": "Impose",
+                "meaning": "আরোপ করা",
+                "synonym": null,
+                "rawCell": "Impose – আরোপ করা"
+              }
+            ],
+            "prose": "অনুবাদঃ অভিজ্ঞ মালিকরা মনে করেন যে, ব্যবসায় ছাত্ররা যারা বিভিন্ন ধরণের বিষয়ে আত্মস্থ করে তারা যে সকল মেধাবী ছাত্র শুধু তাদের মৌলিক বিষয়গুলোর সাথে লেগে থাকে তাদের চেয়ে দক্ষ ব্যবস্থাপক।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q181",
+          "questionNumber": 181,
+          "bookPage": 33,
+          "pdfPage": "44_R",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "analogy",
+          "stem": "FRAGILE : BREAK",
+          "targetWord": "FRAGILE : BREAK",
+          "options": {
+            "a": "Invisible : See",
+            "b": "Erratic : Control",
+            "c": "Flammable : Burn",
+            "d": "Industrial : Manufacture"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Fragile",
+                "meaning": "ভঙ্গুর",
+                "synonym": null,
+                "rawCell": "Fragile – ভঙ্গুর"
+              },
+              {
+                "word": "Break",
+                "meaning": "ভাঙ্গা",
+                "synonym": null,
+                "rawCell": "Break – ভাঙ্গা"
+              },
+              {
+                "word": "Invisible",
+                "meaning": "অদৃশ্য",
+                "synonym": null,
+                "rawCell": "Invisible – অদৃশ্য"
+              },
+              {
+                "word": "Erratic",
+                "meaning": "আচরণে স্থূল; কথাবার্তায় অসাবধানী",
+                "synonym": null,
+                "rawCell": "Erratic – আচরণে স্থূল; কথাবার্তায় অসাবধানী"
+              },
+              {
+                "word": "Flammable",
+                "meaning": "দাহ্য",
+                "synonym": null,
+                "rawCell": "Flammable – দাহ্য"
+              },
+              {
+                "word": "Burn",
+                "meaning": "পোড়ানো",
+                "synonym": null,
+                "rawCell": "Burn – পোড়ানো"
+              }
+            ],
+            "prose": "Fragile জিনিসকে সহজেই Break করা যায় আর তেমনি Flammable জিনিসকে সহজেই Burn করা যায়।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q182",
+          "questionNumber": 182,
+          "bookPage": 33,
+          "pdfPage": "44_R",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "analogy",
+          "stem": "EXPAND : VOLUME",
+          "targetWord": "EXPAND : VOLUME",
+          "options": {
+            "a": "Ascend : Flight",
+            "b": "Proliferate : Number",
+            "c": "Bend : Flexibility",
+            "d": "Cool : Temperature"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Expand",
+                "meaning": "বিস্তৃত করা",
+                "synonym": null,
+                "rawCell": "Expand – বিস্তৃত করা"
+              },
+              {
+                "word": "Volume",
+                "meaning": "পরিমাণ; আয়তন",
+                "synonym": null,
+                "rawCell": "Volume – পরিমাণ; আয়তন"
+              },
+              {
+                "word": "Ascend",
+                "meaning": "আরোহণ করা",
+                "synonym": null,
+                "rawCell": "Ascend – আরোহণ করা"
+              },
+              {
+                "word": "Proliferate",
+                "meaning": "প্রচুর সংখ্যায় স্বীয় বংশবৃদ্ধি করা",
+                "synonym": null,
+                "rawCell": "Proliferate – প্রচুর সংখ্যায় স্বীয় বংশবৃদ্ধি করা"
+              },
+              {
+                "word": "Bend",
+                "meaning": "বাঁক; মোড়",
+                "synonym": null,
+                "rawCell": "Bend – বাঁক; মোড়"
+              },
+              {
+                "word": "Flexibility",
+                "meaning": "নমনীয়তা",
+                "synonym": null,
+                "rawCell": "Flexibility – নমনীয়তা"
+              }
+            ],
+            "prose": "Volume কে Expand করা যায় এবং Number কে Proliferate করা যায়।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q183",
+          "questionNumber": 183,
+          "bookPage": 33,
+          "pdfPage": "44_R",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "analogy",
+          "stem": "TREE : FORESTRY",
+          "targetWord": "TREE : FORESTRY",
+          "options": {
+            "a": "tractor : agriculture",
+            "b": "experiment : laboratory",
+            "c": "fuel : combustion",
+            "d": "flower : horticulture"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Tree",
+                "meaning": "গাছ",
+                "synonym": null,
+                "rawCell": "Tree – গাছ"
+              },
+              {
+                "word": "Forestry",
+                "meaning": "বাগান",
+                "synonym": null,
+                "rawCell": "Forestry – বাগান"
+              },
+              {
+                "word": "Flower",
+                "meaning": "ফুল",
+                "synonym": null,
+                "rawCell": "Flower – ফুল"
+              },
+              {
+                "word": "Horticulture",
+                "meaning": "উদ্যান; উদ্যানপালন",
+                "synonym": null,
+                "rawCell": "Horticulture – উদ্যান; উদ্যানপালন"
+              }
+            ],
+            "prose": "Forestry তে Tree থাকে আর তেমনি Horticulture এ Flower থাকে।"
+          }
+        }
+      ]
+    },
+    {
+      "examOrderInBatch": 3,
+      "originalHeading": "Bangladesh House Building & Finance Corporation – 2010",
+      "normalizedExamName": "Bangladesh House Building Finance Corporation (BHBFC) – 2010",
+      "organization": "Bangladesh House Building Finance Corporation",
+      "position": null,
+      "year": 2010,
+      "bankType": "govt_institution",
+      "bookPages": "33",
+      "pdfPages": ["44_R"],
+      "questionRange": "184-186",
+      "questions": [
+        {
+          "uniqueKey": "b1-q184",
+          "questionNumber": 184,
+          "bookPage": 33,
+          "pdfPage": "44_R",
+          "direction": "Find Synonym:",
+          "sectionDirection": "Find Synonym:",
+          "questionType": "synonym",
+          "stem": "Hindrance",
+          "targetWord": "Hindrance",
+          "options": {
+            "a": "Solution",
+            "b": "Opportunity",
+            "c": "Answer",
+            "d": "Criticize",
+            "e": "Barrier"
+          },
+          "originalBookAnswer": "E",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": true,
+            "tableRows": [
+              {
+                "word": "Hindrance",
+                "meaning": "বাধা",
+                "synonym": "Obstruct"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q185",
+          "questionNumber": 185,
+          "bookPage": 33,
+          "pdfPage": "44_R",
+          "direction": null,
+          "sectionDirection": "Find Synonym:",
+          "questionType": "synonym",
+          "stem": "Mutiny",
+          "targetWord": "Mutiny",
+          "options": {
+            "a": "Malignity",
+            "b": "Revolt",
+            "c": "Plane",
+            "d": "Demise",
+            "e": "Burst"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Mutiny",
+                "meaning": "বিদ্রোহ",
+                "synonym": "Revolt",
+                "rawCell": "Mutiny – বিদ্রোহ, Revolt"
+              },
+              {
+                "word": "Malignity",
+                "meaning": "গভীর বিদ্বেষী; উৎকটতা",
+                "synonym": null,
+                "rawCell": "Malignity – গভীর বিদ্বেষী; উৎকটতা"
+              },
+              {
+                "word": "Demise",
+                "meaning": "মৃত্যু",
+                "synonym": null,
+                "rawCell": "Demise – মৃত্যু"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q186",
+          "questionNumber": 186,
+          "bookPage": 33,
+          "pdfPage": "44_R",
+          "direction": null,
+          "sectionDirection": "Find Synonym:",
+          "questionType": "idiom_phrase",
+          "stem": "The meaning of the pharse \"Pros and Cons\"—",
+          "targetWord": "Pros and Cons",
+          "options": {
+            "a": "Good and Bad",
+            "b": "Light and Dark",
+            "c": "In and Out",
+            "d": "Nice and Ugly",
+            "e": "Advantage and disadvantage"
+          },
+          "originalBookAnswer": "E",
+          "editorialNote": "Book prints 'pharse' instead of 'phrase' in the stem.",
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": true,
+            "tableRows": [
+              {
+                "word": "Pros and Cons",
+                "meaning": "সুবিধা ও অসুবিধা",
+                "synonym": "Advantage & Disadvantage"
+              }
+            ],
+            "prose": null
+          }
+        }
+      ]
+    },
+    {
+      "examOrderInBatch": 4,
+      "originalHeading": "Islami Bank Bangladesh Ltd. (SO/PO) – 2010",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Senior Officer / Probationary Officer (SO/PO) – 2010",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Senior Officer / Probationary Officer (SO/PO)",
+      "year": 2010,
+      "bankType": "private_bank",
+      "bookPages": "34",
+      "pdfPages": ["45_L"],
+      "questionRange": "187-190",
+      "questions": [
+        {
+          "uniqueKey": "b1-q187",
+          "questionNumber": 187,
+          "bookPage": 34,
+          "pdfPage": "45_L",
+          "direction": "Choose the word that is most nearly OPPOSITE in meaning to the word given:",
+          "sectionDirection": "Choose the word that is most nearly OPPOSITE in meaning to the word given:",
+          "questionType": "antonym",
+          "stem": "ASSET",
+          "targetWord": "ASSET",
+          "options": {
+            "a": "duty",
+            "b": "qualification",
+            "c": "denial",
+            "d": "liability"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Asset",
+                "meaning": "সম্পদ",
+                "synonym": null,
+                "rawCell": "Asset – সম্পদ"
+              },
+              {
+                "word": "Liability",
+                "meaning": "দায়",
+                "synonym": null,
+                "rawCell": "Liability – দায়"
+              },
+              {
+                "word": "Denial",
+                "meaning": "অস্বীকার করা",
+                "synonym": null,
+                "rawCell": "Denial – অস্বীকার করা"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q188",
+          "questionNumber": 188,
+          "bookPage": 34,
+          "pdfPage": "45_L",
+          "direction": null,
+          "sectionDirection": "Choose the word that is most nearly OPPOSITE in meaning to the word given:",
+          "questionType": "antonym",
+          "stem": "CONCUR",
+          "targetWord": "CONCUR",
+          "options": {
+            "a": "expose",
+            "b": "incite",
+            "c": "forgive",
+            "d": "dissent"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Concur",
+                "meaning": "একমত হয়",
+                "synonym": null,
+                "rawCell": "Concur – একমত হয়"
+              },
+              {
+                "word": "Dissent",
+                "meaning": "ভিন্নমত পোষণ করা",
+                "synonym": null,
+                "rawCell": "Dissent – ভিন্নমত পোষণ করা"
+              },
+              {
+                "word": "Incite",
+                "meaning": "উত্তেজিত করা",
+                "synonym": null,
+                "rawCell": "Incite – উত্তেজিত করা"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q189",
+          "questionNumber": 189,
+          "bookPage": 34,
+          "pdfPage": "45_L",
+          "direction": null,
+          "sectionDirection": "Choose the word that is most nearly OPPOSITE in meaning to the word given:",
+          "questionType": "antonym",
+          "stem": "AMALGAMATE",
+          "targetWord": "AMALGAMATE",
+          "options": {
+            "a": "congregate",
+            "b": "insulate",
+            "c": "isolate",
+            "d": "layer"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Amalgamate",
+                "meaning": "একত্রিত করা",
+                "synonym": null,
+                "rawCell": "Amalgamate – একত্রিত করা"
+              },
+              {
+                "word": "Insulate",
+                "meaning": "বিচ্ছিন্ন করা",
+                "synonym": null,
+                "rawCell": "Insulate – বিচ্ছিন্ন করা"
+              },
+              {
+                "word": "Isolate",
+                "meaning": "পৃথক করে রাখা",
+                "synonym": null,
+                "rawCell": "Isolate – পৃথক করে রাখা"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q190",
+          "questionNumber": 190,
+          "bookPage": 34,
+          "pdfPage": "45_L",
+          "direction": null,
+          "sectionDirection": "Choose the word that is most nearly OPPOSITE in meaning to the word given:",
+          "questionType": "antonym",
+          "stem": "MOBILE",
+          "targetWord": "MOBILE",
+          "options": {
+            "a": "fixed",
+            "b": "moving",
+            "c": "portable",
+            "d": "divided"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Mobile",
+                "meaning": "গতিশীল, চলমান",
+                "synonym": null,
+                "rawCell": "Mobile – গতিশীল, চলমান"
+              },
+              {
+                "word": "Fixed",
+                "meaning": "স্থির",
+                "synonym": null,
+                "rawCell": "Fixed – স্থির"
+              },
+              {
+                "word": "Portable",
+                "meaning": "বহন যোগ্য",
+                "synonym": null,
+                "rawCell": "Portable – বহন যোগ্য"
+              }
+            ],
+            "prose": null
+          }
+        }
+      ]
+    },
+    {
+      "examOrderInBatch": 5,
+      "originalHeading": "Islami Bank Bangladesh Ltd. AO (G-3) – 2010",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Assistant Officer (AO, G-3) – 2010",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Assistant Officer (AO, G-3)",
+      "year": 2010,
+      "bankType": "private_bank",
+      "bookPages": "34-35",
+      "pdfPages": ["45_L", "45_R"],
+      "questionRange": "191-200",
+      "questions": [
+        {
+          "uniqueKey": "b1-q191",
+          "questionNumber": 191,
+          "bookPage": 34,
+          "pdfPage": "45_L",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "idiom_phrase",
+          "stem": "'en route' means —",
+          "targetWord": "en route",
+          "options": {
+            "a": "through the route",
+            "b": "through the way",
+            "c": "on the way",
+            "d": "in the way"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "inlineVocab": [
+              {
+                "word": "En Route",
+                "meaning": "রাস্তায়",
+                "synonym": "On or along the way on the road"
+              }
+            ],
+            "prose": "“En Route” মানে On or along the way on the road অর্থাৎ রাস্তায়।\nউদাহরণঃ We are en route to the museum."
+          }
+        },
+        {
+          "uniqueKey": "b1-q192",
+          "questionNumber": 192,
+          "bookPage": 34,
+          "pdfPage": "45_L",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "meaning",
+          "stem": "The word 'Lucrative' means —",
+          "targetWord": "Lucrative",
+          "options": {
+            "a": "good looking",
+            "b": "oily",
+            "c": "professional",
+            "d": "profitable"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "inlineVocab": [
+              {
+                "word": "Lucrative",
+                "meaning": "লাভজনক",
+                "synonym": "Profitable"
+              }
+            ],
+            "prose": "Lucrative = Profitable – লাভজনক।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q193",
+          "questionNumber": 193,
+          "bookPage": 34,
+          "solutionBookPage": 35,
+          "pdfPage": "45_L",
+          "solutionPdfPage": "45_R",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "idiom_phrase",
+          "stem": "'Blue chips' are—",
+          "targetWord": "Blue chips",
+          "options": {
+            "a": "securities issued by the government",
+            "b": "industrial shares considered to be a safe investment",
+            "c": "industrial shares to be a risky investment",
+            "d": "a component of computer"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": "Question stem and options are on book p. 34 (pdf 45_L); S: explanation continues onto book p. 35 (pdf 45_R).",
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "inlineVocab": [
+              {
+                "word": "Blue chip",
+                "meaning": "সেই Industrial share যাদেরকে Usually safe investment হিসেবে ধরা হয়",
+                "synonym": null
+              }
+            ],
+            "prose": "Blue chip হচ্ছে সেই Industrial share যাদেরকে Usually safe investment হিসেবে ধরা হয়। এ ধরণের Share অত্যন্ত High price এ বিক্রি হয়। এগুলো হলো সেই Stock যা Dividend income এবং Capital value উভয় দিক থেকেই Reliable."
+          }
+        },
+        {
+          "uniqueKey": "b1-q194",
+          "questionNumber": 194,
+          "bookPage": 35,
+          "pdfPage": "45_R",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "preposition",
+          "stem": "The match was called — because the weather was bad",
+          "targetWord": "called off",
+          "options": {
+            "a": "out",
+            "b": "in",
+            "c": "off",
+            "d": "after"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "inlineVocab": [
+              {
+                "word": "Call off",
+                "meaning": "স্থগিত করা",
+                "synonym": null
+              }
+            ],
+            "prose": "Call off মানে স্থগিত করা। বাক্যের অর্থঃ খারাপ আবহাওয়ার জন্য ম্যাচটি স্থগিত হয়েছিল।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q195",
+          "questionNumber": 195,
+          "bookPage": 35,
+          "pdfPage": "45_R",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "preposition",
+          "stem": "I have no confidence — him.",
+          "targetWord": "confidence in",
+          "options": {
+            "a": "on",
+            "b": "at",
+            "c": "in",
+            "d": "upon"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "inlineVocab": [
+              {
+                "word": "Confidence in",
+                "meaning": "কাজের উপর আস্থা / ভরসা রাখা",
+                "synonym": null
+              }
+            ],
+            "prose": "Confidence in মানে কাজের উপর আস্থা / ভরসা রাখা।\nবাক্যের অর্থ : তার উপর আমার কোন আস্থা নেই।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q196",
+          "questionNumber": 196,
+          "bookPage": 35,
+          "pdfPage": "45_R",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "preposition",
+          "stem": "Early rising is beneficial — health.",
+          "targetWord": "beneficial to",
+          "options": {
+            "a": "to",
+            "b": "for",
+            "c": "on",
+            "d": "of"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "inlineVocab": [
+              {
+                "word": "Beneficial to",
+                "meaning": "ভালো ফলাফলের সৃষ্টি করা",
+                "synonym": "Having good effects"
+              }
+            ],
+            "prose": "Beneficial to মানে হলো Having good effects অর্থাৎ ভালো ফলাফলের সৃষ্টি করা।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q197",
+          "questionNumber": 197,
+          "bookPage": 35,
+          "pdfPage": "45_R",
+          "direction": null,
+          "sectionDirection": null,
+          "questionType": "preposition",
+          "stem": "They live — catching fish.",
+          "targetWord": "live on",
+          "options": {
+            "a": "by",
+            "b": "on",
+            "c": "with",
+            "d": "for"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "inlineVocab": [
+              {
+                "word": "Live on something",
+                "meaning": "কোন কিছুর সাহায্যে জীবন নির্বাহ করা",
+                "synonym": null
+              }
+            ],
+            "prose": "Live on something – কোন কিছুর সাহায্যে জীবন নির্বাহ করা।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q198",
+          "questionNumber": 198,
+          "bookPage": 35,
+          "pdfPage": "45_R",
+          "direction": "Choose the word that is most nearly opposite in meaning to the word given:",
+          "sectionDirection": "Choose the word that is most nearly opposite in meaning to the word given:",
+          "questionType": "antonym",
+          "stem": "ASSET",
+          "targetWord": "ASSET",
+          "options": {
+            "a": "duty",
+            "b": "qualification",
+            "c": "denial",
+            "d": "liability"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Asset",
+                "meaning": "সম্পদ",
+                "synonym": null,
+                "rawCell": "Asset – সম্পদ"
+              },
+              {
+                "word": "Denial",
+                "meaning": "অস্বীকার",
+                "synonym": null,
+                "rawCell": "Denial – অস্বীকার"
+              },
+              {
+                "word": "Liability",
+                "meaning": "দেনা",
+                "synonym": null,
+                "rawCell": "Liability – দেনা"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q199",
+          "questionNumber": 199,
+          "bookPage": 35,
+          "pdfPage": "45_R",
+          "direction": null,
+          "sectionDirection": "Choose the word that is most nearly opposite in meaning to the word given:",
+          "questionType": "antonym",
+          "stem": "CONCUR",
+          "targetWord": "CONCUR",
+          "options": {
+            "a": "expose",
+            "b": "incite",
+            "c": "forgive",
+            "d": "dissent"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Concur",
+                "meaning": "একমত হওয়া",
+                "synonym": null,
+                "rawCell": "Concur – একমত হওয়া"
+              },
+              {
+                "word": "Expose",
+                "meaning": "কাছাকাছি আসা, আক্রান্ত হওয়া",
+                "synonym": null,
+                "rawCell": "Expose – কাছাকাছি আসা, আক্রান্ত হওয়া"
+              },
+              {
+                "word": "Dissent",
+                "meaning": "অস্বীকার",
+                "synonym": null,
+                "rawCell": "Dissent – অস্বীকার"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q200",
+          "questionNumber": 200,
+          "bookPage": 35,
+          "pdfPage": "45_R",
+          "direction": null,
+          "sectionDirection": "Choose the word that is most nearly opposite in meaning to the word given:",
+          "questionType": "antonym",
+          "stem": "AMALGAMATE",
+          "targetWord": "AMALGAMATE",
+          "options": {
+            "a": "congregate",
+            "b": "insulate",
+            "c": "isolate",
+            "d": "layer"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Amalgamate",
+                "meaning": "একসাথে করা",
+                "synonym": null,
+                "rawCell": "Amalgamate – একসাথে করা"
+              },
+              {
+                "word": "Congregate",
+                "meaning": "একসাথে করা",
+                "synonym": null,
+                "rawCell": "Congregate – একসাথে করা"
+              },
+              {
+                "word": "Insulate",
+                "meaning": "দূরে সরিয়ে রাখা",
+                "synonym": null,
+                "rawCell": "Insulate – দূরে সরিয়ে রাখা"
+              },
+              {
+                "word": "Isolate",
+                "meaning": "পৃথক করা",
+                "synonym": null,
+                "rawCell": "Isolate – পৃথক করা"
+              }
+            ],
+            "prose": null
+          }
+        }
+      ]
+    },
+    {
+      "examOrderInBatch": 6,
+      "originalHeading": "Islami Bank Bangladesh Ltd. PO (G-3) – 2010",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Probationary Officer (PO, G-3) – 2010",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Probationary Officer (PO, G-3)",
+      "year": 2010,
+      "bankType": "private_bank",
+      "bookPages": "36-38",
+      "pdfPages": ["46_L", "46_R", "47_L"],
+      "questionRange": "201-214",
+      "questions": [
+        {
+          "uniqueKey": "b1-q201",
+          "questionNumber": 201,
+          "bookPage": 36,
+          "pdfPage": "46_L",
+          "direction": "Choose the appropriate word/words to complete the sentence.",
+          "sectionDirection": "Choose the appropriate word/words to complete the sentence.",
+          "questionType": "double_blank",
+          "stem": "A computer program can provide information in ways that force students to ______ learning instead of being merely ______ of knowledge.",
+          "targetWord": "participate in ....... recipients",
+          "options": {
+            "a": "shore up ....... reservoirs",
+            "b": "accede to ....... consumers",
+            "c": "participate in ....... recipients",
+            "d": "compensate for ....... custodians"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Compensate",
+                "meaning": "ক্ষতিপূরণ",
+                "synonym": null,
+                "rawCell": "Compensate – ক্ষতিপূরণ"
+              },
+              {
+                "word": "Accede",
+                "meaning": "সম্মত থাকা",
+                "synonym": null,
+                "rawCell": "Accede – সম্মত থাকা"
+              },
+              {
+                "word": "Custodian",
+                "meaning": "তত্ত্বাবধায়ক",
+                "synonym": null,
+                "rawCell": "Custodian – তত্ত্বাবধায়ক"
+              }
+            ],
+            "prose": "Instead of- মানে পরিবর্তে। তাই দুটি Blank -এ একে অপরের বিপরীত শব্দ হবে। শুধু মাত্র C-তেই দুইটা বিপরীত কথা আছে। কারণ, প্রথম অংশে Participate in learning মানে শিক্ষায় সক্রিয়ভাবে অংশগ্রহণ করে আর Knowledge recipients হিসেবে পরোক্ষভাবে শিক্ষা গ্রহণ করার কথা বলা হয়েছে।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q202",
+          "questionNumber": 202,
+          "bookPage": 36,
+          "pdfPage": "46_L",
+          "direction": null,
+          "sectionDirection": "Choose the appropriate word/words to complete the sentence.",
+          "questionType": "sentence_completion",
+          "stem": "The form and physiology of leaves vary according to the ______ in which they develop: for example, leaves display a wide range of adaptations to different degrees of light and moisture.",
+          "targetWord": "environment",
+          "options": {
+            "a": "relationship",
+            "b": "species",
+            "c": "sequence",
+            "d": "environment"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Vary",
+                "meaning": "ভিন্ন; পরিবর্তন করা",
+                "synonym": null,
+                "rawCell": "Vary – ভিন্ন; পরিবর্তন করা"
+              },
+              {
+                "word": "Moisture",
+                "meaning": "আর্দ্রতা",
+                "synonym": null,
+                "rawCell": "Moisture – আর্দ্রতা"
+              },
+              {
+                "word": "Adapt",
+                "meaning": "মানিয়ে নেয়া",
+                "synonym": null,
+                "rawCell": "Adapt – মানিয়ে নেয়া"
+              }
+            ],
+            "prose": "For example দিয়ে Light এবং Moisture এর কথা বলা হয়েছে যা Environment এর একটি অংশ।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q203",
+          "questionNumber": 203,
+          "bookPage": 36,
+          "pdfPage": "46_L",
+          "direction": null,
+          "sectionDirection": "Choose the appropriate word/words to complete the sentence.",
+          "questionType": "double_blank",
+          "stem": "One theory about intelligence sees — as the logical structure underlying thinking and insists that since animals are mute, they must be — as well.",
+          "targetWord": "language., mindless",
+          "options": {
+            "a": "behavior., inactive",
+            "b": "instinct., cooperative",
+            "c": "heredity, thoughtful",
+            "d": "language., mindless"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Underlying",
+                "meaning": "মৌলিক",
+                "synonym": null,
+                "rawCell": "Underlying – মৌলিক"
+              },
+              {
+                "word": "Insist",
+                "meaning": "জোর দেয়া, জিদ ধরা",
+                "synonym": null,
+                "rawCell": "Insist – জোর দেয়া, জিদ ধরা"
+              },
+              {
+                "word": "Mute",
+                "meaning": "বাকশক্তিহীন; নীরব; নিঃশব্দ",
+                "synonym": null,
+                "rawCell": "Mute – বাকশক্তিহীন; নীরব; নিঃশব্দ"
+              },
+              {
+                "word": "Thoughtful",
+                "meaning": "চিন্তাশীল",
+                "synonym": null,
+                "rawCell": "Thoughtful – চিন্তাশীল"
+              },
+              {
+                "word": "Heredity",
+                "meaning": "বংশগত",
+                "synonym": null,
+                "rawCell": "Heredity – বংশগত"
+              },
+              {
+                "word": "Instinct",
+                "meaning": "প্রকৃতি প্রদত্ত দক্ষতা, তাড়না",
+                "synonym": null,
+                "rawCell": "Instinct – প্রকৃতি প্রদত্ত দক্ষতা, তাড়না"
+              }
+            ],
+            "prose": "Intelligence এর একটি Theory তে Language বা কথা বলা বা ভাষাকে চিন্তার Basic হিসাবে বলা হয়েছে। এখানে Language হচ্ছে Mute এর উল্টা শব্দ হিসেবে বসেছে। আর প্রথম অংশের Thoughtful এর উল্টা হিসেবে ২য় Blank এ Mindless বসেছে।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q204",
+          "questionNumber": 204,
+          "bookPage": 36,
+          "pdfPage": "46_L",
+          "direction": null,
+          "sectionDirection": "Choose the appropriate word/words to complete the sentence.",
+          "questionType": "double_blank",
+          "stem": "Though — in her personal life, Edna St. Vincent Millay was nonetheless — about her work, usually producing several pages of complicated rhyme in a day.",
+          "targetWord": "impulsive... disciplined",
+          "options": {
+            "a": "jaded... feckless",
+            "b": "verbose... ascetic",
+            "c": "vain... humble",
+            "d": "impulsive... disciplined"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Jaded",
+                "meaning": "কর্মক্লান্ত",
+                "synonym": null,
+                "rawCell": "Jaded – কর্মক্লান্ত"
+              },
+              {
+                "word": "Feckless",
+                "meaning": "দায়িত্বহীন",
+                "synonym": null,
+                "rawCell": "Feckless – দায়িত্বহীন"
+              },
+              {
+                "word": "Nonetheless",
+                "meaning": "তথাপি",
+                "synonym": null,
+                "rawCell": "Nonetheless – তথাপি"
+              },
+              {
+                "word": "Humble",
+                "meaning": "নম্র, বিনয়ী",
+                "synonym": null,
+                "rawCell": "Humble – নম্র, বিনয়ী"
+              },
+              {
+                "word": "Impulsive",
+                "meaning": "আবেগী",
+                "synonym": null,
+                "rawCell": "Impulsive – আবেগী"
+              },
+              {
+                "word": "Disciplined",
+                "meaning": "সুশৃঙ্খল",
+                "synonym": null,
+                "rawCell": "Disciplined – সুশৃঙ্খল"
+              },
+              {
+                "word": "Verbose",
+                "meaning": "শব্দবহুল",
+                "synonym": null,
+                "rawCell": "Verbose – শব্দবহুল"
+              },
+              {
+                "word": "Ascetic",
+                "meaning": "সন্ন্যাসী",
+                "synonym": null,
+                "rawCell": "Ascetic – সন্ন্যাসী"
+              }
+            ],
+            "prose": "প্রথম অংশের Though দ্বারা বুঝতে পারছেন যে, দুটি শূন্যস্থানে একে অপরের বিপরীত শব্দ হবে। এজন্য a) ও b) বাদ। শেষ অংশে কাজের কথা বলা হয়েছে বলে c) বাদ কারণ নম্রতা কাজের ক্ষেত্রে নয় বরং ব্যক্তির ক্ষেত্রে বসে। কাজের ক্ষেত্রে শৃঙ্খলা হতে পারে। আর শৃঙ্খলার উল্টা হচ্ছে হঠাৎ করে আবেগের বশবর্তী হয়ে কোন কিছু করা, যেখানে শৃঙ্খলা নেই। তাই d) হবে।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q205",
+          "questionNumber": 205,
+          "bookPage": 37,
+          "pdfPage": "46_R",
+          "direction": "Select a-pair of words that best expresses a relationship similar to that expressed in the original pair.",
+          "sectionDirection": "Select a-pair of words that best expresses a relationship similar to that expressed in the original pair.",
+          "questionType": "analogy",
+          "stem": "VINDICTIVE: MERCY::",
+          "targetWord": "VINDICTIVE: MERCY",
+          "options": {
+            "a": "insightful: hope",
+            "b": "modest: dignity",
+            "c": "skeptical: truthfulness",
+            "d": "pathetic: sympathy"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Vindictive",
+                "meaning": "হিংসার বশবর্তী হয়ে কিছু করা",
+                "synonym": null,
+                "rawCell": "Vindictive – হিংসার বশবর্তী হয়ে কিছু করা"
+              },
+              {
+                "word": "Mercy",
+                "meaning": "দয়ামায়া",
+                "synonym": null,
+                "rawCell": "Mercy – দয়ামায়া"
+              },
+              {
+                "word": "Insightful",
+                "meaning": "অন্তর্দৃষ্টিসম্পন্ন",
+                "synonym": null,
+                "rawCell": "Insightful – অন্তর্দৃষ্টিসম্পন্ন"
+              },
+              {
+                "word": "Skeptical",
+                "meaning": "সন্দেহবাদী",
+                "synonym": null,
+                "rawCell": "Skeptical – সন্দেহবাদী"
+              },
+              {
+                "word": "Modest",
+                "meaning": "নম্র, বিনয়ী",
+                "synonym": null,
+                "rawCell": "Modest – নম্র, বিনয়ী"
+              },
+              {
+                "word": "Dignity",
+                "meaning": "আত্মমর্যাদা",
+                "synonym": null,
+                "rawCell": "Dignity – আত্মমর্যাদা"
+              }
+            ],
+            "prose": "Mercy না থাকলে Vindictive হয়। আর Truthfulness না থাকলে Skeptical হয়।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q206",
+          "questionNumber": 206,
+          "bookPage": 37,
+          "pdfPage": "46_R",
+          "direction": null,
+          "sectionDirection": "Select a-pair of words that best expresses a relationship similar to that expressed in the original pair.",
+          "questionType": "analogy",
+          "stem": "CONSPICUOUS: SEE::",
+          "targetWord": "CONSPICUOUS: SEE",
+          "options": {
+            "a": "repulsive: forget",
+            "b": "prohibited : discount",
+            "c": "deceptive: delude",
+            "d": "transparent: understand"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Conspicuous",
+                "meaning": "সহজেই দৃশ্যমান",
+                "synonym": null,
+                "rawCell": "Conspicuous – সহজেই দৃশ্যমান"
+              },
+              {
+                "word": "Delude",
+                "meaning": "প্রতারণা করা",
+                "synonym": null,
+                "rawCell": "Delude – প্রতারণা করা"
+              },
+              {
+                "word": "Repulsive",
+                "meaning": "বিরক্তিকর; ঘৃণ্য",
+                "synonym": null,
+                "rawCell": "Repulsive – বিরক্তিকর; ঘৃণ্য"
+              },
+              {
+                "word": "Deceptive",
+                "meaning": "প্রবঞ্চনামূলক",
+                "synonym": null,
+                "rawCell": "Deceptive – প্রবঞ্চনামূলক"
+              }
+            ],
+            "prose": "যা Conspicuous তা সহজেই See করা যায়। আর যা Transparent তা সহজেই Understand করা যায়।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q207",
+          "questionNumber": 207,
+          "bookPage": 37,
+          "pdfPage": "46_R",
+          "direction": null,
+          "sectionDirection": "Select a-pair of words that best expresses a relationship similar to that expressed in the original pair.",
+          "questionType": "analogy",
+          "stem": "IMMATURE: DEVELOPED::",
+          "targetWord": "IMMATURE: DEVELOPED",
+          "options": {
+            "a": "accessible: exposed",
+            "b": "theoretical: conceived",
+            "c": "tangible: identified",
+            "d": "incipient: realized"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "prose": "Immature এর উল্টা হলো Developed আর Incipient এর উল্টা হলো Realized."
+          }
+        },
+        {
+          "uniqueKey": "b1-q208",
+          "questionNumber": 208,
+          "bookPage": 37,
+          "pdfPage": "46_R",
+          "direction": null,
+          "sectionDirection": "Select a-pair of words that best expresses a relationship similar to that expressed in the original pair.",
+          "questionType": "analogy",
+          "stem": "YOLK : EGG ::",
+          "targetWord": "YOLK : EGG",
+          "options": {
+            "a": "rind: melon",
+            "b": "nucleus: cell",
+            "c": "stalk: corn",
+            "d": "web: spider"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "prose": "Yolk বা ডিমের কুসুম থাকে Egg এর কেন্দ্রে। Nucleus থাকে Cell এর কেন্দ্রে। Spider মাকড়সা থাকে Web মাকড়সার জাল এর কেন্দ্র।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q209",
+          "questionNumber": 209,
+          "bookPage": 37,
+          "pdfPage": "46_R",
+          "direction": null,
+          "sectionDirection": "Select a-pair of words that best expresses a relationship similar to that expressed in the original pair.",
+          "questionType": "analogy",
+          "stem": "WOOD: SAND::",
+          "targetWord": "WOOD: SAND",
+          "options": {
+            "a": "coal: burn",
+            "b": "brick: lay",
+            "c": "oil: polish",
+            "d": "metal: burnish"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "prose": "পাঠক, এখানে Sand মানে কিন্তু বালু নয়। কারণ উত্তরে চারটি অপশনে দেখুন Burn, lay, polish, burnish এগুলো সবই Verb. তাই Sand কে Noun না ধরে Verb ধরতে হবে। Verb হিসেবে Sand এর অর্থ হলো Sand Paper নামক এক ধরণের কাগজ দিয়ে ঘষা। Wood কে Sand করলে বা ঘষলে তা উজ্জ্বল হয়। ঠিক তেমনি Metal কে Burnish করলে তা উজ্জ্বল হয়।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q210",
+          "questionNumber": 210,
+          "bookPage": 38,
+          "pdfPage": "47_L",
+          "direction": "Choose the word that is nearly OPPOSITE in meaning of the word given in question.",
+          "sectionDirection": "Choose the word that is nearly OPPOSITE in meaning of the word given in question.",
+          "questionType": "antonym",
+          "stem": "DEMISE:",
+          "targetWord": "DEMISE",
+          "options": {
+            "a": "integrity",
+            "b": "irritation",
+            "c": "birth",
+            "d": "excess"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Demise",
+                "meaning": "মৃত্যু",
+                "synonym": null,
+                "rawCell": "Demise - মৃত্যু"
+              },
+              {
+                "word": "Integrity",
+                "meaning": "সততা",
+                "synonym": null,
+                "rawCell": "Integrity – সততা"
+              },
+              {
+                "word": "Irritation",
+                "meaning": "বিরক্ত, জ্বালাতন",
+                "synonym": null,
+                "rawCell": "Irritation – বিরক্ত, জ্বালাতন"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q211",
+          "questionNumber": 211,
+          "bookPage": 38,
+          "pdfPage": "47_L",
+          "direction": null,
+          "sectionDirection": "Choose the word that is nearly OPPOSITE in meaning of the word given in question.",
+          "questionType": "antonym",
+          "stem": "ADULTERATED:",
+          "targetWord": "ADULTERATED",
+          "options": {
+            "a": "solid",
+            "b": "immature",
+            "c": "exalted",
+            "d": "pure"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Adulterated",
+                "meaning": "ভেজাল মেশানো",
+                "synonym": null,
+                "rawCell": "Adulterated – ভেজাল মেশানো"
+              },
+              {
+                "word": "Immature",
+                "meaning": "অপরিপক্ক",
+                "synonym": null,
+                "rawCell": "Immature – অপরিপক্ক"
+              },
+              {
+                "word": "Exalted",
+                "meaning": "উচ্চ প্রশংসিত; মর্যাদাবান",
+                "synonym": null,
+                "rawCell": "Exalted – উচ্চ প্রশংসিত; মর্যাদাবান"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q212",
+          "questionNumber": 212,
+          "bookPage": 38,
+          "pdfPage": "47_L",
+          "direction": null,
+          "sectionDirection": "Choose the word that is nearly OPPOSITE in meaning of the word given in question.",
+          "questionType": "antonym",
+          "stem": "TRANSIENT:",
+          "targetWord": "TRANSIENT",
+          "options": {
+            "a": "steady",
+            "b": "desultory",
+            "c": "spontaneous",
+            "d": "subterranean"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": "In the S: table, 'subterranean' is printed as 'Subterranea' (missing final 'n').",
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Transient",
+                "meaning": "ক্ষণস্থায়ী, অস্থায়ী",
+                "synonym": null,
+                "rawCell": "Transient – ক্ষণস্থায়ী, অস্থায়ী"
+              },
+              {
+                "word": "Steady",
+                "meaning": "স্থায়ী",
+                "synonym": null,
+                "rawCell": "Steady – স্থায়ী"
+              },
+              {
+                "word": "Spontaneous",
+                "meaning": "স্বাভাবিকভাবেই; স্বতঃস্ফূর্ত",
+                "synonym": null,
+                "rawCell": "Spontaneous – স্বাভাবিকভাবেই; স্বতঃস্ফূর্ত"
+              },
+              {
+                "word": "Desultory",
+                "meaning": "ছড়ানো ছিটানো",
+                "synonym": null,
+                "rawCell": "Desultory – ছড়ানো ছিটানো"
+              },
+              {
+                "word": "Subterranea",
+                "meaning": "গোপন, ভূগর্ভস্থ",
+                "synonym": null,
+                "rawCell": "Subterranea – গোপন, ভূগর্ভস্থ"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q213",
+          "questionNumber": 213,
+          "bookPage": 38,
+          "pdfPage": "47_L",
+          "direction": null,
+          "sectionDirection": "Choose the word that is nearly OPPOSITE in meaning of the word given in question.",
+          "questionType": "antonym",
+          "stem": "CONDONE:",
+          "targetWord": "CONDONE",
+          "options": {
+            "a": "denounce",
+            "b": "endure",
+            "c": "imagine",
+            "d": "remember"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Condone",
+                "meaning": "ইচ্ছাকৃতভাবে দেখেও না দেখার ভান করা, কোন অন্যায় ক্ষমা করা",
+                "synonym": null,
+                "rawCell": "Condone – ইচ্ছাকৃতভাবে দেখেও না দেখার ভান করা, কোন অন্যায় ক্ষমা করা"
+              },
+              {
+                "word": "Denounce",
+                "meaning": "কাউকে ভুলের জন্য দোষীসাব্যস্ত করা, তিরস্কার করা",
+                "synonym": null,
+                "rawCell": "Denounce – কাউকে ভুলের জন্য দোষীসাব্যস্ত করা, তিরস্কার করা"
+              },
+              {
+                "word": "Endure",
+                "meaning": "টিকে থাকা; সহ্য শক্তি",
+                "synonym": null,
+                "rawCell": "Endure – টিকে থাকা; সহ্য শক্তি"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q214",
+          "questionNumber": 214,
+          "bookPage": 38,
+          "pdfPage": "47_L",
+          "direction": null,
+          "sectionDirection": "Choose the word that is nearly OPPOSITE in meaning of the word given in question.",
+          "questionType": "antonym",
+          "stem": "HAMPER:",
+          "targetWord": "HAMPER",
+          "options": {
+            "a": "feed",
+            "b": "animate",
+            "c": "facilitate",
+            "d": "treat lightly"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Hamper",
+                "meaning": "বাধা দেয়া",
+                "synonym": null,
+                "rawCell": "Hamper – বাধা দেয়া"
+              },
+              {
+                "word": "Feed",
+                "meaning": "খাওয়ানো",
+                "synonym": null,
+                "rawCell": "Feed – খাওয়ানো"
+              },
+              {
+                "word": "Animate",
+                "meaning": "প্রাণচঞ্চল",
+                "synonym": "Lively",
+                "rawCell": "Animate – Lively, প্রাণচঞ্চল"
+              },
+              {
+                "word": "Facilitate",
+                "meaning": "সহযোগিতা করা",
+                "synonym": null,
+                "rawCell": "Facilitate – সহযোগিতা করা"
+              }
+            ],
+            "prose": null
+          }
+        }
+      ]
+    },
+    {
+      "examOrderInBatch": 7,
+      "originalHeading": "Islami Bank Bangladesh Ltd. Field Officer (RDS) – 2010",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Field Officer (RDS) – 2010",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Field Officer (RDS)",
+      "year": 2010,
+      "bankType": "private_bank",
+      "bookPages": "38-39",
+      "pdfPages": ["47_L", "47_R"],
+      "questionRange": "215-217",
+      "questions": [
+        {
+          "uniqueKey": "b1-q215",
+          "questionNumber": 215,
+          "bookPage": 38,
+          "pdfPage": "47_L",
+          "direction": "Choose the right pair of words similar to the relation of meaning of the pair of words given.",
+          "sectionDirection": "Choose the right pair of words similar to the relation of meaning of the pair of words given.",
+          "questionType": "analogy",
+          "stem": "WALK : LEGS",
+          "targetWord": "WALK : LEGS",
+          "options": {
+            "a": "blink : eyes",
+            "b": "chew : mouth",
+            "c": "dress : hem",
+            "d": "cover : book"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Walk",
+                "meaning": "পায়চারা; পদচারণা; হাটাহাটি",
+                "synonym": null,
+                "rawCell": "Walk – পায়চারা; পদচারণা; হাটাহাটি"
+              },
+              {
+                "word": "Chew",
+                "meaning": "চর্বণ করা",
+                "synonym": null,
+                "rawCell": "Chew – চর্বণ করা"
+              },
+              {
+                "word": "Blink",
+                "meaning": "চোখ টেপা",
+                "synonym": null,
+                "rawCell": "Blink – চোখ টেপা"
+              },
+              {
+                "word": "Hem",
+                "meaning": "আঁচল",
+                "synonym": null,
+                "rawCell": "Hem – আঁচল"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q216",
+          "questionNumber": 216,
+          "bookPage": 38,
+          "solutionBookPage": 39,
+          "pdfPage": "47_L",
+          "solutionPdfPage": "47_R",
+          "direction": null,
+          "sectionDirection": "Choose the right pair of words similar to the relation of meaning of the pair of words given.",
+          "questionType": "analogy",
+          "stem": "TOPAZ : YELLOW",
+          "targetWord": "TOPAZ : YELLOW",
+          "options": {
+            "a": "diamond : carat",
+            "b": "jeweler : clarity",
+            "c": "sapphire : red",
+            "d": "amethyst : purple"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": "Question stem and options are on book p. 38 (pdf 47_L); S: table and explanation are on book p. 39 (pdf 47_R).",
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Topaz",
+                "meaning": "হলুদ রঙের স্বচ্ছ রঙিন পদার্থ",
+                "synonym": null,
+                "rawCell": "Topaz – হলুদ রঙের স্বচ্ছ রঙিন পদার্থ"
+              },
+              {
+                "word": "Amethyst",
+                "meaning": "পান্না জাতীয় দামি পাথর",
+                "synonym": null,
+                "rawCell": "Amethyst – পান্না জাতীয় দামি পাথর"
+              },
+              {
+                "word": "Sapphire",
+                "meaning": "নীলকান্তমণি",
+                "synonym": null,
+                "rawCell": "Sapphire – নীলকান্তমণি"
+              },
+              {
+                "word": "Purple",
+                "meaning": "লাল ও নীলের মিশ্রণে সৃষ্ট রং",
+                "synonym": null,
+                "rawCell": "Purple – লাল ও নীলের মিশ্রণে সৃষ্ট রং"
+              }
+            ],
+            "prose": "Topaz এর রং Yellow. আর Amethyst এর রং Purple."
+          }
+        },
+        {
+          "uniqueKey": "b1-q217",
+          "questionNumber": 217,
+          "bookPage": 39,
+          "pdfPage": "47_R",
+          "direction": null,
+          "sectionDirection": "Choose the right pair of words similar to the relation of meaning of the pair of words given.",
+          "questionType": "analogy",
+          "stem": "LUMEN : BRIGHTNESS",
+          "targetWord": "LUMEN : BRIGHTNESS",
+          "options": {
+            "a": "candle : light",
+            "b": "density : darkness",
+            "c": "neckel : metal",
+            "d": "inches : length"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": "Book prints ans. A (candle : light) and prints 'neckel' for 'nickel' in option c); standard analogy matches unit : quantity, i.e., inches : length (D).",
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Density",
+                "meaning": "ঘনত্ব",
+                "synonym": null,
+                "rawCell": "Density – ঘনত্ব"
+              },
+              {
+                "word": "Metal",
+                "meaning": "ধাতু",
+                "synonym": null,
+                "rawCell": "Metal – ধাতু"
+              },
+              {
+                "word": "Inches",
+                "meaning": "ইঞ্চি",
+                "synonym": null,
+                "rawCell": "Inches – ইঞ্চি"
+              },
+              {
+                "word": "Length",
+                "meaning": "দৈর্ঘ্য",
+                "synonym": null,
+                "rawCell": "Length – দৈর্ঘ্য"
+              }
+            ],
+            "prose": null
+          }
+        }
+      ]
+    },
+    {
+      "examOrderInBatch": 8,
+      "originalHeading": "Janata Bank Ltd. (JO) – 2011",
+      "normalizedExamName": "Janata Bank Ltd. Junior Officer (JO) – 2011",
+      "organization": "Janata Bank Ltd.",
+      "position": "Junior Officer (JO)",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "bookPages": "39-41",
+      "pdfPages": ["47_R", "48_L", "48_R"],
+      "questionRange": "218-234",
+      "questions": [
+        {
+          "uniqueKey": "b1-q218",
+          "questionNumber": 218,
+          "bookPage": 39,
+          "pdfPage": "47_R",
+          "direction": "Direction: Choose the word which is most nearly similar in meaning to be word in capital letters",
+          "sectionDirection": "Direction: Choose the word which is most nearly similar in meaning to be word in capital letters",
+          "questionType": "synonym",
+          "stem": "INGENUOUS",
+          "targetWord": "INGENUOUS",
+          "options": {
+            "a": "sophisticated",
+            "b": "clever",
+            "c": "cunning",
+            "d": "devious",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": "Book prints ans. A (sophisticated); standard meaning of ingenuous is innocent/candid (whereas sophisticated is an antonym).",
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Ingenuous",
+                "meaning": "সহজ-সরল ব্যক্তি",
+                "synonym": null,
+                "rawCell": "Ingenuous – সহজ-সরল ব্যক্তি"
+              },
+              {
+                "word": "Sophisticated",
+                "meaning": "জ্ঞানী, সংস্কৃতিমনা",
+                "synonym": null,
+                "rawCell": "Sophisticated – জ্ঞানী, সংস্কৃতিমনা"
+              },
+              {
+                "word": "Cunning",
+                "meaning": "চতুর",
+                "synonym": null,
+                "rawCell": "Cunning – চতুর"
+              },
+              {
+                "word": "Devious",
+                "meaning": "চাতুর্যপূর্ণ; শঠতাপূর্ণ",
+                "synonym": null,
+                "rawCell": "Devious – চাতুর্যপূর্ণ; শঠতাপূর্ণ"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q219",
+          "questionNumber": 219,
+          "bookPage": 39,
+          "pdfPage": "47_R",
+          "direction": null,
+          "sectionDirection": "Direction: Choose the word which is most nearly similar in meaning to be word in capital letters",
+          "questionType": "synonym",
+          "stem": "DILIGEN",
+          "targetWord": "DILIGEN",
+          "options": {
+            "a": "laid-back",
+            "b": "large",
+            "c": "industrious",
+            "d": "lethargic",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": "Book prints 'DILIGEN' (missing final 'T') in the stem; S: table prints 'Diligent'.",
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Diligent",
+                "meaning": "পরিশ্রমী",
+                "synonym": null,
+                "rawCell": "Diligent – পরিশ্রমী"
+              },
+              {
+                "word": "Laid-back",
+                "meaning": "আয়েশী; চিন্তাভাবনাহীন",
+                "synonym": null,
+                "rawCell": "Laid-back – আয়েশী; চিন্তাভাবনাহীন"
+              },
+              {
+                "word": "Industrious",
+                "meaning": "পরিশ্রমী",
+                "synonym": null,
+                "rawCell": "Industrious – পরিশ্রমী"
+              },
+              {
+                "word": "Lethargic",
+                "meaning": "অলস",
+                "synonym": null,
+                "rawCell": "Lethargic – অলস"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q220",
+          "questionNumber": 220,
+          "bookPage": 39,
+          "pdfPage": "47_R",
+          "direction": null,
+          "sectionDirection": "Direction: Choose the word which is most nearly similar in meaning to be word in capital letters",
+          "questionType": "synonym",
+          "stem": "HYPOTHETICAL",
+          "targetWord": "HYPOTHETICAL",
+          "options": {
+            "a": "logical",
+            "b": "alternative",
+            "c": "assumed",
+            "d": "reasonable",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Hypothetical",
+                "meaning": "প্রমাণিত নয় এমন জিনিস; প্রকল্পিত",
+                "synonym": null,
+                "rawCell": "Hypothetical – প্রমাণিত নয় এমন জিনিস; প্রকল্পিত"
+              },
+              {
+                "word": "Assumed",
+                "meaning": "অনুমান করা",
+                "synonym": null,
+                "rawCell": "Assumed – অনুমান করা"
+              },
+              {
+                "word": "Reasonable",
+                "meaning": "বাস্তব; যৌক্তিক",
+                "synonym": null,
+                "rawCell": "Reasonable – বাস্তব; যৌক্তিক"
+              },
+              {
+                "word": "Alternative",
+                "meaning": "বিকল্প",
+                "synonym": null,
+                "rawCell": "Alternative – বিকল্প"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q221",
+          "questionNumber": 221,
+          "bookPage": 39,
+          "pdfPage": "47_R",
+          "direction": null,
+          "sectionDirection": "Direction: Choose the word which is most nearly similar in meaning to be word in capital letters",
+          "questionType": "synonym",
+          "stem": "ENHANCE",
+          "targetWord": "ENHANCE",
+          "options": {
+            "a": "doubt",
+            "b": "improve",
+            "c": "indolent",
+            "d": "agree",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Enhance",
+                "meaning": "বৃদ্ধি করা",
+                "synonym": null,
+                "rawCell": "Enhance – বৃদ্ধি করা"
+              },
+              {
+                "word": "Indolent",
+                "meaning": "অলস",
+                "synonym": null,
+                "rawCell": "Indolent – অলস"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q222",
+          "questionNumber": 222,
+          "bookPage": 39,
+          "pdfPage": "47_R",
+          "direction": null,
+          "sectionDirection": "Direction: Choose the word which is most nearly similar in meaning to be word in capital letters",
+          "questionType": "synonym",
+          "stem": "INFLATED",
+          "targetWord": "INFLATED",
+          "options": {
+            "a": "exorbitant",
+            "b": "reasonable",
+            "c": "sensible",
+            "d": "low",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Inflated",
+                "meaning": "ফুলে যাওয়া, বৃদ্ধি পাওয়া",
+                "synonym": null,
+                "rawCell": "Inflated – ফুলে যাওয়া, বৃদ্ধি পাওয়া"
+              },
+              {
+                "word": "Exorbitant",
+                "meaning": "অতিরিক্ত",
+                "synonym": null,
+                "rawCell": "Exorbitant – অতিরিক্ত"
+              },
+              {
+                "word": "Reasonable",
+                "meaning": "যৌক্তিক",
+                "synonym": null,
+                "rawCell": "Reasonable – যৌক্তিক"
+              },
+              {
+                "word": "Sensible",
+                "meaning": "যৌক্তিক; বিচারবুদ্ধিসম্পন্ন",
+                "synonym": null,
+                "rawCell": "Sensible – যৌক্তিক; বিচারবুদ্ধিসম্পন্ন"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q223",
+          "questionNumber": 223,
+          "bookPage": 40,
+          "pdfPage": "48_L",
+          "direction": "Direction: Each of the following questions contains a pair of words in capital letters, next to which are five pairs of word or phrases. Choose the pair that best expresses the relationship similar to the one expressed by the pair of words in capital letters.",
+          "sectionDirection": "Direction: Each of the following questions contains a pair of words in capital letters, next to which are five pairs of word or phrases. Choose the pair that best expresses the relationship similar to the one expressed by the pair of words in capital letters.",
+          "questionType": "analogy",
+          "stem": "CLOTHES : LUGGAGE",
+          "targetWord": "CLOTHES : LUGGAGE",
+          "options": {
+            "a": "Baggage : Train",
+            "b": "Package : post office",
+            "c": "Documents : Briefcase",
+            "d": "Airmail : mail carrier",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "prose": "Luggage এর ভিতর রাখা হয় Clothes. আর Briefcase এর ভিতর রাখা হয় Documents."
+          }
+        },
+        {
+          "uniqueKey": "b1-q224",
+          "questionNumber": 224,
+          "bookPage": 40,
+          "pdfPage": "48_L",
+          "direction": null,
+          "sectionDirection": "Direction: Each of the following questions contains a pair of words in capital letters, next to which are five pairs of word or phrases. Choose the pair that best expresses the relationship similar to the one expressed by the pair of words in capital letters.",
+          "questionType": "analogy",
+          "stem": "RACQUET : TENNIS",
+          "targetWord": "RACQUET : TENNIS",
+          "options": {
+            "a": "Driver : Springboard",
+            "b": "Norse : Polo",
+            "c": "Bat : Cricket",
+            "d": "Gun : Hunting",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": "Book prints 'Driver : Springboard' (for Diver : Springboard) in option a) and 'Norse : Polo' (for Horse : Polo) in option b).",
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "prose": "Racquet দিয়ে খেলা হয় Tennis আর Bat দিয়ে খেলা হয় Cricket."
+          }
+        },
+        {
+          "uniqueKey": "b1-q225",
+          "questionNumber": 225,
+          "bookPage": 40,
+          "pdfPage": "48_L",
+          "direction": null,
+          "sectionDirection": "Direction: Each of the following questions contains a pair of words in capital letters, next to which are five pairs of word or phrases. Choose the pair that best expresses the relationship similar to the one expressed by the pair of words in capital letters.",
+          "questionType": "analogy",
+          "stem": "DEGREE : TEMPERATURE",
+          "targetWord": "DEGREE : TEMPERATURE",
+          "options": {
+            "a": "Ounce : Weight",
+            "b": "Fathom : Volume",
+            "c": "Mass : Energy",
+            "d": "Light : Heat",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Fathom",
+                "meaning": "গভীরতা মাপা",
+                "synonym": null,
+                "rawCell": "Fathom – গভীরতা মাপা"
+              },
+              {
+                "word": "Mass",
+                "meaning": "ভর",
+                "synonym": null,
+                "rawCell": "Mass – ভর"
+              }
+            ],
+            "prose": "Temperature মাপা হয় Degree তে। আর Weight মাপা হয় Ounce এ।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q226",
+          "questionNumber": 226,
+          "bookPage": 40,
+          "pdfPage": "48_L",
+          "direction": null,
+          "sectionDirection": "Direction: Each of the following questions contains a pair of words in capital letters, next to which are five pairs of word or phrases. Choose the pair that best expresses the relationship similar to the one expressed by the pair of words in capital letters.",
+          "questionType": "analogy",
+          "stem": "GOVERNMENT : TAX",
+          "targetWord": "GOVERNMENT : TAX",
+          "options": {
+            "a": "Student : fees",
+            "b": "Orange : price",
+            "c": "Company : profit",
+            "d": "Chairman : parliament",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "prose": "Government এর আয়ের উৎস হলো Tax. আর Company এর আয়ের উৎস হলো Profit."
+          }
+        },
+        {
+          "uniqueKey": "b1-q227",
+          "questionNumber": 227,
+          "bookPage": 40,
+          "pdfPage": "48_L",
+          "direction": null,
+          "sectionDirection": "Direction: Each of the following questions contains a pair of words in capital letters, next to which are five pairs of word or phrases. Choose the pair that best expresses the relationship similar to the one expressed by the pair of words in capital letters.",
+          "questionType": "analogy",
+          "stem": "SQUARE : CUBE",
+          "targetWord": "SQUARE : CUBE",
+          "options": {
+            "a": "traiangle : hexagon",
+            "b": "trapezoid : quadrangle",
+            "c": "circle : sphere",
+            "d": "addition : substraction",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": "Book prints 'traiangle' in option a) and 'substraction' in option d).",
+          "solution": {
+            "hasTable": false,
+            "hasTableHeader": false,
+            "tableRows": [],
+            "prose": "Square হলো দ্বিমাত্রিক আর Cube হলো ত্রিমাত্রিক। আর Circle হলো দ্বিমাত্রিক আর Sphere হলো ত্রিমাত্রিক।"
+          }
+        },
+        {
+          "uniqueKey": "b1-q228",
+          "questionNumber": 228,
+          "bookPage": 40,
+          "pdfPage": "48_L",
+          "direction": "Direction: Choose the word which is most nearly opposite in meaning to the word in capital letters.",
+          "sectionDirection": "Direction: Choose the word which is most nearly opposite in meaning to the word in capital letters.",
+          "questionType": "antonym",
+          "stem": "BONA-FIDE",
+          "targetWord": "BONA-FIDE",
+          "options": {
+            "a": "honest",
+            "b": "pure",
+            "c": "similar",
+            "d": "spurious",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Bona-fide",
+                "meaning": "খাঁটি",
+                "synonym": null,
+                "rawCell": "Bona-fide – খাঁটি"
+              },
+              {
+                "word": "Spurious",
+                "meaning": "ভেজাল",
+                "synonym": null,
+                "rawCell": "Spurious – ভেজাল"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q229",
+          "questionNumber": 229,
+          "bookPage": 40,
+          "pdfPage": "48_L",
+          "direction": null,
+          "sectionDirection": "Direction: Choose the word which is most nearly opposite in meaning to the word in capital letters.",
+          "questionType": "antonym",
+          "stem": "LETHARGIC",
+          "targetWord": "LETHARGIC",
+          "options": {
+            "a": "energetic",
+            "b": "Lazy",
+            "c": "indifferent",
+            "d": "bored",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "A",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Lethargic",
+                "meaning": "শক্তিহীন",
+                "synonym": null,
+                "rawCell": "Lethargic – শক্তিহীন"
+              },
+              {
+                "word": "Energetic",
+                "meaning": "শক্তিময়",
+                "synonym": null,
+                "rawCell": "Energetic – শক্তিময়"
+              },
+              {
+                "word": "Indifferent",
+                "meaning": "অনাগ্রহ, উদাসীন",
+                "synonym": null,
+                "rawCell": "Indifferent – অনাগ্রহ, উদাসীন"
+              },
+              {
+                "word": "Bored",
+                "meaning": "নীরস",
+                "synonym": null,
+                "rawCell": "Bored – নীরস"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q230",
+          "questionNumber": 230,
+          "bookPage": 41,
+          "pdfPage": "48_R",
+          "direction": null,
+          "sectionDirection": "Direction: Choose the word which is most nearly opposite in meaning to the word in capital letters.",
+          "questionType": "antonym",
+          "stem": "UNTENABLE",
+          "targetWord": "UNTENABLE",
+          "options": {
+            "a": "indefensible",
+            "b": "weak",
+            "c": "maintainable",
+            "d": "shaky",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "C",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Untenable",
+                "meaning": "যা সমর্থন করা যায় না",
+                "synonym": null,
+                "rawCell": "Untenable – যা সমর্থন করা যায় না"
+              },
+              {
+                "word": "Indefensible",
+                "meaning": "অপ্রতিরোধ্য",
+                "synonym": null,
+                "rawCell": "Indefensible – অপ্রতিরোধ্য"
+              },
+              {
+                "word": "Shaky",
+                "meaning": "ভঙ্গুর, দুর্বল",
+                "synonym": null,
+                "rawCell": "Shaky – ভঙ্গুর, দুর্বল"
+              },
+              {
+                "word": "Maintainable",
+                "meaning": "রক্ষা করা যায় এমন",
+                "synonym": null,
+                "rawCell": "Maintainable – রক্ষা করা যায় এমন"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q231",
+          "questionNumber": 231,
+          "bookPage": 41,
+          "pdfPage": "48_R",
+          "direction": null,
+          "sectionDirection": "Direction: Choose the word which is most nearly opposite in meaning to the word in capital letters.",
+          "questionType": "antonym",
+          "stem": "DEBACLE",
+          "targetWord": "DEBACLE",
+          "options": {
+            "a": "decide",
+            "b": "success",
+            "c": "discord",
+            "d": "debate",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Debacle",
+                "meaning": "হঠাৎ বিপর্যয়, ধ্বংস",
+                "synonym": null,
+                "rawCell": "Debacle – হঠাৎ বিপর্যয়, ধ্বংস"
+              },
+              {
+                "word": "Discord",
+                "meaning": "অমিল; অনৈক্য",
+                "synonym": null,
+                "rawCell": "Discord – অমিল; অনৈক্য"
+              },
+              {
+                "word": "Debate",
+                "meaning": "তর্ক করা",
+                "synonym": null,
+                "rawCell": "Debate – তর্ক করা"
+              },
+              {
+                "word": "Decide",
+                "meaning": "সিদ্ধান্ত নেয়া",
+                "synonym": null,
+                "rawCell": "Decide – সিদ্ধান্ত নেয়া"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q232",
+          "questionNumber": 232,
+          "bookPage": 41,
+          "pdfPage": "48_R",
+          "direction": null,
+          "sectionDirection": "Direction: Choose the word which is most nearly opposite in meaning to the word in capital letters.",
+          "questionType": "antonym",
+          "stem": "EXPEDITE",
+          "targetWord": "EXPEDITE",
+          "options": {
+            "a": "accelerate",
+            "b": "advance",
+            "c": "rush",
+            "d": "impede",
+            "e": "None of these"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": null,
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Expedite",
+                "meaning": "কোন কিছু দ্রুত বা ত্বরান্বিত করা",
+                "synonym": null,
+                "rawCell": "Expedite – কোন কিছু দ্রুত বা ত্বরান্বিত করা"
+              },
+              {
+                "word": "Accelerate",
+                "meaning": "কোন কিছু দ্রুত বা ত্বরান্বিত করা",
+                "synonym": null,
+                "rawCell": "Accelerate – কোন কিছু দ্রুত বা ত্বরান্বিত করা"
+              },
+              {
+                "word": "Rush",
+                "meaning": "দ্রুততা",
+                "synonym": null,
+                "rawCell": "Rush – দ্রুততা"
+              },
+              {
+                "word": "Impede",
+                "meaning": "বাধা",
+                "synonym": null,
+                "rawCell": "Impede – বাধা"
+              }
+            ],
+            "prose": null
+          }
+        },
+        {
+          "uniqueKey": "b1-q233",
+          "questionNumber": 233,
+          "bookPage": 41,
+          "pdfPage": "48_R",
+          "direction": "Directions: In each of the following questions, choose the one which can be substituted for the given words.",
+          "sectionDirection": "Directions: In each of the following questions, choose the one which can be substituted for the given words.",
+          "questionType": "one_word_substitution",
+          "stem": "One who pretends illness to escape duty",
+          "targetWord": null,
+          "options": {
+            "a": "Truant",
+            "b": "Malingerer",
+            "c": "Hypocrite",
+            "d": "Concubine"
+          },
+          "originalBookAnswer": "B",
+          "editorialNote": "In the S: table for Truant, book prints 'who stay away' and 'who avoid doing her/him work or duty'.",
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Truant",
+                "meaning": "1. বিনা অনুমতিতে যে শিশু স্কুল ত্যাগ করে\n2. যে ব্যক্তি তার কাজ/কর্তব্য কে Avoid করে\n1. A child who stay away from school without permission.\n2. A person who avoid doing her/him work or duty.",
+                "synonym": null,
+                "rawCell": "Truant | 1. বিনা অনুমতিতে যে শিশু স্কুল ত্যাগ করে / 2. যে ব্যক্তি তার কাজ/কর্তব্য কে Avoid করে / 1. A child who stay away from school without permission. / 2. A person who avoid doing her/him work or duty."
+              },
+              {
+                "word": "Malingerer",
+                "meaning": "যে ব্যক্তি কর্তব্য এড়ানোর জন্য অসুস্থতার ভান করে",
+                "synonym": null,
+                "englishMeaning": "One who pretends to be sick to avoid doing work.",
+                "rawCell": "Malingerer | যে ব্যক্তি কর্তব্য এড়ানোর জন্য অসুস্থতার ভান করে | One who pretends to be sick to avoid doing work."
+              },
+              {
+                "word": "Hypocrite",
+                "meaning": "ভণ্ড, প্রতারক",
+                "synonym": null,
+                "englishMeaning": "To be what he or she is not.",
+                "rawCell": "Hypocrite | ভণ্ড, প্রতারক | To be what he or she is not."
+              },
+              {
+                "word": "Concubine",
+                "meaning": "A woman who lives with a man, often as well as his wife or wives.",
+                "synonym": null,
+                "rawCell": "Concubine | A woman who lives with a man, often as well as his wife or wives."
+              }
+            ],
+            "prose": "আসুন আগে আমরা কঠিন Word গুলির Meaning শিখি-"
+          }
+        },
+        {
+          "uniqueKey": "b1-q234",
+          "questionNumber": 234,
+          "bookPage": 41,
+          "pdfPage": "48_R",
+          "direction": null,
+          "sectionDirection": "Directions: In each of the following questions, choose the one which can be substituted for the given words.",
+          "questionType": "one_word_substitution",
+          "stem": "The power of reading the thoughts of others",
+          "targetWord": null,
+          "options": {
+            "a": "Psychopathy",
+            "b": "Telecommunication",
+            "c": "Psychology",
+            "d": "Telepathy"
+          },
+          "originalBookAnswer": "D",
+          "editorialNote": "In the S: table for Psychopathy, book prints 'sever' instead of 'severe'.",
+          "solution": {
+            "hasTable": true,
+            "hasTableHeader": false,
+            "tableRows": [
+              {
+                "word": "Psychopathy",
+                "meaning": "A person suffering from a sever mental or emotional disorder.",
+                "synonym": null,
+                "rawCell": "Psychopathy – A person suffering from a sever mental or emotional disorder."
+              },
+              {
+                "word": "Psychology",
+                "meaning": "Study of mind and behavior of the human and animal.",
+                "synonym": null,
+                "rawCell": "Psychology – Study of mind and behavior of the human and animal."
+              },
+              {
+                "word": "Telecommunication",
+                "meaning": "Communications by radio, telephone, television, cable or satellite.",
+                "synonym": null,
+                "rawCell": "Telecommunication – Communications by radio, telephone, television, cable or satellite."
+              },
+              {
+                "word": "Telepathy",
+                "meaning": "অন্যের চিন্তা বা অনুভূতি দ্রুত বুঝে নেয়ার ক্ষমতা",
+                "synonym": "The power of reading the thoughts of others",
+                "rawCell": "Telepathy = The power of reading the thoughts of others – অন্যের চিন্তা বা অনুভূতি দ্রুত বুঝে নেয়ার ক্ষমতা"
+              }
+            ],
+            "prose": null
+          }
+        }
+      ]
+    }
+  ]
+}

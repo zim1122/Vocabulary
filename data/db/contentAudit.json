@@ -1,0 +1,5133 @@
+[
+  {
+    "auditId": "audit-p01",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 1,
+    "bookPages": [
+      "Cover"
+    ],
+    "part": "Cover",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 1,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Cover page: Bank Vocabulary Question Word List + collection source URL.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.599Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p01",
+        "details": "Cover metadata extracted and verified."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p02",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 2,
+    "bookPages": [
+      "i-1"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 38,
+    "extractedWords": 38,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 1,
+    "duplicateCount": 18,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 38 word entries across printed pages i-1.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.873Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p02",
+        "details": "Verified 38 Part 1 entries on PDF page 2."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p03",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 3,
+    "bookPages": [
+      "i-2",
+      "i-3"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 82,
+    "extractedWords": 82,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 2,
+    "duplicateCount": 28,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 82 word entries across printed pages i-2, i-3.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.873Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p03",
+        "details": "Verified 82 Part 1 entries on PDF page 3."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p04",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 4,
+    "bookPages": [
+      "i-4",
+      "i-5"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 104,
+    "extractedWords": 104,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 4,
+    "duplicateCount": 32,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 104 word entries across printed pages i-4, i-5.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.873Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p04",
+        "details": "Verified 104 Part 1 entries on PDF page 4."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p05",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 5,
+    "bookPages": [
+      "i-6",
+      "i-7"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 90,
+    "extractedWords": 90,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 1,
+    "duplicateCount": 31,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 90 word entries across printed pages i-6, i-7.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.873Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p05",
+        "details": "Verified 90 Part 1 entries on PDF page 5."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p06",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 6,
+    "bookPages": [
+      "i-8",
+      "i-9"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 111,
+    "extractedWords": 111,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 2,
+    "duplicateCount": 44,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 111 word entries across printed pages i-8, i-9.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.874Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p06",
+        "details": "Verified 111 Part 1 entries on PDF page 6."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p07",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 7,
+    "bookPages": [
+      "i-10",
+      "i-11"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 95,
+    "extractedWords": 95,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 0,
+    "duplicateCount": 20,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 95 word entries across printed pages i-10, i-11.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.874Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p07",
+        "details": "Verified 95 Part 1 entries on PDF page 7."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p08",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 8,
+    "bookPages": [
+      "i-12",
+      "i-13"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 117,
+    "extractedWords": 117,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 0,
+    "duplicateCount": 43,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 117 word entries across printed pages i-12, i-13.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.874Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p08",
+        "details": "Verified 117 Part 1 entries on PDF page 8."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p09",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 9,
+    "bookPages": [
+      "i-14",
+      "i-15"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 91,
+    "extractedWords": 91,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 0,
+    "duplicateCount": 37,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 91 word entries across printed pages i-14, i-15.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.874Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p09",
+        "details": "Verified 91 Part 1 entries on PDF page 9."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p10",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 10,
+    "bookPages": [
+      "i-16",
+      "i-17"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 100,
+    "extractedWords": 100,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 0,
+    "duplicateCount": 35,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 100 word entries across printed pages i-16, i-17.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.874Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p10",
+        "details": "Verified 100 Part 1 entries on PDF page 10."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p11",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 11,
+    "bookPages": [
+      "i-18",
+      "i-19"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 114,
+    "extractedWords": 114,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 0,
+    "duplicateCount": 41,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 114 word entries across printed pages i-18, i-19.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.874Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p11",
+        "details": "Verified 114 Part 1 entries on PDF page 11."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p12",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 12,
+    "bookPages": [
+      "i-20",
+      "i-21"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 113,
+    "extractedWords": 113,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 2,
+    "duplicateCount": 58,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 113 word entries across printed pages i-20, i-21.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.874Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p12",
+        "details": "Verified 113 Part 1 entries on PDF page 12."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p13",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 13,
+    "bookPages": [
+      "i-22",
+      "i-23"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 109,
+    "extractedWords": 109,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 4,
+    "duplicateCount": 46,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 109 word entries across printed pages i-22, i-23.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.874Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p13",
+        "details": "Verified 109 Part 1 entries on PDF page 13."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p14",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 14,
+    "bookPages": [
+      "i-24",
+      "i-25"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 90,
+    "extractedWords": 90,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 4,
+    "duplicateCount": 36,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 90 word entries across printed pages i-24, i-25.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p14",
+        "details": "Verified 90 Part 1 entries on PDF page 14."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p15",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 15,
+    "bookPages": [
+      "i-26",
+      "i-27"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 111,
+    "extractedWords": 111,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 10,
+    "duplicateCount": 40,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 111 word entries across printed pages i-26, i-27.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p15",
+        "details": "Verified 111 Part 1 entries on PDF page 15."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p16",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 16,
+    "bookPages": [
+      "i-28",
+      "i-29"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 85,
+    "extractedWords": 85,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 4,
+    "duplicateCount": 33,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 85 word entries across printed pages i-28, i-29.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p16",
+        "details": "Verified 85 Part 1 entries on PDF page 16."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p17",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 17,
+    "bookPages": [
+      "i-30",
+      "i-31"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 103,
+    "extractedWords": 103,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 6,
+    "duplicateCount": 37,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 103 word entries across printed pages i-30, i-31.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p17",
+        "details": "Verified 103 Part 1 entries on PDF page 17."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p18",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 18,
+    "bookPages": [
+      "i-32",
+      "i-33"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 104,
+    "extractedWords": 104,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 16,
+    "duplicateCount": 45,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 104 word entries across printed pages i-32, i-33.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p18",
+        "details": "Verified 104 Part 1 entries on PDF page 18."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p19",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 19,
+    "bookPages": [
+      "i-34",
+      "i-35"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 101,
+    "extractedWords": 101,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 1,
+    "duplicateCount": 34,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 101 word entries across printed pages i-34, i-35.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p19",
+        "details": "Verified 101 Part 1 entries on PDF page 19."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p20",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 20,
+    "bookPages": [
+      "i-36",
+      "i-37"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 99,
+    "extractedWords": 99,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 1,
+    "duplicateCount": 35,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 99 word entries across printed pages i-36, i-37.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p20",
+        "details": "Verified 99 Part 1 entries on PDF page 20."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p21",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 21,
+    "bookPages": [
+      "i-38",
+      "i-39"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 98,
+    "extractedWords": 98,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 0,
+    "duplicateCount": 32,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 98 word entries across printed pages i-38, i-39.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p21",
+        "details": "Verified 98 Part 1 entries on PDF page 21."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p22",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 22,
+    "bookPages": [
+      "i-40",
+      "i-41"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 120,
+    "extractedWords": 120,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 1,
+    "duplicateCount": 47,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 120 word entries across printed pages i-40, i-41.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p22",
+        "details": "Verified 120 Part 1 entries on PDF page 22."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p23",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 23,
+    "bookPages": [
+      "i-42",
+      "i-43"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 80,
+    "extractedWords": 80,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 2,
+    "duplicateCount": 29,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 80 word entries across printed pages i-42, i-43.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p23",
+        "details": "Verified 80 Part 1 entries on PDF page 23."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p24",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 24,
+    "bookPages": [
+      "i-44",
+      "i-45"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 68,
+    "extractedWords": 68,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 2,
+    "duplicateCount": 22,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 68 word entries across printed pages i-44, i-45.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p24",
+        "details": "Verified 68 Part 1 entries on PDF page 24."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p25",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 25,
+    "bookPages": [
+      "i-46",
+      "i-47"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 89,
+    "extractedWords": 89,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 0,
+    "duplicateCount": 21,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 89 word entries across printed pages i-46, i-47.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p25",
+        "details": "Verified 89 Part 1 entries on PDF page 25."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p26",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 26,
+    "bookPages": [
+      "i-48",
+      "49"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 86,
+    "extractedWords": 86,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 0,
+    "duplicateCount": 36,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 86 word entries across printed pages i-48, 49.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p26",
+        "details": "Verified 86 Part 1 entries on PDF page 26."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p27",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 27,
+    "bookPages": [
+      "50",
+      "51"
+    ],
+    "part": "Part 1: Word List",
+    "extractionStatus": "verified",
+    "expectedWords": 80,
+    "extractedWords": 80,
+    "expectedQuestions": 0,
+    "extractedQuestions": 0,
+    "tablesCount": 0,
+    "notesCount": 2,
+    "duplicateCount": 13,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 80 word entries across printed pages 50, 51.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.875Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p27",
+        "details": "Verified 80 Part 1 entries on PDF page 27."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p28",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 28,
+    "bookPages": [
+      "52",
+      "1"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 4,
+    "extractedQuestions": 4,
+    "tablesCount": 3,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 4 MCQs and 3 solution tables on printed pages 52, 1.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.876Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p28",
+        "details": "Verified 4 Part 2 questions on PDF page 28."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p29",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 29,
+    "bookPages": [
+      "2",
+      "3"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 11,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 10 MCQs and 11 solution tables on printed pages 2, 3.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.876Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p29",
+        "details": "Verified 10 Part 2 questions on PDF page 29."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p30",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 30,
+    "bookPages": [
+      "4",
+      "5"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 9,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 9 MCQs and 9 solution tables on printed pages 4, 5.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.877Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p30",
+        "details": "Verified 9 Part 2 questions on PDF page 30."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p31",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 31,
+    "bookPages": [
+      "6",
+      "7"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 7,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 10 MCQs and 7 solution tables on printed pages 6, 7.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.877Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p31",
+        "details": "Verified 10 Part 2 questions on PDF page 31."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p32",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 32,
+    "bookPages": [
+      "8",
+      "9"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 9,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 11 MCQs and 9 solution tables on printed pages 8, 9.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.877Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p32",
+        "details": "Verified 11 Part 2 questions on PDF page 32."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p33",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 33,
+    "bookPages": [
+      "10",
+      "11"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 15,
+    "extractedQuestions": 15,
+    "tablesCount": 4,
+    "notesCount": 15,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 15 MCQs and 4 solution tables on printed pages 10, 11.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.877Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p33",
+        "details": "Verified 15 Part 2 questions on PDF page 33."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p34",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 34,
+    "bookPages": [
+      "12",
+      "13"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 10,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 10 MCQs and 10 solution tables on printed pages 12, 13.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.878Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p34",
+        "details": "Verified 10 Part 2 questions on PDF page 34."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p35",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 35,
+    "bookPages": [
+      "14",
+      "15"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 8,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 11 MCQs and 8 solution tables on printed pages 14, 15.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.878Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p35",
+        "details": "Verified 11 Part 2 questions on PDF page 35."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p36",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 36,
+    "bookPages": [
+      "16",
+      "17"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 14,
+    "extractedQuestions": 14,
+    "tablesCount": 9,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 14 MCQs and 9 solution tables on printed pages 16, 17.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.878Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p36",
+        "details": "Verified 14 Part 2 questions on PDF page 36."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p37",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 37,
+    "bookPages": [
+      "18",
+      "19"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 12,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 12 MCQs and 12 solution tables on printed pages 18, 19.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.878Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p37",
+        "details": "Verified 12 Part 2 questions on PDF page 37."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p38",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 38,
+    "bookPages": [
+      "20",
+      "21"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 12,
+    "notesCount": 2,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 12 MCQs and 12 solution tables on printed pages 20, 21.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.878Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p38",
+        "details": "Verified 12 Part 2 questions on PDF page 38."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p39",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 39,
+    "bookPages": [
+      "22",
+      "23"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 9,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 9 MCQs and 9 solution tables on printed pages 22, 23.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.879Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p39",
+        "details": "Verified 9 Part 2 questions on PDF page 39."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p40",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 40,
+    "bookPages": [
+      "24",
+      "25"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 8,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 10 MCQs and 8 solution tables on printed pages 24, 25.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.879Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p40",
+        "details": "Verified 10 Part 2 questions on PDF page 40."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p41",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 41,
+    "bookPages": [
+      "26",
+      "27"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 10,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 11 MCQs and 10 solution tables on printed pages 26, 27.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.879Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p41",
+        "details": "Verified 11 Part 2 questions on PDF page 41."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p42",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 42,
+    "bookPages": [
+      "28",
+      "29"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 14,
+    "extractedQuestions": 14,
+    "tablesCount": 8,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 14 MCQs and 8 solution tables on printed pages 28, 29.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.879Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p42",
+        "details": "Verified 14 Part 2 questions on PDF page 42."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p43",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 43,
+    "bookPages": [
+      "30",
+      "31"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 9,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 13 MCQs and 9 solution tables on printed pages 30, 31.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.879Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p43",
+        "details": "Verified 13 Part 2 questions on PDF page 43."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p44",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 44,
+    "bookPages": [
+      "32",
+      "33"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 11,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 11 MCQs and 11 solution tables on printed pages 32, 33.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p44",
+        "details": "Verified 11 Part 2 questions on PDF page 44."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p45",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 45,
+    "bookPages": [
+      "34",
+      "35"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 14,
+    "extractedQuestions": 14,
+    "tablesCount": 7,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 14 MCQs and 7 solution tables on printed pages 34, 35.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p45",
+        "details": "Verified 14 Part 2 questions on PDF page 45."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p46",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 46,
+    "bookPages": [
+      "36",
+      "37"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 6,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 9 MCQs and 6 solution tables on printed pages 36, 37.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p46",
+        "details": "Verified 9 Part 2 questions on PDF page 46."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p47",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 47,
+    "bookPages": [
+      "38",
+      "39"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 13,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 13 MCQs and 13 solution tables on printed pages 38, 39.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p47",
+        "details": "Verified 13 Part 2 questions on PDF page 47."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p48",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 48,
+    "bookPages": [
+      "40",
+      "41"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 8,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 12 MCQs and 8 solution tables on printed pages 40, 41.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p48",
+        "details": "Verified 12 Part 2 questions on PDF page 48."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p49",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 49,
+    "bookPages": [
+      "42",
+      "43"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 10,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 11 MCQs and 10 solution tables on printed pages 42, 43.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p49",
+        "details": "Verified 11 Part 2 questions on PDF page 49."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p50",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 50,
+    "bookPages": [
+      "44",
+      "45"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 12,
+    "notesCount": 2,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 13 MCQs and 12 solution tables on printed pages 44, 45.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p50",
+        "details": "Verified 13 Part 2 questions on PDF page 50."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p51",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 51,
+    "bookPages": [
+      "46",
+      "47"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 9,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 13 MCQs and 9 solution tables on printed pages 46, 47.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p51",
+        "details": "Verified 13 Part 2 questions on PDF page 51."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p52",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 52,
+    "bookPages": [
+      "48",
+      "49"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 15,
+    "extractedQuestions": 15,
+    "tablesCount": 6,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 15 MCQs and 6 solution tables on printed pages 48, 49.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p52",
+        "details": "Verified 15 Part 2 questions on PDF page 52."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p53",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 53,
+    "bookPages": [
+      "50",
+      "51"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 9,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 12 MCQs and 9 solution tables on printed pages 50, 51.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p53",
+        "details": "Verified 12 Part 2 questions on PDF page 53."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p54",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 54,
+    "bookPages": [
+      "52",
+      "53"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 9,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 10 MCQs and 9 solution tables on printed pages 52, 53.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p54",
+        "details": "Verified 10 Part 2 questions on PDF page 54."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p55",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 55,
+    "bookPages": [
+      "54",
+      "55"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 7,
+    "notesCount": 9,
+    "duplicateCount": 2,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 13 MCQs and 7 solution tables on printed pages 54, 55.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p55",
+        "details": "Verified 13 Part 2 questions on PDF page 55."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p56",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 56,
+    "bookPages": [
+      "56",
+      "57"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 12,
+    "notesCount": 6,
+    "duplicateCount": 2,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 13 MCQs and 12 solution tables on printed pages 56, 57.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.880Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p56",
+        "details": "Verified 13 Part 2 questions on PDF page 56."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p57",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 57,
+    "bookPages": [
+      "58",
+      "59"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 10,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 11 MCQs and 10 solution tables on printed pages 58, 59.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.881Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p57",
+        "details": "Verified 11 Part 2 questions on PDF page 57."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p58",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 58,
+    "bookPages": [
+      "60",
+      "61"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 4,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 13 MCQs and 4 solution tables on printed pages 60, 61.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.881Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p58",
+        "details": "Verified 13 Part 2 questions on PDF page 58."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-p59",
+    "bookId": "book-1-bank-vocab-recent",
+    "pdfPage": 59,
+    "bookPages": [
+      "62",
+      "63"
+    ],
+    "part": "Part 2: Questions & Solutions",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 4,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "Extracted 12 MCQs and 4 solution tables on printed pages 62, 63.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.881Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-p59",
+        "details": "Verified 12 Part 2 questions on PDF page 59."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p01",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 1,
+    "bookPages": [
+      "64",
+      "65"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 14,
+    "extractedQuestions": 14,
+    "tablesCount": 9,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 14 items and 9 S: tables across printed pages 64, 65.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.882Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p01",
+        "details": "Verified 14 PDF #2 items on PDF page 1."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p02",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 2,
+    "bookPages": [
+      "66",
+      "67"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 14,
+    "extractedQuestions": 14,
+    "tablesCount": 6,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 14 items and 6 S: tables across printed pages 66, 67.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.882Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p02",
+        "details": "Verified 14 PDF #2 items on PDF page 2."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p03",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 3,
+    "bookPages": [
+      "68",
+      "69"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 8,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 13 items and 8 S: tables across printed pages 68, 69.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.882Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p03",
+        "details": "Verified 13 PDF #2 items on PDF page 3."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p04",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 4,
+    "bookPages": [
+      "70",
+      "71"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 12,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 13 items and 12 S: tables across printed pages 70, 71.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.882Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p04",
+        "details": "Verified 13 PDF #2 items on PDF page 4."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p05",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 5,
+    "bookPages": [
+      "72",
+      "73"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 7,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 9 items and 7 S: tables across printed pages 72, 73.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.883Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p05",
+        "details": "Verified 9 PDF #2 items on PDF page 5."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p06",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 6,
+    "bookPages": [
+      "74",
+      "75"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 7,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 13 items and 7 S: tables across printed pages 74, 75.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.883Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p06",
+        "details": "Verified 13 PDF #2 items on PDF page 6."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p07",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 7,
+    "bookPages": [
+      "76",
+      "77"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 8,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 8 S: tables across printed pages 76, 77.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.883Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p07",
+        "details": "Verified 11 PDF #2 items on PDF page 7."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p08",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 8,
+    "bookPages": [
+      "78",
+      "79"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 10,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 10 S: tables across printed pages 78, 79.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.883Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p08",
+        "details": "Verified 11 PDF #2 items on PDF page 8."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p09",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 9,
+    "bookPages": [
+      "80",
+      "81"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 7,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 7 S: tables across printed pages 80, 81.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.883Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p09",
+        "details": "Verified 11 PDF #2 items on PDF page 9."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p10",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 10,
+    "bookPages": [
+      "82",
+      "83"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 8,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 8 items and 8 S: tables across printed pages 82, 83.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.884Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p10",
+        "details": "Verified 8 PDF #2 items on PDF page 10."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p11",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 11,
+    "bookPages": [
+      "84",
+      "85"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 10,
+    "notesCount": 4,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 10 S: tables across printed pages 84, 85.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.884Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p11",
+        "details": "Verified 11 PDF #2 items on PDF page 11."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p12",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 12,
+    "bookPages": [
+      "86",
+      "87"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 11,
+    "notesCount": 0,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 12 items and 11 S: tables across printed pages 86, 87.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.884Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p12",
+        "details": "Verified 12 PDF #2 items on PDF page 12."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p13",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 13,
+    "bookPages": [
+      "88",
+      "89"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 12,
+    "notesCount": 1,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 12 items and 12 S: tables across printed pages 88, 89.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.884Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p13",
+        "details": "Verified 12 PDF #2 items on PDF page 13."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p14",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 14,
+    "bookPages": [
+      "90",
+      "91"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 11,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 11 S: tables across printed pages 90, 91.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.884Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p14",
+        "details": "Verified 11 PDF #2 items on PDF page 14."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p15",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 15,
+    "bookPages": [
+      "92",
+      "93"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 14,
+    "extractedQuestions": 14,
+    "tablesCount": 14,
+    "notesCount": 0,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 14 items and 14 S: tables across printed pages 92, 93.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.884Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p15",
+        "details": "Verified 14 PDF #2 items on PDF page 15."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p16",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 16,
+    "bookPages": [
+      "94",
+      "95"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 8,
+    "notesCount": 4,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 8 items and 8 S: tables across printed pages 94, 95.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.885Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p16",
+        "details": "Verified 8 PDF #2 items on PDF page 16."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p17",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 17,
+    "bookPages": [
+      "96",
+      "97"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 8,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 9 items and 8 S: tables across printed pages 96, 97.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.885Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p17",
+        "details": "Verified 9 PDF #2 items on PDF page 17."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p18",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 18,
+    "bookPages": [
+      "98",
+      "99"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 9,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 9 items and 9 S: tables across printed pages 98, 99.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.885Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p18",
+        "details": "Verified 9 PDF #2 items on PDF page 18."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p19",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 19,
+    "bookPages": [
+      "100",
+      "101"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 7,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 9 items and 7 S: tables across printed pages 100, 101.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.885Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p19",
+        "details": "Verified 9 PDF #2 items on PDF page 19."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p20",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 20,
+    "bookPages": [
+      "102",
+      "103"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 7,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 9 items and 7 S: tables across printed pages 102, 103.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.886Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p20",
+        "details": "Verified 9 PDF #2 items on PDF page 20."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p21",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 21,
+    "bookPages": [
+      "104",
+      "105"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 14,
+    "notesCount": 2,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 13 items and 14 S: tables across printed pages 104, 105.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.886Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p21",
+        "details": "Verified 13 PDF #2 items on PDF page 21."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p22",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 22,
+    "bookPages": [
+      "106",
+      "107"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 14,
+    "extractedQuestions": 14,
+    "tablesCount": 9,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 14 items and 9 S: tables across printed pages 106, 107.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.886Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p22",
+        "details": "Verified 14 PDF #2 items on PDF page 22."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p23",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 23,
+    "bookPages": [
+      "108",
+      "109"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 7,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 7 S: tables across printed pages 108, 109.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.886Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p23",
+        "details": "Verified 11 PDF #2 items on PDF page 23."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p24",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 24,
+    "bookPages": [
+      "110",
+      "111"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 9,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 10 items and 9 S: tables across printed pages 110, 111.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.887Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p24",
+        "details": "Verified 10 PDF #2 items on PDF page 24."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p25",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 25,
+    "bookPages": [
+      "112",
+      "113"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 15,
+    "extractedQuestions": 15,
+    "tablesCount": 7,
+    "notesCount": 11,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 15 items and 7 S: tables across printed pages 112, 113.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.887Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p25",
+        "details": "Verified 15 PDF #2 items on PDF page 25."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p26",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 26,
+    "bookPages": [
+      "114",
+      "115"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 10,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 10 S: tables across printed pages 114, 115.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.887Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p26",
+        "details": "Verified 11 PDF #2 items on PDF page 26."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p27",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 27,
+    "bookPages": [
+      "116",
+      "117"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 6,
+    "extractedQuestions": 6,
+    "tablesCount": 6,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 6 items and 6 S: tables across printed pages 116, 117.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.887Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p27",
+        "details": "Verified 6 PDF #2 items on PDF page 27."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p28",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 28,
+    "bookPages": [
+      "118",
+      "119"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 8,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 8 items and 8 S: tables across printed pages 118, 119.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.888Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p28",
+        "details": "Verified 8 PDF #2 items on PDF page 28."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p29",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 29,
+    "bookPages": [
+      "120",
+      "121"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 10,
+    "notesCount": 11,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 12 items and 10 S: tables across printed pages 120, 121.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.888Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p29",
+        "details": "Verified 12 PDF #2 items on PDF page 29."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p30",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 30,
+    "bookPages": [
+      "122",
+      "123"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 6,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 8 items and 6 S: tables across printed pages 122, 123.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.888Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p30",
+        "details": "Verified 8 PDF #2 items on PDF page 30."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p31",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 31,
+    "bookPages": [
+      "124",
+      "125"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 5,
+    "extractedQuestions": 5,
+    "tablesCount": 4,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 5 items and 4 S: tables across printed pages 124, 125.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.888Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p31",
+        "details": "Verified 5 PDF #2 items on PDF page 31."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p32",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 32,
+    "bookPages": [
+      "126",
+      "127"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 4,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 8 items and 4 S: tables across printed pages 126, 127.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.889Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p32",
+        "details": "Verified 8 PDF #2 items on PDF page 32."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p33",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 33,
+    "bookPages": [
+      "128",
+      "129"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 8,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 10 items and 8 S: tables across printed pages 128, 129.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.889Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p33",
+        "details": "Verified 10 PDF #2 items on PDF page 33."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p34",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 34,
+    "bookPages": [
+      "130",
+      "131"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 6,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 10 items and 6 S: tables across printed pages 130, 131.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.889Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p34",
+        "details": "Verified 10 PDF #2 items on PDF page 34."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p35",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 35,
+    "bookPages": [
+      "132",
+      "133"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 11,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 12 items and 11 S: tables across printed pages 132, 133.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.889Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p35",
+        "details": "Verified 12 PDF #2 items on PDF page 35."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p36",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 36,
+    "bookPages": [
+      "134",
+      "135"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 11,
+    "notesCount": 10,
+    "duplicateCount": 2,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 12 items and 11 S: tables across printed pages 134, 135.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.889Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p36",
+        "details": "Verified 12 PDF #2 items on PDF page 36."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p37",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 37,
+    "bookPages": [
+      "136",
+      "137"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 11,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 13 items and 11 S: tables across printed pages 136, 137.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.890Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p37",
+        "details": "Verified 13 PDF #2 items on PDF page 37."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p38",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 38,
+    "bookPages": [
+      "138",
+      "139"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 10,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 10 items and 10 S: tables across printed pages 138, 139.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.890Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p38",
+        "details": "Verified 10 PDF #2 items on PDF page 38."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p39",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 39,
+    "bookPages": [
+      "140",
+      "141"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 7,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 12 items and 7 S: tables across printed pages 140, 141.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.890Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p39",
+        "details": "Verified 12 PDF #2 items on PDF page 39."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p40",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 40,
+    "bookPages": [
+      "142",
+      "143"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 8,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 10 items and 8 S: tables across printed pages 142, 143.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.890Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p40",
+        "details": "Verified 10 PDF #2 items on PDF page 40."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p41",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 41,
+    "bookPages": [
+      "144",
+      "145"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 7,
+    "extractedQuestions": 7,
+    "tablesCount": 6,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 7 items and 6 S: tables across printed pages 144, 145.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.891Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p41",
+        "details": "Verified 7 PDF #2 items on PDF page 41."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p42",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 42,
+    "bookPages": [
+      "146",
+      "147"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 6,
+    "notesCount": 13,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 13 items and 6 S: tables across printed pages 146, 147.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.891Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p42",
+        "details": "Verified 13 PDF #2 items on PDF page 42."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p43",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 43,
+    "bookPages": [
+      "148",
+      "149"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 7,
+    "extractedQuestions": 7,
+    "tablesCount": 3,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 7 items and 3 S: tables across printed pages 148, 149.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.891Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p43",
+        "details": "Verified 7 PDF #2 items on PDF page 43."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p44",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 44,
+    "bookPages": [
+      "150",
+      "151"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 8,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 10 items and 8 S: tables across printed pages 150, 151.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.891Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p44",
+        "details": "Verified 10 PDF #2 items on PDF page 44."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p45",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 45,
+    "bookPages": [
+      "152",
+      "153"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 6,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 6 S: tables across printed pages 152, 153.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.892Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p45",
+        "details": "Verified 11 PDF #2 items on PDF page 45."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p46",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 46,
+    "bookPages": [
+      "154",
+      "155"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 12,
+    "notesCount": 13,
+    "duplicateCount": 1,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 13 items and 12 S: tables across printed pages 154, 155.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.892Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p46",
+        "details": "Verified 13 PDF #2 items on PDF page 46."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p47",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 47,
+    "bookPages": [
+      "156",
+      "157"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 14,
+    "extractedQuestions": 14,
+    "tablesCount": 11,
+    "notesCount": 13,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 14 items and 11 S: tables across printed pages 156, 157.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.892Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p47",
+        "details": "Verified 14 PDF #2 items on PDF page 47."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p48",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 48,
+    "bookPages": [
+      "158",
+      "159"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 13,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 13 items and 13 S: tables across printed pages 158, 159.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.893Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p48",
+        "details": "Verified 13 PDF #2 items on PDF page 48."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p49",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 49,
+    "bookPages": [
+      "160",
+      "161"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 9,
+    "notesCount": 4,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 9 items and 9 S: tables across printed pages 160, 161.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.893Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p49",
+        "details": "Verified 9 PDF #2 items on PDF page 49."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p50",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 50,
+    "bookPages": [
+      "162",
+      "163"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 10,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 10 items and 10 S: tables across printed pages 162, 163.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.893Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p50",
+        "details": "Verified 10 PDF #2 items on PDF page 50."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p51",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 51,
+    "bookPages": [
+      "164",
+      "165"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 10,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 10 S: tables across printed pages 164, 165.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.893Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p51",
+        "details": "Verified 11 PDF #2 items on PDF page 51."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p52",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 52,
+    "bookPages": [
+      "166",
+      "167"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 12,
+    "notesCount": 4,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 13 items and 12 S: tables across printed pages 166, 167.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.894Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p52",
+        "details": "Verified 13 PDF #2 items on PDF page 52."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p53",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 53,
+    "bookPages": [
+      "168",
+      "169"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 9,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 9 items and 9 S: tables across printed pages 168, 169.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.894Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p53",
+        "details": "Verified 9 PDF #2 items on PDF page 53."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p54",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 54,
+    "bookPages": [
+      "170",
+      "171"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 8,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 11 items and 8 S: tables across printed pages 170, 171.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.895Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p54",
+        "details": "Verified 11 PDF #2 items on PDF page 54."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p55",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 55,
+    "bookPages": [
+      "172",
+      "173"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 9,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 10 items and 9 S: tables across printed pages 172, 173.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.895Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p55",
+        "details": "Verified 10 PDF #2 items on PDF page 55."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p56",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 56,
+    "bookPages": [
+      "174",
+      "175"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 15,
+    "extractedQuestions": 15,
+    "tablesCount": 14,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 15 items and 14 S: tables across printed pages 174, 175.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.896Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p56",
+        "details": "Verified 15 PDF #2 items on PDF page 56."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p57",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 57,
+    "bookPages": [
+      "176",
+      "177"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 12,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 12 items and 12 S: tables across printed pages 176, 177.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.896Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p57",
+        "details": "Verified 12 PDF #2 items on PDF page 57."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p58",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 58,
+    "bookPages": [
+      "178",
+      "179"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 6,
+    "extractedQuestions": 6,
+    "tablesCount": 7,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 6 items and 7 S: tables across printed pages 178, 179.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.896Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p58",
+        "details": "Verified 6 PDF #2 items on PDF page 58."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b2-p59",
+    "bookId": "book-2-bank-vocab-recent",
+    "pdfPage": 59,
+    "bookPages": [
+      "180",
+      "181"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 2)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 12,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #2: Extracted 12 items and 12 S: tables across printed pages 180, 181.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.896Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b2-p59",
+        "details": "Verified 12 PDF #2 items on PDF page 59."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p01",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 1,
+    "bookPages": [
+      "182",
+      "183"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 9,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 9 S: tables across printed pages 182, 183.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.896Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p01",
+        "details": "Verified 10 PDF #3 items on PDF page 1."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p02",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 2,
+    "bookPages": [
+      "184",
+      "185"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 10,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 10 S: tables across printed pages 184, 185.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.896Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p02",
+        "details": "Verified 11 PDF #3 items on PDF page 2."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p03",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 3,
+    "bookPages": [
+      "186",
+      "187"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 6,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 6 S: tables across printed pages 186, 187.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.897Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p03",
+        "details": "Verified 9 PDF #3 items on PDF page 3."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p04",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 4,
+    "bookPages": [
+      "188",
+      "189"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 7,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 7 S: tables across printed pages 188, 189.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.897Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p04",
+        "details": "Verified 9 PDF #3 items on PDF page 4."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p05",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 5,
+    "bookPages": [
+      "190",
+      "191"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 8,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 8 S: tables across printed pages 190, 191.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.897Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p05",
+        "details": "Verified 9 PDF #3 items on PDF page 5."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p06",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 6,
+    "bookPages": [
+      "192",
+      "193"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 9,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 9 S: tables across printed pages 192, 193.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.897Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p06",
+        "details": "Verified 10 PDF #3 items on PDF page 6."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p07",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 7,
+    "bookPages": [
+      "194",
+      "195"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 7,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 7 S: tables across printed pages 194, 195.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.897Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p07",
+        "details": "Verified 10 PDF #3 items on PDF page 7."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p08",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 8,
+    "bookPages": [
+      "196",
+      "197"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 8,
+    "notesCount": 12,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 12 items and 8 S: tables across printed pages 196, 197.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.897Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p08",
+        "details": "Verified 12 PDF #3 items on PDF page 8."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p09",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 9,
+    "bookPages": [
+      "198",
+      "199"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 11,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 12 items and 11 S: tables across printed pages 198, 199.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.897Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p09",
+        "details": "Verified 12 PDF #3 items on PDF page 9."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p10",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 10,
+    "bookPages": [
+      "200",
+      "201"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 10,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 10 S: tables across printed pages 200, 201.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.898Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p10",
+        "details": "Verified 11 PDF #3 items on PDF page 10."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p11",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 11,
+    "bookPages": [
+      "202",
+      "203"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 8,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 8 S: tables across printed pages 202, 203.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.898Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p11",
+        "details": "Verified 9 PDF #3 items on PDF page 11."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p12",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 12,
+    "bookPages": [
+      "204",
+      "205"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 7,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 8 items and 7 S: tables across printed pages 204, 205.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.898Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p12",
+        "details": "Verified 8 PDF #3 items on PDF page 12."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p13",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 13,
+    "bookPages": [
+      "206",
+      "207"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 6,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 6 S: tables across printed pages 206, 207.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.898Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p13",
+        "details": "Verified 11 PDF #3 items on PDF page 13."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p14",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 14,
+    "bookPages": [
+      "208",
+      "209"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 8,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 12 items and 8 S: tables across printed pages 208, 209.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.898Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p14",
+        "details": "Verified 12 PDF #3 items on PDF page 14."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p15",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 15,
+    "bookPages": [
+      "210",
+      "211"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 8,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 8 S: tables across printed pages 210, 211.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.898Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p15",
+        "details": "Verified 10 PDF #3 items on PDF page 15."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p16",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 16,
+    "bookPages": [
+      "212",
+      "213"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 14,
+    "extractedQuestions": 14,
+    "tablesCount": 10,
+    "notesCount": 12,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 14 items and 10 S: tables across printed pages 212, 213.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.898Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p16",
+        "details": "Verified 14 PDF #3 items on PDF page 16."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p17",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 17,
+    "bookPages": [
+      "214",
+      "215"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 7,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 12 items and 7 S: tables across printed pages 214, 215.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.898Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p17",
+        "details": "Verified 12 PDF #3 items on PDF page 17."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p18",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 18,
+    "bookPages": [
+      "216",
+      "217"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 10,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 10 S: tables across printed pages 216, 217.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.899Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p18",
+        "details": "Verified 10 PDF #3 items on PDF page 18."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p19",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 19,
+    "bookPages": [
+      "218",
+      "219"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 7,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 7 S: tables across printed pages 218, 219.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.899Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p19",
+        "details": "Verified 9 PDF #3 items on PDF page 19."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p20",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 20,
+    "bookPages": [
+      "220",
+      "221"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 6,
+    "extractedQuestions": 6,
+    "tablesCount": 6,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 6 items and 6 S: tables across printed pages 220, 221.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.899Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p20",
+        "details": "Verified 6 PDF #3 items on PDF page 20."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p21",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 21,
+    "bookPages": [
+      "222",
+      "223"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 7,
+    "extractedQuestions": 7,
+    "tablesCount": 6,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 7 items and 6 S: tables across printed pages 222, 223.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.899Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p21",
+        "details": "Verified 7 PDF #3 items on PDF page 21."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p22",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 22,
+    "bookPages": [
+      "224",
+      "225"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 10,
+    "notesCount": 2,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 10 S: tables across printed pages 224, 225.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p22",
+        "details": "Verified 9 PDF #3 items on PDF page 22."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p23",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 23,
+    "bookPages": [
+      "226",
+      "227"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 8,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 8 items and 8 S: tables across printed pages 226, 227.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p23",
+        "details": "Verified 8 PDF #3 items on PDF page 23."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p24",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 24,
+    "bookPages": [
+      "228",
+      "229"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 10,
+    "notesCount": 3,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 10 S: tables across printed pages 228, 229.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p24",
+        "details": "Verified 10 PDF #3 items on PDF page 24."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p25",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 25,
+    "bookPages": [
+      "230",
+      "231"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 8,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 8 items and 8 S: tables across printed pages 230, 231.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p25",
+        "details": "Verified 8 PDF #3 items on PDF page 25."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p26",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 26,
+    "bookPages": [
+      "232",
+      "233"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 6,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 6 S: tables across printed pages 232, 233.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p26",
+        "details": "Verified 9 PDF #3 items on PDF page 26."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p27",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 27,
+    "bookPages": [
+      "234",
+      "235"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 0,
+    "notesCount": 11,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 0 S: tables across printed pages 234, 235.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p27",
+        "details": "Verified 11 PDF #3 items on PDF page 27."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p28",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 28,
+    "bookPages": [
+      "236",
+      "237"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 7,
+    "extractedQuestions": 7,
+    "tablesCount": 3,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 7 items and 3 S: tables across printed pages 236, 237.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p28",
+        "details": "Verified 7 PDF #3 items on PDF page 28."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p29",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 29,
+    "bookPages": [
+      "238",
+      "239"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 7,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 7 S: tables across printed pages 238, 239.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p29",
+        "details": "Verified 11 PDF #3 items on PDF page 29."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p30",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 30,
+    "bookPages": [
+      "240",
+      "241"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 12,
+    "notesCount": 4,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 12 items and 12 S: tables across printed pages 240, 241.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p30",
+        "details": "Verified 12 PDF #3 items on PDF page 30."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p31",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 31,
+    "bookPages": [
+      "242",
+      "243"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 7,
+    "notesCount": 8,
+    "duplicateCount": 2,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 7 S: tables across printed pages 242, 243.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.900Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p31",
+        "details": "Verified 10 PDF #3 items on PDF page 31."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p32",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 32,
+    "bookPages": [
+      "244",
+      "245"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 3,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 3 S: tables across printed pages 244, 245.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.901Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p32",
+        "details": "Verified 11 PDF #3 items on PDF page 32."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p33",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 33,
+    "bookPages": [
+      "246",
+      "247"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 1,
+    "notesCount": 11,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 1 S: tables across printed pages 246, 247.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.901Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p33",
+        "details": "Verified 11 PDF #3 items on PDF page 33."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p34",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 34,
+    "bookPages": [
+      "248",
+      "249"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 13,
+    "extractedQuestions": 13,
+    "tablesCount": 2,
+    "notesCount": 12,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 13 items and 2 S: tables across printed pages 248, 249.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.901Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p34",
+        "details": "Verified 13 PDF #3 items on PDF page 34."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p35",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 35,
+    "bookPages": [
+      "250",
+      "251"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 7,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 7 S: tables across printed pages 250, 251.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.901Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p35",
+        "details": "Verified 10 PDF #3 items on PDF page 35."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p36",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 36,
+    "bookPages": [
+      "252",
+      "253"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 4,
+    "notesCount": 11,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 4 S: tables across printed pages 252, 253.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.901Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p36",
+        "details": "Verified 11 PDF #3 items on PDF page 36."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p37",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 37,
+    "bookPages": [
+      "254",
+      "255"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 11,
+    "notesCount": 6,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 11 S: tables across printed pages 254, 255.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.901Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p37",
+        "details": "Verified 11 PDF #3 items on PDF page 37."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p38",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 38,
+    "bookPages": [
+      "256",
+      "257"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 6,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 6 S: tables across printed pages 256, 257.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.901Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p38",
+        "details": "Verified 9 PDF #3 items on PDF page 38."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p39",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 39,
+    "bookPages": [
+      "258",
+      "259"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 5,
+    "extractedQuestions": 5,
+    "tablesCount": 6,
+    "notesCount": 4,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 5 items and 6 S: tables across printed pages 258, 259.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.901Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p39",
+        "details": "Verified 5 PDF #3 items on PDF page 39."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p40",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 40,
+    "bookPages": [
+      "260",
+      "261"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 8,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 8 S: tables across printed pages 260, 261.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p40",
+        "details": "Verified 9 PDF #3 items on PDF page 40."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p41",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 41,
+    "bookPages": [
+      "262",
+      "263"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 5,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 5 S: tables across printed pages 262, 263.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p41",
+        "details": "Verified 11 PDF #3 items on PDF page 41."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p42",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 42,
+    "bookPages": [
+      "264",
+      "265"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 7,
+    "extractedQuestions": 7,
+    "tablesCount": 3,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 7 items and 3 S: tables across printed pages 264, 265.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p42",
+        "details": "Verified 7 PDF #3 items on PDF page 42."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p43",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 43,
+    "bookPages": [
+      "266",
+      "267"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 9,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 9 S: tables across printed pages 266, 267.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p43",
+        "details": "Verified 9 PDF #3 items on PDF page 43."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p44",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 44,
+    "bookPages": [
+      "268",
+      "269"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 7,
+    "notesCount": 11,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 7 S: tables across printed pages 268, 269.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p44",
+        "details": "Verified 11 PDF #3 items on PDF page 44."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p45",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 45,
+    "bookPages": [
+      "270",
+      "271"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 9,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 9 S: tables across printed pages 270, 271.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p45",
+        "details": "Verified 9 PDF #3 items on PDF page 45."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p46",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 46,
+    "bookPages": [
+      "272",
+      "273"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 8,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 8 S: tables across printed pages 272, 273.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p46",
+        "details": "Verified 9 PDF #3 items on PDF page 46."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p47",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 47,
+    "bookPages": [
+      "274",
+      "275"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 9,
+    "extractedQuestions": 9,
+    "tablesCount": 9,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 9 items and 9 S: tables across printed pages 274, 275.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p47",
+        "details": "Verified 9 PDF #3 items on PDF page 47."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p48",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 48,
+    "bookPages": [
+      "276",
+      "277"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 12,
+    "extractedQuestions": 12,
+    "tablesCount": 6,
+    "notesCount": 8,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 12 items and 6 S: tables across printed pages 276, 277.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p48",
+        "details": "Verified 12 PDF #3 items on PDF page 48."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p49",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 49,
+    "bookPages": [
+      "278",
+      "279"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 4,
+    "notesCount": 9,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 4 S: tables across printed pages 278, 279.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p49",
+        "details": "Verified 10 PDF #3 items on PDF page 49."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p50",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 50,
+    "bookPages": [
+      "280",
+      "281"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 7,
+    "notesCount": 10,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 7 S: tables across printed pages 280, 281.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p50",
+        "details": "Verified 10 PDF #3 items on PDF page 50."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p51",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 51,
+    "bookPages": [
+      "282",
+      "283"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 10,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 10 S: tables across printed pages 282, 283.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p51",
+        "details": "Verified 10 PDF #3 items on PDF page 51."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p52",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 52,
+    "bookPages": [
+      "284",
+      "285"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 6,
+    "notesCount": 7,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 8 items and 6 S: tables across printed pages 284, 285.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p52",
+        "details": "Verified 8 PDF #3 items on PDF page 52."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p53",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 53,
+    "bookPages": [
+      "286",
+      "287"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 15,
+    "extractedQuestions": 15,
+    "tablesCount": 3,
+    "notesCount": 13,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 15 items and 3 S: tables across printed pages 286, 287.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p53",
+        "details": "Verified 15 PDF #3 items on PDF page 53."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p54",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 54,
+    "bookPages": [
+      "288",
+      "289"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 11,
+    "notesCount": 3,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 11 S: tables across printed pages 288, 289.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.902Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p54",
+        "details": "Verified 11 PDF #3 items on PDF page 54."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p55",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 55,
+    "bookPages": [
+      "290",
+      "291"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 8,
+    "notesCount": 4,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 8 items and 8 S: tables across printed pages 290, 291.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.903Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p55",
+        "details": "Verified 8 PDF #3 items on PDF page 55."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p56",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 56,
+    "bookPages": [
+      "292",
+      "293"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 10,
+    "extractedQuestions": 10,
+    "tablesCount": 10,
+    "notesCount": 4,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 10 items and 10 S: tables across printed pages 292, 293.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.903Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p56",
+        "details": "Verified 10 PDF #3 items on PDF page 56."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p57",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 57,
+    "bookPages": [
+      "294",
+      "295"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 5,
+    "extractedQuestions": 5,
+    "tablesCount": 5,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 5 items and 5 S: tables across printed pages 294, 295.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.903Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p57",
+        "details": "Verified 5 PDF #3 items on PDF page 57."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p58",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 58,
+    "bookPages": [
+      "296",
+      "297"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 11,
+    "extractedQuestions": 11,
+    "tablesCount": 6,
+    "notesCount": 11,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 11 items and 6 S: tables across printed pages 296, 297.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.903Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p58",
+        "details": "Verified 11 PDF #3 items on PDF page 58."
+      }
+    ]
+  },
+  {
+    "auditId": "audit-b3-p59",
+    "bookId": "book-3-bank-vocab-recent",
+    "pdfPage": 59,
+    "bookPages": [
+      "298",
+      "299"
+    ],
+    "part": "Part 2: Questions & Solutions (PDF 3)",
+    "extractionStatus": "verified",
+    "expectedWords": 0,
+    "extractedWords": 0,
+    "expectedQuestions": 8,
+    "extractedQuestions": 8,
+    "tablesCount": 3,
+    "notesCount": 5,
+    "duplicateCount": 0,
+    "verificationStatus": "verified",
+    "pageSummary": "PDF #3: Extracted 8 items and 3 S: tables across printed pages 298, 299.",
+    "auditTrail": [
+      {
+        "timestamp": "2026-12-15T02:46:00.903Z",
+        "actor": "system-extractor",
+        "action": "initial_extraction_verified",
+        "targetId": "audit-b3-p59",
+        "details": "Verified 8 PDF #3 items on PDF page 59."
+      }
+    ]
+  }
+]

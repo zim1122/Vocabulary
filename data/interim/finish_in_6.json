@@ -1,0 +1,7906 @@
+[
+  {
+    "key": "severity",
+    "word": "Severity",
+    "bengaliMeaningBook": "কঠোরতা, তীব্রতা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Something hard to endure.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sɪvˈɛrɪtiː/",
+    "wordFamily": [
+      "grim",
+      "severe",
+      "bad",
+      "harsh"
+    ],
+    "synonyms": [
+      "asperity",
+      "grimness",
+      "hardship",
+      "rigor",
+      "rigour"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Severity of character.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "sew",
+    "word": "Sew",
+    "bengaliMeaningBook": "সেলাই করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Create (clothes) with cloth.",
+    "partOfSpeech": "Verb",
+    "ipa": "/sˈoʊ/",
+    "wordFamily": [
+      "sewer",
+      "sewing",
+      "tailor",
+      "tailoring"
+    ],
+    "synonyms": [
+      "tailor",
+      "tailor-make",
+      "run up",
+      "sew together",
+      "stitch"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Can the seamstress sew me a suit by next week?",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "sextant",
+    "word": "Sextant",
+    "bengaliMeaningBook": "জাহাজ/ বিমানের অবস্থান নির্ণয়ের যন্ত্র",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A unit of angular distance equal to 60 degrees.",
+    "partOfSpeech": "Noun",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "shaky",
+    "word": "Shaky",
+    "bengaliMeaningBook": "ভঙ্গুর, দুর্বল।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Inclined to shake as from weakness or defect.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ʃˈeɪkiː/",
+    "wordFamily": [
+      "ricketiness",
+      "shake",
+      "shakiness",
+      "wobble"
+    ],
+    "synonyms": [
+      "rickety",
+      "wobbly",
+      "wonky",
+      "shivering",
+      "trembling"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A wobbly chair with shaky legs.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "shame",
+    "word": "Shame",
+    "bengaliMeaningBook": "লজ্জা; শরম",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A state of dishonor.",
+    "partOfSpeech": "Noun",
+    "ipa": "/ʃˈeɪm/",
+    "wordFamily": [
+      "disgrace",
+      "ignominious",
+      "piteous"
+    ],
+    "synonyms": [
+      "disgrace",
+      "ignominy",
+      "pity"
+    ],
+    "antonyms": [],
+    "exampleSentence": "One mistake brought shame to all his family.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "shard",
+    "word": "Shard",
+    "bengaliMeaningBook": "Shard হলো Glass এর ভাঙ্গা টুকরা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A broken piece of a brittle artifact.",
+    "partOfSpeech": "Noun",
+    "ipa": "/ʃˈɑːrd/",
+    "wordFamily": [
+      "fragmentary",
+      "fragmental",
+      "fragment"
+    ],
+    "synonyms": [
+      "sherd",
+      "fragment"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "easy",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "sharp",
+    "word": "Sharp",
+    "bengaliMeaningBook": "তীক্ষ্ণ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(of something seen or heard) clearly defined.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ʃˈɑːrp/",
+    "wordFamily": [
+      "sharpness"
+    ],
+    "synonyms": [
+      "crisp"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A sharp photographic image.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "short-sighted",
+    "word": "Short-sighted",
+    "bengaliMeaningBook": "অদূরদৃষ্টি সম্পন্ন।",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/ʃˈɔːrtsˈaɪtɪd/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "shortage",
+    "word": "Shortage",
+    "bengaliMeaningBook": "ঘাটতি",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The property of being an amount by which something is less than expected or required.",
+    "partOfSpeech": "Noun",
+    "ipa": "/ʃˈɔːrtədʒ/",
+    "wordFamily": [],
+    "synonyms": [
+      "deficit",
+      "shortfall",
+      "dearth",
+      "famine"
+    ],
+    "antonyms": [],
+    "exampleSentence": "New blood vessels bud out from the already dilated vascular bed to make up the nutritional deficit.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "shortcoming",
+    "word": "Shortcoming",
+    "bengaliMeaningBook": "ত্রুটি, সীমাবদ্ধতা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A failing or deficiency.",
+    "partOfSpeech": "Noun",
+    "ipa": "/ʃˈɔːrtkˌʌmɪŋ/",
+    "wordFamily": [],
+    "synonyms": [
+      "defect"
+    ],
+    "antonyms": [],
+    "exampleSentence": "That interpretation is an unfortunate defect of our lack of information.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "shout at",
+    "word": "Shout at",
+    "bengaliMeaningBook": "কারো সাথে চিৎকার-চেঁচামেচি করা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/ʃˈaʊt/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "shove",
+    "word": "Shove",
+    "bengaliMeaningBook": "ধাক্কা মারা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The act of shoving (giving a push to someone or something).",
+    "partOfSpeech": "Noun",
+    "ipa": "/ʃˈʌv/",
+    "wordFamily": [
+      "jostle",
+      "jostling",
+      "shover"
+    ],
+    "synonyms": [
+      "jostle"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He gave the door a shove.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "showy",
+    "word": "Showy",
+    "bengaliMeaningBook": "চটকদার; জমকালো",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Marked by ostentation but often tasteless.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ʃˈoʊiː/",
+    "wordFamily": [
+      "flamboyance",
+      "show",
+      "showiness",
+      "splash"
+    ],
+    "synonyms": [
+      "flamboyant",
+      "splashy",
+      "glossy"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A cheap showy rhinestone bracelet.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "shrine",
+    "word": "Shrine",
+    "bengaliMeaningBook": "তীর্থ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Enclose in a shrine.",
+    "partOfSpeech": "Verb",
+    "ipa": "/ʃrˈaɪn/",
+    "wordFamily": [],
+    "synonyms": [
+      "enshrine"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The saint's bones were enshrined in the cathedral.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "shrink",
+    "word": "Shrink",
+    "bengaliMeaningBook": "সংকুচিত করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Wither, as with a loss of moisture.",
+    "partOfSpeech": "Verb",
+    "ipa": "/ʃrˈɪŋk/",
+    "wordFamily": [
+      "flinch",
+      "wince",
+      "psychiatry"
+    ],
+    "synonyms": [
+      "shrivel",
+      "shrivel up",
+      "wither",
+      "flinch",
+      "squinch"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The fruit dried and shriveled.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "shrug",
+    "word": "Shrug",
+    "bengaliMeaningBook": "ঔদাসীন্য; সন্দেহ ইত্যাদি প্রকাশের মাধ্যমে ঈষৎ কাঁধ বাঁকা করা; অসহায়তা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A gesture involving the shoulders.",
+    "partOfSpeech": "Noun",
+    "ipa": "/ʃrˈʌɡ/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "shy",
+    "word": "Shy",
+    "bengaliMeaningBook": "লাজুক।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A quick throw.",
+    "partOfSpeech": "Noun",
+    "ipa": "/ʃˈaɪ/",
+    "wordFamily": [
+      "diffidence",
+      "shyness",
+      "timidness"
+    ],
+    "synonyms": [
+      "diffident",
+      "timid",
+      "unsure"
+    ],
+    "antonyms": [
+      "confident"
+    ],
+    "exampleSentence": "He gave the ball a shy to the first baseman.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "sigh",
+    "word": "Sigh",
+    "bengaliMeaningBook": "দীর্ঘশ্বাস",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A sound like a person sighing.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈaɪ/",
+    "wordFamily": [
+      "suspiration",
+      "suspire"
+    ],
+    "synonyms": [
+      "suspire",
+      "suspiration"
+    ],
+    "antonyms": [],
+    "exampleSentence": "She heard the sigh of the wind in the trees.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "sign",
+    "word": "Sign",
+    "bengaliMeaningBook": "প্রতীকী বস্তু বা ব্যক্তি",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A perceptible indication of something not immediately apparent (as a visible clue that something has happened).",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈaɪn/",
+    "wordFamily": [
+      "signify",
+      "mark",
+      "signal",
+      "signalize"
+    ],
+    "synonyms": [
+      "mark",
+      "signal",
+      "signaling"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He showed signs of strain.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "similar",
+    "word": "Similar",
+    "bengaliMeaningBook": "অনুরূপ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Marked by correspondence or resemblance.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/sˈɪmələr/",
+    "wordFamily": [
+      "similarity",
+      "alikeness",
+      "likeness"
+    ],
+    "synonyms": [
+      "alike",
+      "like"
+    ],
+    "antonyms": [
+      "dissimilar",
+      "unalike",
+      "unlike"
+    ],
+    "exampleSentence": "Similar food at similar prices.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "simplify",
+    "word": "Simplify",
+    "bengaliMeaningBook": "সরল",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Make simpler or easier or reduce in complexity or extent.",
+    "partOfSpeech": "Verb",
+    "ipa": "/sˈɪmpləfˌaɪ/",
+    "wordFamily": [
+      "simplification"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "complicate"
+    ],
+    "exampleSentence": "We had to simplify the instructions.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "sinecure",
+    "word": "Sinecure",
+    "bengaliMeaningBook": "এমন পদ যার কাজ নেই কিন্তু অনেক বেতন ও উচ্চ মর্যাদা আছে",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A benefice to which no spiritual or pastoral duties are attached.",
+    "partOfSpeech": "Noun",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "skeptical",
+    "word": "Skeptical",
+    "bengaliMeaningBook": "সন্দেহবাদী।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Denying or questioning the tenets of especially a religion.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/skˈɛptəkəl/",
+    "wordFamily": [
+      "skeptic",
+      "skepticism",
+      "scepticism",
+      "sceptic"
+    ],
+    "synonyms": [
+      "disbelieving",
+      "sceptical",
+      "unbelieving",
+      "doubting",
+      "questioning"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A skeptical approach to the nature of miracles.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "skepticism",
+    "word": "Skepticism",
+    "bengaliMeaningBook": "সন্দেহবাদিতা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Doubt about the truth of something.",
+    "partOfSpeech": "Noun",
+    "ipa": "/skˈɛptɪsˌɪzəm/",
+    "wordFamily": [
+      "incredulous",
+      "skeptical",
+      "sceptical"
+    ],
+    "synonyms": [
+      "incredulity",
+      "disbelief",
+      "mental rejection",
+      "agnosticism",
+      "scepticism"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "skill",
+    "word": "Skill",
+    "bengaliMeaningBook": "দক্ষতা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Ability to produce solutions in some problem domain.",
+    "partOfSpeech": "Noun",
+    "ipa": "/skˈɪl/",
+    "wordFamily": [
+      "acquire"
+    ],
+    "synonyms": [
+      "science",
+      "accomplishment",
+      "acquirement",
+      "acquisition",
+      "attainment"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The skill of a well-trained boxer.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "slur",
+    "word": "Slur",
+    "bengaliMeaningBook": "দোষারোপ করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A disparaging remark.",
+    "partOfSpeech": "Noun",
+    "ipa": "/slˈɜːr/",
+    "wordFamily": [
+      "asperse",
+      "smudgy",
+      "smudge",
+      "spot"
+    ],
+    "synonyms": [
+      "aspersion",
+      "smudge",
+      "spot",
+      "blot",
+      "daub"
+    ],
+    "antonyms": [],
+    "exampleSentence": "It is difficult for a woman to understand a man's sensitivity to any slur on his virility.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "sly",
+    "word": "Sly",
+    "bengaliMeaningBook": "চতুর, ধূর্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Marked by skill in deception.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/slˈaɪ/",
+    "wordFamily": [
+      "craft",
+      "craftiness",
+      "dodge",
+      "fox"
+    ],
+    "synonyms": [
+      "crafty",
+      "cunning",
+      "dodgy",
+      "foxy",
+      "guileful"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Sly as a fox.",
+    "difficulty": "easy",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "smell a rat",
+    "word": "Smell a rat",
+    "bengaliMeaningBook": "কোনকিছু সন্দেহ করা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/smˈɛl/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "smug",
+    "word": "Smug",
+    "bengaliMeaningBook": "আত্মতৃপ্ত, উচ্চাকাঙ্ক্ষাহীন কল্পনাশক্তি",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Marked by excessive complacency or self-satisfaction.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/smˈʌɡ/",
+    "wordFamily": [
+      "smugness"
+    ],
+    "synonyms": [
+      "self-satisfied"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A smug glow of self-congratulation.",
+    "difficulty": "easy",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "snake in the grass",
+    "word": "Snake in the grass",
+    "bengaliMeaningBook": "গোপন শত্রু",
+    "englishNoteBook": "A hidden enemy.",
+    "wnMatched": true,
+    "englishDefinition": "A deceitful or treacherous person.",
+    "partOfSpeech": "Noun",
+    "ipa": "/snˈeɪk/",
+    "wordFamily": [],
+    "synonyms": [
+      "snake"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "sober",
+    "word": "Sober",
+    "bengaliMeaningBook": "শান্ত / স্থির",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Cause to become sober.",
+    "partOfSpeech": "Verb",
+    "ipa": "/sˈoʊbər/",
+    "wordFamily": [],
+    "synonyms": [
+      "sober up"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A sobering thought.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "socket",
+    "word": "Socket",
+    "bengaliMeaningBook": "শরীরবিদ্যার ভাষায় Socket হলো যেখানে Eye আটকানো থাকে",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A bony hollow into which a structure fits.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈɑːkət/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "sojourn",
+    "word": "Sojourn",
+    "bengaliMeaningBook": "কারো সাথে কোথাও কিছু কালের জন্য থাকা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A temporary stay (e.g., as a guest).",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈoʊdʒərn/",
+    "wordFamily": [
+      "visit",
+      "sojourner"
+    ],
+    "synonyms": [
+      "visit"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "solace",
+    "word": "Solace",
+    "bengaliMeaningBook": "সান্ত্বনা; প্রবোধ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The comfort you feel when consoled in times of disappointment.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈɑːləs/",
+    "wordFamily": [
+      "console",
+      "comfort"
+    ],
+    "synonyms": [
+      "Consolation",
+      "consolation",
+      "solacement",
+      "comfort"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Second place was no consolation to him.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "solicit",
+    "word": "Solicit",
+    "bengaliMeaningBook": "সবিনয়ে চাওয়া।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Make a solicitation or entreaty for something; request urgently or persistently.",
+    "partOfSpeech": "Verb",
+    "ipa": "/səlˈɪsɪt/",
+    "wordFamily": [
+      "solicitation",
+      "solicitor",
+      "beggary",
+      "wooer"
+    ],
+    "synonyms": [
+      "beg",
+      "tap",
+      "woo",
+      "court",
+      "romance"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Henry IV solicited the Pope for a divorce.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "soliloquy",
+    "word": "Soliloquy",
+    "bengaliMeaningBook": "নিজের সাথে কথা বলা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Speech you make to yourself.",
+    "partOfSpeech": "Noun",
+    "ipa": "/səlˈɪləkwiː/",
+    "wordFamily": [
+      "soliloquize",
+      "monologuize"
+    ],
+    "synonyms": [
+      "monologue"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "solve through",
+    "word": "Solve through",
+    "bengaliMeaningBook": "কোন কিছুর মাধ্যমে সমাধান করা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/sˈɑːlv/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "solvent",
+    "word": "Solvent",
+    "bengaliMeaningBook": "যে দেনা পরিশোধে সক্ষম",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A liquid substance capable of dissolving other substances.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈɑːlvənt/",
+    "wordFamily": [
+      "solvate",
+      "dissolve",
+      "resolve",
+      "answer"
+    ],
+    "synonyms": [
+      "dissolvent",
+      "dissolver",
+      "dissolving agent",
+      "resolvent",
+      "solution"
+    ],
+    "antonyms": [
+      "insolvent"
+    ],
+    "exampleSentence": "The solvent does not change its state in forming a solution.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "soothe",
+    "word": "Soothe",
+    "bengaliMeaningBook": "প্রশমিত করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Cause to feel better.",
+    "partOfSpeech": "Verb",
+    "ipa": "/sˈuːð/",
+    "wordFamily": [
+      "comfort",
+      "comforter",
+      "consolable",
+      "consolatory"
+    ],
+    "synonyms": [
+      "comfort",
+      "console",
+      "solace"
+    ],
+    "antonyms": [
+      "irritate"
+    ],
+    "exampleSentence": "The medicine soothes the pain of the inflammation.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "sophisticated",
+    "word": "Sophisticated",
+    "bengaliMeaningBook": "জ্ঞানী, সংস্কৃতিমনা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Make less natural or innocent.",
+    "partOfSpeech": "Verb",
+    "ipa": "/səfˈɪstəkˌeɪtɪd/",
+    "wordFamily": [
+      "sophisticate",
+      "sophistication",
+      "twist",
+      "twisting"
+    ],
+    "synonyms": [
+      "sophisticate",
+      "twist",
+      "twist around",
+      "pervert",
+      "convolute"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Their manners had sophisticated the young girls.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "sought after",
+    "word": "Sought after",
+    "bengaliMeaningBook": "বহুল প্রত্যাশিত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Greatly desired.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/sˈɔːt/",
+    "wordFamily": [],
+    "synonyms": [
+      "coveted",
+      "desired",
+      "in demand"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "sound",
+    "word": "Sound",
+    "bengaliMeaningBook": "প্রয়োজনীয়, ভালো বা Good",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The particular auditory effect produced by a given cause.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈaʊnd/",
+    "wordFamily": [],
+    "synonyms": [
+      "auditory sensation"
+    ],
+    "antonyms": [
+      "silence"
+    ],
+    "exampleSentence": "The sound of rain on the roof.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "sow",
+    "word": "Sow",
+    "bengaliMeaningBook": "জমিতে বীজ বপন করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Place (seeds) in or on the ground for future growth.",
+    "partOfSpeech": "Verb",
+    "ipa": "/sˈaʊ/",
+    "wordFamily": [
+      "sower",
+      "seed",
+      "seeder"
+    ],
+    "synonyms": [
+      "seed"
+    ],
+    "antonyms": [],
+    "exampleSentence": "She sowed sunflower seeds.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "species",
+    "word": "Species",
+    "bengaliMeaningBook": "",
+    "englishNoteBook": "Group of animals, plants etc.",
+    "wnMatched": true,
+    "englishDefinition": "A specific kind of something.",
+    "partOfSpeech": "Noun",
+    "ipa": "/spˈiːʃiːz/",
+    "wordFamily": [],
+    "synonyms": [
+      "coinage",
+      "mintage",
+      "specie",
+      "metal money"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A species of molecule.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "specious",
+    "word": "Specious",
+    "bengaliMeaningBook": "আপাতঃদৃষ্টিতে ঠিক মনে হলেও আসলে ভুল/ মিথ্যা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Plausible but false.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/spˈiːʃəs/",
+    "wordFamily": [
+      "speciousness",
+      "spuriousness",
+      "meretriciousness"
+    ],
+    "synonyms": [
+      "spurious",
+      "gilded",
+      "meretricious"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A specious claim.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "speedy resolution",
+    "word": "Speedy resolution",
+    "bengaliMeaningBook": "দৃঢ় প্রতিজ্ঞা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/spˈiːdiː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "spiritually symbolic",
+    "word": "Spiritually symbolic",
+    "bengaliMeaningBook": "আধ্যাত্মিক সংকেত",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/spˈɪrɪtʃəwəliː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "spite",
+    "word": "Spite",
+    "bengaliMeaningBook": "ঘৃণা, ঝগড়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Hurt the feelings of.",
+    "partOfSpeech": "Verb",
+    "ipa": "/spˈaɪt/",
+    "wordFamily": [
+      "offensive",
+      "offence",
+      "offense",
+      "malicious"
+    ],
+    "synonyms": [
+      "hurt",
+      "wound",
+      "injure",
+      "bruise",
+      "offend"
+    ],
+    "antonyms": [],
+    "exampleSentence": "She hurt me when she did not include me among her guests.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "spiteful",
+    "word": "Spiteful",
+    "bengaliMeaningBook": "হিংসাত্মক।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Showing malicious ill will and a desire to hurt; motivated by spite.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/spˈaɪtfəl/",
+    "wordFamily": [
+      "spitefulness",
+      "vindictiveness"
+    ],
+    "synonyms": [
+      "despiteful",
+      "vindictive"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A despiteful fiend.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "splinter",
+    "word": "Splinter",
+    "bengaliMeaningBook": "আর Splinter হলো Wood এর ভাঙ্গা টুকরা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A small thin sharp bit or wood or glass or metal.",
+    "partOfSpeech": "Noun",
+    "ipa": "/splˈɪntər/",
+    "wordFamily": [
+      "splintery",
+      "slivery",
+      "sliver",
+      "secession"
+    ],
+    "synonyms": [
+      "sliver",
+      "secede",
+      "break away"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He got a splinter in his finger.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Objects & Craft"
+    ]
+  },
+  {
+    "key": "spoil",
+    "word": "Spoil",
+    "bengaliMeaningBook": "গোল্লায় যাওয়া বা বখে যাওয়া; নষ্ট হওয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(usually plural) valuables taken by violence (especially in war).",
+    "partOfSpeech": "Noun",
+    "ipa": "/spˈɔɪl/",
+    "wordFamily": [
+      "botcher",
+      "botch",
+      "bumbler",
+      "fumbler"
+    ],
+    "synonyms": [
+      "spoiling",
+      "spoilage",
+      "botch",
+      "bodge",
+      "bumble"
+    ],
+    "antonyms": [],
+    "exampleSentence": "To the victor belong the spoils of the enemy.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "spoiled",
+    "word": "Spoiled",
+    "bengaliMeaningBook": "গোল্লায় যাওয়া বা বোখে যাওয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Make a mess of, destroy or ruin.",
+    "partOfSpeech": "Verb",
+    "ipa": "/spˈɔɪld/",
+    "wordFamily": [
+      "botcher",
+      "botch",
+      "bumbler",
+      "fumbler"
+    ],
+    "synonyms": [
+      "botch",
+      "bodge",
+      "bumble",
+      "fumble",
+      "botch up"
+    ],
+    "antonyms": [],
+    "exampleSentence": "I botched the dinner and we had to eat out.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "spokesman",
+    "word": "Spokesman",
+    "bengaliMeaningBook": "যে অন্যের হয়ে কথা বলে",
+    "englishNoteBook": "A person who speaks for other.",
+    "wnMatched": true,
+    "englishDefinition": "A male spokesperson.",
+    "partOfSpeech": "Noun",
+    "ipa": "/spˈoʊksmən/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "sporadic",
+    "word": "Sporadic",
+    "bengaliMeaningBook": "মাঝে-মাঝে ঘটে কিংবা দেখা যায় এমন; বিক্ষিপ্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Recurring in scattered and irregular or unpredictable instances.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/spərˈædɪk/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [
+      "continual"
+    ],
+    "exampleSentence": "A city subjected to sporadic bombing raids.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "spurious",
+    "word": "Spurious",
+    "bengaliMeaningBook": "ভেজাল।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Plausible but false.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/spjˈʊriːəs/",
+    "wordFamily": [
+      "speciousness",
+      "spuriousness",
+      "bastard"
+    ],
+    "synonyms": [
+      "specious",
+      "bastardly",
+      "misbegot",
+      "misbegotten",
+      "inauthentic"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Spurious inferences.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "squandering",
+    "word": "Squandering",
+    "bengaliMeaningBook": "অপচয় করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Spending resources lavishly and wastefully.",
+    "partOfSpeech": "Noun",
+    "ipa": "/skwˈɑːndərɪŋ/",
+    "wordFamily": [
+      "squander",
+      "waste",
+      "waster",
+      "squanderer"
+    ],
+    "synonyms": [
+      "waste",
+      "blow",
+      "squander",
+      "consume",
+      "ware"
+    ],
+    "antonyms": [
+      "conserve"
+    ],
+    "exampleSentence": "More wasteful than the squandering of time.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "square",
+    "word": "Square",
+    "bengaliMeaningBook": "Square এর ত্রিমাত্রিকরূপ Cube",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(geometry) a plane rectangle with four equal sides and four right angles; a four-sided regular polygon.",
+    "partOfSpeech": "Noun",
+    "ipa": "/skwˈɛr/",
+    "wordFamily": [],
+    "synonyms": [
+      "foursquare",
+      "second power",
+      "public square"
+    ],
+    "antonyms": [],
+    "exampleSentence": "You can compute the area of a square if you know the length of its sides.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "square / cube",
+    "word": "Square / Cube",
+    "bengaliMeaningBook": "Square হলো দ্বিমাত্রিক আর Cube হলো ত্রিমাত্রিক।",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/skwˈɛr/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "square : cube",
+    "word": "Square : Cube",
+    "bengaliMeaningBook": "Square এর 3 Dimensional রূপ Cube",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(geometry) a plane rectangle with four equal sides and four right angles; a four-sided regular polygon.",
+    "partOfSpeech": "Noun",
+    "ipa": "/skwˈɛr/",
+    "wordFamily": [
+      "square"
+    ],
+    "synonyms": [
+      "square",
+      "foursquare",
+      "second power",
+      "public square"
+    ],
+    "antonyms": [],
+    "exampleSentence": "You can compute the area of a square if you know the length of its sides.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "stagnation",
+    "word": "Stagnation",
+    "bengaliMeaningBook": "স্থির বা নিশ্চল",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A state of inactivity (in business or art etc).",
+    "partOfSpeech": "Noun",
+    "ipa": "/stæɡnˈeɪʃən/",
+    "wordFamily": [
+      "stagnate",
+      "stagnant"
+    ],
+    "synonyms": [
+      "stagnancy",
+      "doldrums"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Economic growth of less than 1% per year is considered to be economic stagnation.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "stale",
+    "word": "Stale",
+    "bengaliMeaningBook": "যা টাটকা নয়",
+    "englishNoteBook": "No longer fresh",
+    "wnMatched": true,
+    "englishDefinition": "Lacking originality or spontaneity; no longer new.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/stˈeɪl/",
+    "wordFamily": [
+      "staleness"
+    ],
+    "synonyms": [
+      "cold",
+      "dusty",
+      "moth-eaten"
+    ],
+    "antonyms": [
+      "fresh"
+    ],
+    "exampleSentence": "Stale news.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "steady",
+    "word": "Steady",
+    "bengaliMeaningBook": "স্থায়ী।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Make steady.",
+    "partOfSpeech": "Verb",
+    "ipa": "/stˈɛdiː/",
+    "wordFamily": [
+      "brace",
+      "stabilization"
+    ],
+    "synonyms": [
+      "calm",
+      "becalm",
+      "brace",
+      "stabilize",
+      "stabilise"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Steady yourself.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "steal a march",
+    "word": "Steal a march",
+    "bengaliMeaningBook": "ঔজ্জ্বল্যে ছাপিয়ে যাওয়া, জয়ী হওয়া",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/stˈiːl/",
+    "wordFamily": [],
+    "synonyms": [
+      "Outshine"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "stealthily",
+    "word": "Stealthily",
+    "bengaliMeaningBook": "চুপিসারে বা নজরের আড়ালে",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "In a stealthy manner.",
+    "partOfSpeech": "Adverb",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "Stealthily they advanced upstream.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "stellar",
+    "word": "Stellar",
+    "bengaliMeaningBook": "নাক্ষত্রিক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Indicating the most important performer or role.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/stˈɛlər/",
+    "wordFamily": [],
+    "synonyms": [
+      "leading",
+      "prima",
+      "star",
+      "starring",
+      "astral"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A stellar role.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "stick together",
+    "word": "Stick together",
+    "bengaliMeaningBook": "জোরালোভাবে লেগে থাকা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Be loyal to one another, especially in times of trouble.",
+    "partOfSpeech": "Verb",
+    "ipa": "/stˈɪk/",
+    "wordFamily": [],
+    "synonyms": [
+      "stay together"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The two families stuck together throughout the war.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "stickter",
+    "word": "Stickter",
+    "bengaliMeaningBook": "একগুঁয়ে, জেদি ব্যক্তি",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "stipulate",
+    "word": "Stipulate",
+    "bengaliMeaningBook": "জোর দিয়ে বলা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Specify as a condition or requirement in a contract or agreement; make an express demand or provision in an agreement.",
+    "partOfSpeech": "Verb",
+    "ipa": "/stˈɪpjəlˌeɪt/",
+    "wordFamily": [
+      "stipulatory",
+      "stipulation",
+      "qualification",
+      "condition"
+    ],
+    "synonyms": [
+      "qualify",
+      "condition",
+      "specify"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The will stipulates that she can live in the house for the rest of her life.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "stoic",
+    "word": "Stoic",
+    "bengaliMeaningBook": "Pain বা Pleasure এর প্রতি উদাসীন (Indifferent)",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A member of the ancient Greek school of philosophy founded by Zeno.",
+    "partOfSpeech": "Noun",
+    "ipa": "/stˈoʊɪk/",
+    "wordFamily": [
+      "stoicism",
+      "stoical"
+    ],
+    "synonyms": [
+      "stoical",
+      "unemotional person"
+    ],
+    "antonyms": [
+      "emotional person"
+    ],
+    "exampleSentence": "A Stoic achieves happiness by submission to destiny.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "stool",
+    "word": "Stool",
+    "bengaliMeaningBook": "Bench এর চেয়ে ছোট Stool",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A simple seat without a back or arms.",
+    "partOfSpeech": "Noun",
+    "ipa": "/stˈuːl/",
+    "wordFamily": [
+      "faecal",
+      "fecal"
+    ],
+    "synonyms": [
+      "fecal matter",
+      "faecal matter",
+      "feces",
+      "faeces",
+      "BM"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "stout",
+    "word": "Stout",
+    "bengaliMeaningBook": "শক্তিশালী, নির্ভীক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Dependable.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/stˈaʊt/",
+    "wordFamily": [
+      "stalwartness",
+      "stoutness"
+    ],
+    "synonyms": [
+      "stalwart",
+      "portly"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Stout hearts.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "straight",
+    "word": "Straight",
+    "bengaliMeaningBook": "সোজা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A heterosexual person; someone having a sexual orientation to persons of the opposite sex.",
+    "partOfSpeech": "Noun",
+    "ipa": "/strˈeɪt/",
+    "wordFamily": [
+      "heterosexual"
+    ],
+    "synonyms": [
+      "heterosexual",
+      "heterosexual person",
+      "straight person",
+      "consecutive"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Sick for five straight days.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "straightforward",
+    "word": "Straightforward",
+    "bengaliMeaningBook": "সরাসরি",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Free from ambiguity.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/strˈeɪtfˈɔːrwərd/",
+    "wordFamily": [
+      "straightforwardness",
+      "straightness"
+    ],
+    "synonyms": [
+      "square",
+      "straight",
+      "aboveboard"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A straightforward set of instructions.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "strange",
+    "word": "Strange",
+    "bengaliMeaningBook": "অপরিচিত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Being definitely out of the ordinary and unexpected; slightly odd or even a bit weird.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/strˈeɪndʒ/",
+    "wordFamily": [
+      "strangeness",
+      "unusualness"
+    ],
+    "synonyms": [
+      "unusual",
+      "unknown",
+      "foreign"
+    ],
+    "antonyms": [
+      "familiar",
+      "native"
+    ],
+    "exampleSentence": "A strange exaltation that was indefinable.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "strategy",
+    "word": "Strategy",
+    "bengaliMeaningBook": "পরিচালনা দক্ষতা; রণকৌশল",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "An elaborate and systematic plan of action.",
+    "partOfSpeech": "Noun",
+    "ipa": "/strˈætədʒiː/",
+    "wordFamily": [
+      "strategic",
+      "strategical",
+      "strategist"
+    ],
+    "synonyms": [
+      "scheme"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "strength",
+    "word": "Strength",
+    "bengaliMeaningBook": "শক্তি; শক্তিমত্তা; তেজ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The property of being physically or mentally strong.",
+    "partOfSpeech": "Noun",
+    "ipa": "/strˈɛŋkθ/",
+    "wordFamily": [
+      "forceful"
+    ],
+    "synonyms": [
+      "military capability",
+      "military strength",
+      "military posture",
+      "posture",
+      "force"
+    ],
+    "antonyms": [
+      "weakness"
+    ],
+    "exampleSentence": "Fatigue sapped his strength.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "strengthen",
+    "word": "Strengthen",
+    "bengaliMeaningBook": "শক্তিশালী, মোটা করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Make strong or stronger.",
+    "partOfSpeech": "Verb",
+    "ipa": "/strˈɛŋθən/",
+    "wordFamily": [
+      "strengthener",
+      "strengthening",
+      "fortification",
+      "tone"
+    ],
+    "synonyms": [
+      "beef up",
+      "fortify",
+      "tone",
+      "tone up"
+    ],
+    "antonyms": [
+      "weaken"
+    ],
+    "exampleSentence": "This exercise will strengthen your upper body.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "strident",
+    "word": "Strident",
+    "bengaliMeaningBook": "জোরালো।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Conspicuously and offensively loud; given to vehement outcry.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/strˈaɪdənt/",
+    "wordFamily": [
+      "blatancy",
+      "clamor",
+      "stridency",
+      "stridence"
+    ],
+    "synonyms": [
+      "blatant",
+      "clamant",
+      "clamorous",
+      "vociferous",
+      "shrill"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Strident demands.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "string",
+    "word": "String",
+    "bengaliMeaningBook": "আর String এ মৃদু আঘাত করে Guitar বাজানো হয়",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Stringed instruments that are played with a bow.",
+    "partOfSpeech": "Noun",
+    "ipa": "/strˈɪŋ/",
+    "wordFamily": [
+      "twine"
+    ],
+    "synonyms": [
+      "bowed stringed instrument",
+      "twine",
+      "train"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The strings played superlatively well.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "stringent",
+    "word": "Stringent",
+    "bengaliMeaningBook": "কঠোর",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Demanding strict attention to rules and procedures.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/strˈɪndʒənt/",
+    "wordFamily": [
+      "rigorousness",
+      "rigor",
+      "stringency"
+    ],
+    "synonyms": [
+      "rigorous",
+      "tight"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Stringent safety measures.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "strong",
+    "word": "Strong",
+    "bengaliMeaningBook": "শক্তিশালী",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Having strength or power greater than average or expected.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/strˈɔːŋ/",
+    "wordFamily": [
+      "potency"
+    ],
+    "synonyms": [
+      "potent"
+    ],
+    "antonyms": [
+      "weak"
+    ],
+    "exampleSentence": "A strong radio signal.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "stupid",
+    "word": "Stupid",
+    "bengaliMeaningBook": "বোকা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A person who is not very bright.",
+    "partOfSpeech": "Noun",
+    "ipa": "/stˈuːpəd/",
+    "wordFamily": [
+      "stupidity"
+    ],
+    "synonyms": [
+      "stupid person",
+      "stupe",
+      "dullard",
+      "dolt",
+      "pudding head"
+    ],
+    "antonyms": [
+      "intelligent"
+    ],
+    "exampleSentence": "The economy, stupid!",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "sturdy",
+    "word": "Sturdy",
+    "bengaliMeaningBook": "মজবুত; শক্ত সবল",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Having rugged physical strength; inured to fatigue or hardships.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/stˈɜːrdiː/",
+    "wordFamily": [
+      "hardiness",
+      "stoutness",
+      "sturdiness",
+      "inflexibility"
+    ],
+    "synonyms": [
+      "hardy",
+      "stalwart",
+      "stout",
+      "uncompromising",
+      "inflexible"
+    ],
+    "antonyms": [
+      "compromising"
+    ],
+    "exampleSentence": "Sturdy young athletes.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "sublime",
+    "word": "Sublime",
+    "bengaliMeaningBook": "অত্যন্ত সৌন্দর্যমণ্ডিত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Change or cause to change directly from a solid into a vapor without first melting.",
+    "partOfSpeech": "Verb",
+    "ipa": "/səblˈaɪm/",
+    "wordFamily": [
+      "sublimate",
+      "sublimation"
+    ],
+    "synonyms": [
+      "sublimate",
+      "empyreal",
+      "empyrean"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Sublime iodine.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "submission",
+    "word": "Submission",
+    "bengaliMeaningBook": "নিবেদন, আত্মসমর্পণ, পেশ করা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Something (manuscripts or architectural plans and models or estimates or works of art of all genres etc.) submitted for the judgment of others (as in a competition).",
+    "partOfSpeech": "Noun",
+    "ipa": "/səbmˈɪʃən/",
+    "wordFamily": [
+      "submit"
+    ],
+    "synonyms": [
+      "entry",
+      "compliance"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Several of his submissions were rejected by publishers.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "subordination",
+    "word": "Subordination",
+    "bengaliMeaningBook": "অধীনস্ত, অধস্তন।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The state of being subordinate to something.",
+    "partOfSpeech": "Noun",
+    "ipa": "/səbˌɔːrdənˈeɪʃən/",
+    "wordFamily": [
+      "subordinate"
+    ],
+    "synonyms": [
+      "hyponymy"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "subservient",
+    "word": "Subservient",
+    "bengaliMeaningBook": "দাসভাবাপন্ন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Compliant and obedient to authority; -G. B. Shaw.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/səbsˈɜːrviːənt/",
+    "wordFamily": [
+      "subservientness",
+      "implement",
+      "instrument",
+      "instrumentality"
+    ],
+    "synonyms": [
+      "implemental",
+      "instrumental",
+      "slavish",
+      "submissive"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Editors and journalists who express opinions in print that are opposed to the interests of the rich are dismissed and replaced by subservient ones.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "subterfuge",
+    "word": "Subterfuge",
+    "bengaliMeaningBook": "চাতুরী, প্রতারণা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Something intended to misrepresent the true nature of an activity.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈʌbtərfjˌuːdʒ/",
+    "wordFamily": [],
+    "synonyms": [
+      "Trickery",
+      "blind"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He wasn't sick--it was just a subterfuge.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "succumb",
+    "word": "Succumb",
+    "bengaliMeaningBook": "আত্মসমর্পণ করা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Consent reluctantly.",
+    "partOfSpeech": "Verb",
+    "ipa": "/səkˈʌm/",
+    "wordFamily": [
+      "yielding"
+    ],
+    "synonyms": [
+      "Yield",
+      "Relent",
+      "yield",
+      "give in",
+      "knuckle under"
+    ],
+    "antonyms": [
+      "survive"
+    ],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "sufficiency",
+    "word": "Sufficiency",
+    "bengaliMeaningBook": "পর্যাপ্ততা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Sufficient resources to provide comfort and meet obligations.",
+    "partOfSpeech": "Noun",
+    "ipa": "/səfˈɪʃənsiː/",
+    "wordFamily": [
+      "suffice",
+      "enough",
+      "sufficient"
+    ],
+    "synonyms": [
+      "enough",
+      "adequacy"
+    ],
+    "antonyms": [
+      "insufficiency",
+      "inadequacy"
+    ],
+    "exampleSentence": "Her father questioned the young suitor's sufficiency.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "sufficient",
+    "word": "Sufficient",
+    "bengaliMeaningBook": "পর্যাপ্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Of a quantity that can fulfill a need or requirement but without being abundant.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/səfˈɪʃənt/",
+    "wordFamily": [
+      "sufficiency",
+      "suffice"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "insufficient"
+    ],
+    "exampleSentence": "Sufficient food.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "suggest",
+    "word": "Suggest",
+    "bengaliMeaningBook": "প্রস্তাব করা; ইঙ্গিত দেওয়া; সংকেত দেওয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Make a proposal, declare a plan for something.",
+    "partOfSpeech": "Verb",
+    "ipa": "/səɡdʒˈɛst/",
+    "wordFamily": [
+      "proposition",
+      "proposer",
+      "proposal",
+      "suggestible"
+    ],
+    "synonyms": [
+      "propose",
+      "advise",
+      "intimate",
+      "indicate"
+    ],
+    "antonyms": [
+      "contraindicate"
+    ],
+    "exampleSentence": "The evidence suggests a need for more clarification.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "suitable",
+    "word": "Suitable",
+    "bengaliMeaningBook": "যোগ্য",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Meant or adapted for an occasion or use.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/sˈuːtəbəl/",
+    "wordFamily": [
+      "suitableness",
+      "suitability",
+      "desirableness",
+      "desirability"
+    ],
+    "synonyms": [
+      "suited",
+      "desirable",
+      "worthy"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A tractor suitable (or fit) for heavy duty.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "sullen",
+    "word": "Sullen",
+    "bengaliMeaningBook": "চাপা ক্রোধযুক্ত, গোমড়ামুখ, বিষন্ন, দুঃখ ভারাক্রান্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Showing a brooding ill humor; ; ; ; ; ; - Bruce Bliven.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/sˈʌlən/",
+    "wordFamily": [
+      "glumness",
+      "moodiness",
+      "moroseness",
+      "sourness"
+    ],
+    "synonyms": [
+      "dark",
+      "dour",
+      "glowering",
+      "glum",
+      "moody"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A sullen crowd.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "sundry",
+    "word": "Sundry",
+    "bengaliMeaningBook": "বিবিধ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Consisting of a haphazard assortment of different kinds; ; ; ; ; ; - I.A.Richards.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/sˈʌndriː/",
+    "wordFamily": [
+      "motley"
+    ],
+    "synonyms": [
+      "Various",
+      "assorted",
+      "miscellaneous",
+      "mixed",
+      "motley"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Sundry sciences commonly known as social.",
+    "difficulty": "easy",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "superannuated",
+    "word": "Superannuated",
+    "bengaliMeaningBook": "বয়স উত্তীর্ণ; সেকেলে সেকেলে, প্রাচীন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Declare to be obsolete.",
+    "partOfSpeech": "Verb",
+    "ipa": "",
+    "wordFamily": [
+      "superannuation"
+    ],
+    "synonyms": [
+      "Obsolete",
+      "superannuate"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "superficial",
+    "word": "Superficial",
+    "bengaliMeaningBook": "ভাসাভাসা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Concerned with or comprehending only what is apparent or obvious; not deep or penetrating emotionally or intellectually.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/sˌuːpərfˈɪʃəl/",
+    "wordFamily": [
+      "superficiality",
+      "superficies",
+      "trivialize",
+      "trivia"
+    ],
+    "synonyms": [
+      "Cursory",
+      "Shallow",
+      "trivial"
+    ],
+    "antonyms": [
+      "profound"
+    ],
+    "exampleSentence": "Superficial similarities.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "superfluity",
+    "word": "Superfluity",
+    "bengaliMeaningBook": "বাহুল্য; আতিশয্য; অতিরিক্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Extreme excess.",
+    "partOfSpeech": "Noun",
+    "ipa": "",
+    "wordFamily": [
+      "plethoric",
+      "superfluous"
+    ],
+    "synonyms": [
+      "overplus",
+      "plethora",
+      "embarrassment"
+    ],
+    "antonyms": [],
+    "exampleSentence": "An embarrassment of riches.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "supine",
+    "word": "Supine",
+    "bengaliMeaningBook": "শুয়ে থাকা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Offering no resistance; ; - Theodore Roosevelt.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/səpˈaɪn/",
+    "wordFamily": [],
+    "synonyms": [
+      "resistless",
+      "unresisting",
+      "resupine"
+    ],
+    "antonyms": [],
+    "exampleSentence": "No other colony showed such supine, selfish helplessness in allowing her own border citizens to be mercilessly harried.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "supplicant",
+    "word": "Supplicant",
+    "bengaliMeaningBook": "যাচক; শরণার্থী",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "One praying humbly for something.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈʌpləkənt/",
+    "wordFamily": [
+      "supplicate",
+      "pray"
+    ],
+    "synonyms": [
+      "petitioner",
+      "suppliant",
+      "requester",
+      "supplicatory",
+      "prayer"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A suppliant for her favors.",
+    "difficulty": "hard",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "supporter",
+    "word": "Supporter",
+    "bengaliMeaningBook": "কোন কিছুতে অতিরিক্ত সমর্থন করা, অতি গোঁড়া লোক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A person who backs a politician or a team etc.",
+    "partOfSpeech": "Noun",
+    "ipa": "/səpˈɔːrtər/",
+    "wordFamily": [
+      "support",
+      "champion",
+      "admire",
+      "boost"
+    ],
+    "synonyms": [
+      "protagonist",
+      "champion",
+      "admirer",
+      "booster",
+      "friend"
+    ],
+    "antonyms": [],
+    "exampleSentence": "All their supporters came out for the game.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "susceptible",
+    "word": "Susceptible",
+    "bengaliMeaningBook": "দ্রুত আক্রমণের শিকার হয় এমন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(often followed by `of' or `to') yielding readily to or capable of.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/səsˈɛptəbəl/",
+    "wordFamily": [
+      "susceptibleness",
+      "susceptibility"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "unsusceptible"
+    ],
+    "exampleSentence": "Susceptible to colds.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "suspicion",
+    "word": "Suspicion",
+    "bengaliMeaningBook": "সন্দেহ বা সংশয়।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "An impression that something might be the case.",
+    "partOfSpeech": "Noun",
+    "ipa": "/səspˈɪʃən/",
+    "wordFamily": [
+      "intuit",
+      "suspect",
+      "suspicious"
+    ],
+    "synonyms": [
+      "intuition",
+      "hunch",
+      "suspiciousness"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He tried to shield me from suspicion.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "sustain",
+    "word": "Sustain",
+    "bengaliMeaningBook": "সহ্য করা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Lengthen or extend in duration or space.",
+    "partOfSpeech": "Verb",
+    "ipa": "/səstˈeɪn/",
+    "wordFamily": [
+      "prolongation",
+      "sustainable",
+      "sustainer",
+      "sustenance"
+    ],
+    "synonyms": [
+      "prolong",
+      "keep up",
+      "suffer",
+      "have",
+      "get"
+    ],
+    "antonyms": [],
+    "exampleSentence": "We sustained the diplomatic negotiations as long as possible.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "swift",
+    "word": "Swift",
+    "bengaliMeaningBook": "দ্রুত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "United States meat-packer who began the use of refrigerated railroad cars (1839-1903).",
+    "partOfSpeech": "Noun",
+    "ipa": "/swˈɪft/",
+    "wordFamily": [
+      "fleetness",
+      "swiftness"
+    ],
+    "synonyms": [
+      "Gustavus Franklin Swift",
+      "Jonathan Swift",
+      "Dean Swift",
+      "fleet"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A swift current.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "sycophancy",
+    "word": "Sycophancy",
+    "bengaliMeaningBook": "তোষামোদি/ বস্ যা বলে তা অবলীলায় মেনে নেয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Fawning obsequiousness.",
+    "partOfSpeech": "Noun",
+    "ipa": "",
+    "wordFamily": [
+      "sycophant"
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "symbiotic",
+    "word": "Symbiotic",
+    "bengaliMeaningBook": "দুই বা ততোধিক ব্যক্তি বা বস্তুর মধ্যে নিবিড় সম্পর্ক থাকা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Used of organisms (especially of different species) living together but not necessarily in a relation beneficial to each.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/sˌɪmbiːˈɑːtɪk/",
+    "wordFamily": [
+      "symbiosis"
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "symmetry",
+    "word": "Symmetry",
+    "bengaliMeaningBook": "প্রতিসাম্য",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(mathematics) an attribute of a shape or relation; exact reflection of form on opposite sides of a dividing line or plane.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈɪmətriː/",
+    "wordFamily": [
+      "symmetric",
+      "symmetrize",
+      "symmetrise",
+      "symmetrical"
+    ],
+    "synonyms": [
+      "symmetricalness",
+      "correspondence",
+      "balance",
+      "proportion",
+      "isotropy"
+    ],
+    "antonyms": [
+      "asymmetry",
+      "disproportion",
+      "anisotropy"
+    ],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "sympathetic",
+    "word": "Sympathetic",
+    "bengaliMeaningBook": "সহানুভূতিশীল",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Of or relating to the sympathetic nervous system.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/sˌɪmpəθˈɛtɪk/",
+    "wordFamily": [
+      "sympathy",
+      "charitableness",
+      "kindliness"
+    ],
+    "synonyms": [
+      "charitable",
+      "benevolent",
+      "kindly",
+      "good-hearted",
+      "openhearted"
+    ],
+    "antonyms": [
+      "unsympathetic"
+    ],
+    "exampleSentence": "Sympathetic neurons.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "symphony",
+    "word": "Symphony",
+    "bengaliMeaningBook": "Symphony তৈরী করে Composer.",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A large orchestra; can perform symphonies.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈɪmfəniː/",
+    "wordFamily": [
+      "symphonize",
+      "symphonic"
+    ],
+    "synonyms": [
+      "symphony orchestra",
+      "philharmonic",
+      "symphonic music"
+    ],
+    "antonyms": [],
+    "exampleSentence": "We heard the Vienna symphony.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "symphony : composer",
+    "word": "Symphony : Composer",
+    "bengaliMeaningBook": "Symphony হলো Composer এর সৃষ্টিকর্ম",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A large orchestra; can perform symphonies.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈɪmfəniː/",
+    "wordFamily": [
+      "symphonize",
+      "symphonic"
+    ],
+    "synonyms": [
+      "symphony orchestra",
+      "symphony",
+      "philharmonic",
+      "symphonic music"
+    ],
+    "antonyms": [],
+    "exampleSentence": "We heard the Vienna symphony.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "synchronized",
+    "word": "Synchronized",
+    "bengaliMeaningBook": "যুগপৎ; সমকালীন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Make synchronous and adjust in time or manner.",
+    "partOfSpeech": "Verb",
+    "ipa": "/sˈɪŋkrənˌaɪzd/",
+    "wordFamily": [
+      "synchronization",
+      "synchronizer",
+      "synchrony",
+      "synchronizing"
+    ],
+    "synonyms": [
+      "synchronize",
+      "synchronise",
+      "sync",
+      "contemporize",
+      "contemporise"
+    ],
+    "antonyms": [
+      "desynchronize",
+      "desynchronise"
+    ],
+    "exampleSentence": "Let's synchronize our efforts.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "synopsis",
+    "word": "Synopsis",
+    "bengaliMeaningBook": "সারাংশ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A sketchy summary of the main points of an argument or theory.",
+    "partOfSpeech": "Noun",
+    "ipa": "/sɪnˈɑːpsɪs/",
+    "wordFamily": [
+      "outline",
+      "synoptic",
+      "abstract",
+      "precis"
+    ],
+    "synonyms": [
+      "outline",
+      "abstract",
+      "precis"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "synthesis",
+    "word": "Synthesis",
+    "bengaliMeaningBook": "সংশ্লেষণ; মিশ্রণ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The process of producing a chemical compound (usually by the union of simpler chemical compounds).",
+    "partOfSpeech": "Noun",
+    "ipa": "/sˈɪnθəsəs/",
+    "wordFamily": [
+      "synthetical",
+      "synthesise",
+      "synthesist",
+      "synthetic"
+    ],
+    "synonyms": [
+      "synthetic thinking",
+      "deduction",
+      "deductive reasoning"
+    ],
+    "antonyms": [
+      "analysis"
+    ],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tacit",
+    "word": "Tacit",
+    "bengaliMeaningBook": "নির্বাক, মৌন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Implied by or inferred from actions or statements.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/tˈæsɪt/",
+    "wordFamily": [],
+    "synonyms": [
+      "silent",
+      "understood"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A tacit agreement.",
+    "difficulty": "easy",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "taciturn",
+    "word": "Taciturn",
+    "bengaliMeaningBook": "স্বল্পভাষী, চুপচাপ স্বভাবের",
+    "englishNoteBook": "Habitually silent or talks less",
+    "wnMatched": true,
+    "englishDefinition": "Habitually reserved and uncommunicative.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/tˈæsɪtˌɜːrn/",
+    "wordFamily": [
+      "taciturnity"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "voluble"
+    ],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tactfully",
+    "word": "Tactfully",
+    "bengaliMeaningBook": "কৌশলে; বিচক্ষণতার সঙ্গে",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Showing tact or tactfulness; in a tactful manner.",
+    "partOfSpeech": "Adverb",
+    "ipa": "/tˈæktfəliː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [
+      "tactlessly"
+    ],
+    "exampleSentence": "He stepped tactfully in to prevent trouble.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tailor",
+    "word": "Tailor",
+    "bengaliMeaningBook": "ছোট করা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Adjust to a specific need or market.",
+    "partOfSpeech": "Verb",
+    "ipa": "/tˈeɪlər/",
+    "wordFamily": [
+      "seam",
+      "sartorial"
+    ],
+    "synonyms": [
+      "Shorten",
+      "orient",
+      "cut",
+      "seamster",
+      "sartor"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Tailor your needs to your surroundings.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "taj mahal",
+    "word": "Taj Mahal",
+    "bengaliMeaningBook": "আর Taj Mahal এর বৈশিষ্ট্য Beautiful",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Beautiful mausoleum at Agra built by the Mogul emperor Shah Jahan (completed in 1649) in memory of his favorite wife.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɑːʒ/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "take out",
+    "word": "Take out",
+    "bengaliMeaningBook": "বাহির করা, দূরীভূত করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Cause to leave.",
+    "partOfSpeech": "Verb",
+    "ipa": "/tˈeɪk/",
+    "wordFamily": [],
+    "synonyms": [
+      "move out",
+      "remove",
+      "unpack",
+      "take away"
+    ],
+    "antonyms": [
+      "pack",
+      "add"
+    ],
+    "exampleSentence": "Take out the chicken after adding the vegetables.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "take up",
+    "word": "Take up",
+    "bengaliMeaningBook": "কোন বিশেষ কিছু শুরু করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Pursue or resume.",
+    "partOfSpeech": "Verb",
+    "ipa": "/tˈeɪk/",
+    "wordFamily": [],
+    "synonyms": [
+      "latch on",
+      "fasten on",
+      "hook on",
+      "seize on"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Take up a matter for consideration.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "tamp",
+    "word": "Tamp",
+    "bengaliMeaningBook": "আস্তে আস্তে হালকা আঘাত করে নিচে বসিয়ে দেওয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Press down tightly.",
+    "partOfSpeech": "Verb",
+    "ipa": "/tˈæmp/",
+    "wordFamily": [
+      "tamper"
+    ],
+    "synonyms": [
+      "tamp down",
+      "pack",
+      "tamper",
+      "tamping bar"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Tamp the coffee grinds in the container to make espresso.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "tangible",
+    "word": "Tangible",
+    "bengaliMeaningBook": "স্পর্শনীয়, অনুভবনীয়",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Perceptible by the senses especially the sense of touch.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/tˈændʒəbəl/",
+    "wordFamily": [
+      "tangibleness",
+      "tangibility",
+      "reality"
+    ],
+    "synonyms": [
+      "touchable",
+      "real"
+    ],
+    "antonyms": [
+      "intangible"
+    ],
+    "exampleSentence": "Skin with a tangible roughness.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tantamount",
+    "word": "Tantamount",
+    "bengaliMeaningBook": "সমপরিমাণ, সদৃশ।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Being essentially equal to something.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/tˈæntəmˌaʊnt/",
+    "wordFamily": [
+      "equivalent",
+      "equivalence"
+    ],
+    "synonyms": [
+      "equivalent"
+    ],
+    "antonyms": [],
+    "exampleSentence": "His statement was tantamount to an admission of guilt.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tardiness",
+    "word": "Tardiness",
+    "bengaliMeaningBook": "ধীরগতি সম্পন্ন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The quality or habit of not adhering to a correct or usual or expected time.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɑːrdiːnəs/",
+    "wordFamily": [
+      "tardy"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "punctuality"
+    ],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "telepathy",
+    "word": "Telepathy",
+    "bengaliMeaningBook": "অন্যের চিন্তা বা অনুভূতি দ্রুত বুঝে নেয়ার ক্ষমতা।",
+    "englishNoteBook": "= Power of reading the thoughts of others",
+    "wnMatched": true,
+    "englishDefinition": "Apparent communication from one mind to another without using sensory perceptions.",
+    "partOfSpeech": "Noun",
+    "ipa": "/təlˈɛpəθiː/",
+    "wordFamily": [
+      "telepathic",
+      "telepathist",
+      "telepathize"
+    ],
+    "synonyms": [
+      "thought transference"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "teller",
+    "word": "Teller",
+    "bengaliMeaningBook": "Teller (ব্যাংকের ক্যাশিয়ার) এর কর্মক্ষেত্র/কাজের স্থান হলো Bank.",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "United States physicist (born in Hungary) who worked on the first atom bomb and the first hydrogen bomb (1908-2003).",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɛlər/",
+    "wordFamily": [],
+    "synonyms": [
+      "Edward Teller",
+      "vote counter",
+      "cashier",
+      "bank clerk"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "temperature / degree",
+    "word": "Temperature / Degree",
+    "bengaliMeaningBook": "Temperature মাপা হয় Degree তে।",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈɛmprətʃər/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "temperature : degree",
+    "word": "Temperature : Degree",
+    "bengaliMeaningBook": "Temperature এর একক Degree",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The degree of hotness or coldness of a body or environment (corresponding to its molecular activity).",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɛmprətʃər/",
+    "wordFamily": [],
+    "synonyms": [
+      "temperature"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "temporal",
+    "word": "Temporal",
+    "bengaliMeaningBook": "পার্থিব, ধারাবাহিক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not eternal; - F.D.Roosevelt.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/tˈɛmpərəl/",
+    "wordFamily": [],
+    "synonyms": [
+      "temporal role"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Temporal matters of but fleeting moment.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "temporary",
+    "word": "Temporary",
+    "bengaliMeaningBook": "ক্ষণস্থায়ী",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not permanent; not lasting; - James Thurber.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/tˈɛmpərˌɛriː/",
+    "wordFamily": [
+      "impermanency",
+      "impermanence",
+      "temporariness"
+    ],
+    "synonyms": [
+      "impermanent",
+      "irregular",
+      "temp",
+      "temporary worker"
+    ],
+    "antonyms": [
+      "permanent"
+    ],
+    "exampleSentence": "Temporary housing.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tendency",
+    "word": "Tendency",
+    "bengaliMeaningBook": "প্রবণতা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "An attitude of mind especially one that favors one alternative over others.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɛndənsiː/",
+    "wordFamily": [
+      "incline",
+      "dispose",
+      "tendentious",
+      "tendencious"
+    ],
+    "synonyms": [
+      "inclination",
+      "disposition",
+      "leaning",
+      "propensity"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A tendency to be too strict.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "tender",
+    "word": "Tender",
+    "bengaliMeaningBook": "কোমল; নরম, পেশ করা, দাখিল করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Something that can be used as an official medium of payment.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɛndər/",
+    "wordFamily": [
+      "attend",
+      "tend",
+      "bid"
+    ],
+    "synonyms": [
+      "legal tender",
+      "stamp",
+      "attendant",
+      "attender",
+      "bid"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "tenure",
+    "word": "Tenure",
+    "bengaliMeaningBook": "কার্যকাল",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Give life-time employment to.",
+    "partOfSpeech": "Verb",
+    "ipa": "/tˈɛnjər/",
+    "wordFamily": [
+      "incumbent"
+    ],
+    "synonyms": [
+      "term of office",
+      "incumbency",
+      "land tenure"
+    ],
+    "antonyms": [],
+    "exampleSentence": "She was tenured after she published her book.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tepid",
+    "word": "Tepid",
+    "bengaliMeaningBook": "কুসুম কুসুম গরম = ঈষৎ গরম; কোন কিছুতে খুব কম আগ্রহ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Moderately warm.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/tˈɛpɪd/",
+    "wordFamily": [
+      "lukewarmness",
+      "tepidness",
+      "tepidity"
+    ],
+    "synonyms": [
+      "Luke warm",
+      "Slightly warm",
+      "lukewarm",
+      "halfhearted",
+      "half-hearted"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Tepid bath water.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "terminate",
+    "word": "Terminate",
+    "bengaliMeaningBook": "শেষ করা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Bring to an end or halt.",
+    "partOfSpeech": "Verb",
+    "ipa": "/tˈɜːrmənˌeɪt/",
+    "wordFamily": [
+      "end",
+      "ending",
+      "terminative",
+      "termination"
+    ],
+    "synonyms": [
+      "end",
+      "stop",
+      "finish",
+      "cease"
+    ],
+    "antonyms": [
+      "begin"
+    ],
+    "exampleSentence": "The attack on Poland terminated the relatively peaceful period after WW I.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "termination",
+    "word": "Termination",
+    "bengaliMeaningBook": "থামা; শেষ।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The end of a word (a suffix or inflectional ending or final morpheme).",
+    "partOfSpeech": "Noun",
+    "ipa": "/tərmənˈeɪʃən/",
+    "wordFamily": [
+      "terminate",
+      "end",
+      "conclude",
+      "expire"
+    ],
+    "synonyms": [
+      "Ending",
+      "ending",
+      "conclusion",
+      "expiration",
+      "expiry"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The termination of the agreement.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "terror",
+    "word": "Terror",
+    "bengaliMeaningBook": "ত্রাস; সন্ত্রাস",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A person who inspires fear or dread.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɛrər/",
+    "wordFamily": [
+      "terrorist",
+      "panicky",
+      "panic",
+      "terrorize"
+    ],
+    "synonyms": [
+      "scourge",
+      "threat",
+      "panic",
+      "affright"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He was the terror of the neighborhood.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "terrorist",
+    "word": "Terrorist",
+    "bengaliMeaningBook": "হচ্ছে সেই যে Fear বা ত্রাসকে তার Weapon of power বা ক্ষমতার অস্ত্র হিসেবে ব্যবহার করে",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A radical who employs terror as a political weapon; usually organizes with other terrorists in small cells; often uses religion as a cover for terrorist activities.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɛrərɪst/",
+    "wordFamily": [
+      "terror",
+      "terrorism"
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "text",
+    "word": "Text",
+    "bengaliMeaningBook": "পাঠ; রচনার বিষয়বস্তু।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The words of something written.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɛkst/",
+    "wordFamily": [
+      "textual"
+    ],
+    "synonyms": [
+      "textual matter",
+      "textbook",
+      "text edition",
+      "schoolbook",
+      "school text"
+    ],
+    "antonyms": [
+      "trade edition"
+    ],
+    "exampleSentence": "There were more than a thousand words of text.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "thorough",
+    "word": "Thorough",
+    "bengaliMeaningBook": "পুঙ্খানুপুঙ্খ",
+    "englishNoteBook": ", Deep, Profound.",
+    "wnMatched": true,
+    "englishDefinition": "Painstakingly careful and accurate.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/θˈɜːroʊ/",
+    "wordFamily": [
+      "thoroughness"
+    ],
+    "synonyms": [
+      "Profound",
+      "Deep",
+      "exhaustive",
+      "thoroughgoing"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Our accountant is thorough.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "thoroughly",
+    "word": "Thoroughly",
+    "bengaliMeaningBook": "পুরোপুরি",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "In an exhaustive manner.",
+    "partOfSpeech": "Adverb",
+    "ipa": "/θˈɜːroʊliː/",
+    "wordFamily": [],
+    "synonyms": [
+      "Out of out",
+      "exhaustively",
+      "soundly",
+      "good"
+    ],
+    "antonyms": [],
+    "exampleSentence": "We searched the files thoroughly.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "thought-provoking",
+    "word": "Thought-provoking",
+    "bengaliMeaningBook": "চিন্তার উদ্রেককারী",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Stimulating interest or thought.",
+    "partOfSpeech": "Adjective",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [
+      "challenging"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A thought-provoking book.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "thoughtful",
+    "word": "Thoughtful",
+    "bengaliMeaningBook": "সুবিবেচক।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Having intellectual depth.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/θˈɔːtfəl/",
+    "wordFamily": [
+      "thoughtfulness",
+      "serious-mindedness"
+    ],
+    "synonyms": [
+      "serious-minded"
+    ],
+    "antonyms": [
+      "thoughtless"
+    ],
+    "exampleSentence": "A deeply thoughtful essay.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "threatened",
+    "word": "Threatened",
+    "bengaliMeaningBook": "হুমকি; ধমক দেয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Pose a threat to; present a danger to.",
+    "partOfSpeech": "Verb",
+    "ipa": "/θrˈɛtənd/",
+    "wordFamily": [
+      "jeopardy",
+      "menace",
+      "peril"
+    ],
+    "synonyms": [
+      "endanger",
+      "jeopardize",
+      "jeopardise",
+      "menace",
+      "threaten"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He threatened me when I tried to call the police.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "thrifty",
+    "word": "Thrifty",
+    "bengaliMeaningBook": "বুঝে শুনে ব্যয় করা, কৃপণ।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Mindful of the future in spending money.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/θrˈɪftiː/",
+    "wordFamily": [
+      "carefulness",
+      "thrift",
+      "thriftiness"
+    ],
+    "synonyms": [
+      "Parsimonious",
+      "careful"
+    ],
+    "antonyms": [
+      "wasteful"
+    ],
+    "exampleSentence": "Careful with money.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "thrive",
+    "word": "Thrive",
+    "bengaliMeaningBook": "বিকশিত হওয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Grow vigorously.",
+    "partOfSpeech": "Verb",
+    "ipa": "/θrˈaɪv/",
+    "wordFamily": [
+      "boom",
+      "expansible"
+    ],
+    "synonyms": [
+      "boom",
+      "flourish",
+      "expand",
+      "prosper",
+      "fly high"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The deer population in this town is thriving.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "tiny",
+    "word": "Tiny",
+    "bengaliMeaningBook": "অতিক্ষুদ্র",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Very small.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/tˈaɪniː/",
+    "wordFamily": [
+      "diminutive",
+      "diminutiveness",
+      "lilliputian",
+      "petite"
+    ],
+    "synonyms": [
+      "bantam",
+      "diminutive",
+      "lilliputian",
+      "midget",
+      "petite"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Tiny feet.",
+    "difficulty": "easy",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tiny in size",
+    "word": "Tiny in Size",
+    "bengaliMeaningBook": "খুব ছোট",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈaɪniː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "tirade",
+    "word": "Tirade",
+    "bengaliMeaningBook": "দীর্ঘ তিরস্কারপূর্ণ বক্তব্য",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A speech of violent denunciation.",
+    "partOfSpeech": "Noun",
+    "ipa": "/taɪrˈeɪd/",
+    "wordFamily": [],
+    "synonyms": [
+      "philippic",
+      "broadside"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "easy",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "titan",
+    "word": "Titan",
+    "bengaliMeaningBook": "অতিমানবিক আকার; শনি গ্রহের উপগ্রহ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A person of exceptional importance and reputation.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈaɪtən/",
+    "wordFamily": [
+      "titanic"
+    ],
+    "synonyms": [
+      "colossus",
+      "behemoth",
+      "giant",
+      "heavyweight"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "to and fro",
+    "word": "To and fro",
+    "bengaliMeaningBook": "এদিক ওদিক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Moving from one place to another and back again.",
+    "partOfSpeech": "Adverb",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [
+      "back and forth",
+      "backward and forward"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The treetops whipped to and fro in a frightening manner.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "to be in abeyance",
+    "word": "To be in abeyance",
+    "bengaliMeaningBook": "স্থগিত",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [
+      "In suspense"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "to blaze trail",
+    "word": "To blaze trail",
+    "bengaliMeaningBook": "এমন কিছু করা যা আগে কেউ করেনি",
+    "englishNoteBook": "To initiate work in a movement",
+    "wnMatched": false,
+    "englishDefinition": "To initiate work in a movement",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "to blow hot and cold",
+    "word": "To blow hot and cold",
+    "bengaliMeaningBook": "একবার ঠান্ডা ও একবার গরম হওয়া অর্থাৎ অসামঞ্জস্যপূর্ণ হওয়া",
+    "englishNoteBook": "To be inconsistent",
+    "wnMatched": false,
+    "englishDefinition": "To be inconsistent",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [
+      "To be inconsistent"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "to do away with",
+    "word": "To do away with",
+    "bengaliMeaningBook": "বাতিল করা, পরিহার করা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "to do well",
+    "word": "To do well",
+    "bengaliMeaningBook": "ভালভাবে বিকাশ লাভ",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "to drive off",
+    "word": "To drive off",
+    "bengaliMeaningBook": "বের করে দেয়া",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "to get into hot waters",
+    "word": "To get into hot waters",
+    "bengaliMeaningBook": "বিপদে জড়িয়ে পড়া",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [
+      "To get into"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "to have ego",
+    "word": "To have ego",
+    "bengaliMeaningBook": "অহংবোধ থাকা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "to smell a rat",
+    "word": "To smell a rat",
+    "bengaliMeaningBook": "ধোঁকা/ চালাকি সম্পর্কে সন্দেহ করা",
+    "englishNoteBook": "Suspect a trick or deceit",
+    "wnMatched": false,
+    "englishDefinition": "Suspect a trick or deceit",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [
+      "Suspect a trick or deceit"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "to take a leap in the dark",
+    "word": "To take a leap in the dark",
+    "bengaliMeaningBook": "ফলাফল চিন্তা না করে বিপদজনক কাজ করা",
+    "englishNoteBook": "To do a hazardous thing without any idea of the result",
+    "wnMatched": false,
+    "englishDefinition": "To do a hazardous thing without any idea of the result",
+    "partOfSpeech": "",
+    "ipa": "/tˈuː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "tokyo",
+    "word": "Tokyo",
+    "bengaliMeaningBook": "আর Tokyo একটি City এর নাম",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The capital and largest city of Japan; the economic and cultural center of Japan.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈoʊkiːˌoʊ/",
+    "wordFamily": [],
+    "synonyms": [
+      "Tokio",
+      "Yeddo",
+      "Yedo",
+      "Edo",
+      "Japanese capital"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "easy",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tone : scale",
+    "word": "Tone : Scale",
+    "bengaliMeaningBook": "Tone হলো Scale এর একটা অংশ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The quality of a person's voice.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈoʊn/",
+    "wordFamily": [
+      "intonate",
+      "tonal",
+      "tonic",
+      "tone"
+    ],
+    "synonyms": [
+      "tone",
+      "tone of voice",
+      "timbre",
+      "timber",
+      "quality"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He began in a conversational tone.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "tonic",
+    "word": "Tonic",
+    "bengaliMeaningBook": "শক্তিবর্ধক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A sweet drink containing carbonated water and flavoring.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɑːnɪk/",
+    "wordFamily": [
+      "tone",
+      "tonicity"
+    ],
+    "synonyms": [
+      "pop",
+      "soda",
+      "soda pop",
+      "soda water",
+      "tonic water"
+    ],
+    "antonyms": [],
+    "exampleSentence": "In New England they call sodas tonics.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "toot your own horn",
+    "word": "Toot your own horn",
+    "bengaliMeaningBook": "গর্ব, অহংকার করা।",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "Idiom",
+    "ipa": "/tˈuːt/",
+    "wordFamily": [],
+    "synonyms": [
+      "Boast"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "tooth",
+    "word": "Tooth",
+    "bengaliMeaningBook": "আর Tooth আটকানো থাকে Gum বা মাড়িতে",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Hard bonelike structures in the jaws of vertebrates; used for biting and chewing or for attack and defense.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈuːθ/",
+    "wordFamily": [
+      "toothy"
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "The treaty had no teeth in it.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "topaz",
+    "word": "Topaz",
+    "bengaliMeaningBook": "হলুদ রঙের স্বচ্ছ রঙ্গিন পদার্থ।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A yellow quartz.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈoʊpˌæz/",
+    "wordFamily": [],
+    "synonyms": [
+      "false topaz",
+      "common topaz",
+      "tan"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tormentor",
+    "word": "Tormentor",
+    "bengaliMeaningBook": "যে ব্যক্তি অন্যের দুর্ভোগ তৈরী করে",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Someone who torments.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɔːrmˌɛntər/",
+    "wordFamily": [
+      "torment",
+      "persecute"
+    ],
+    "synonyms": [
+      "tormenter",
+      "persecutor",
+      "teaser"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "tortuous",
+    "word": "Tortuous",
+    "bengaliMeaningBook": "ঘোরানো; পেচানো",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Highly complex or intricate and occasionally devious; ; ; ; ; ; ; ; - Sir Walter Scott.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/tˈɔːrtʃəwəs/",
+    "wordFamily": [
+      "knottiness",
+      "tortuousness",
+      "tortuosity"
+    ],
+    "synonyms": [
+      "Indirect",
+      "Uneven",
+      "Byzantine",
+      "convoluted",
+      "involved"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Tortuous legal procedures.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tough",
+    "word": "Tough",
+    "bengaliMeaningBook": "কঠিন।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Someone who learned to fight in the streets rather than being formally trained in the sport of boxing.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈʌf/",
+    "wordFamily": [
+      "strong-arm"
+    ],
+    "synonyms": [
+      "Rigid",
+      "street fighter",
+      "hood",
+      "hoodlum",
+      "goon"
+    ],
+    "antonyms": [
+      "tender"
+    ],
+    "exampleSentence": "A tough character.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "tout",
+    "word": "Tout",
+    "bengaliMeaningBook": "প্রশংসা, দালালি করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Someone who buys tickets to an event in order to resell them at a profit.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈaʊt/",
+    "wordFamily": [
+      "touter"
+    ],
+    "synonyms": [
+      "ticket tout",
+      "touter"
+    ],
+    "antonyms": [],
+    "exampleSentence": "This product was touted as a revolutionary invention.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "towered high",
+    "word": "Towered high",
+    "bengaliMeaningBook": "মাথা উঁচু করে দাড়ানো",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈaʊərd/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "tractability",
+    "word": "Tractability",
+    "bengaliMeaningBook": "সহজে নিয়ন্ত্রণ করা যায় এমন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The trait of being easily persuaded.",
+    "partOfSpeech": "Noun",
+    "ipa": "",
+    "wordFamily": [
+      "tractable",
+      "flexible"
+    ],
+    "synonyms": [
+      "tractableness",
+      "flexibility"
+    ],
+    "antonyms": [
+      "intractability"
+    ],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "traduce",
+    "word": "Traduce",
+    "bengaliMeaningBook": "কাউকে অপবাদ দেয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Speak unfavorably about.",
+    "partOfSpeech": "Verb",
+    "ipa": "",
+    "wordFamily": [
+      "malignment",
+      "maligner",
+      "traducement",
+      "traducer"
+    ],
+    "synonyms": [
+      "Vilify",
+      "Denigrate",
+      "Disparage",
+      "badmouth",
+      "malign"
+    ],
+    "antonyms": [],
+    "exampleSentence": "She badmouths her husband everywhere.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "tragic",
+    "word": "Tragic",
+    "bengaliMeaningBook": "দুঃখের; করুণরসাত্মক; বিয়োগান্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Very sad; especially involving grief or death or destruction.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/trˈædʒɪk/",
+    "wordFamily": [
+      "tragedy"
+    ],
+    "synonyms": [
+      "tragical"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A tragic face.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "training",
+    "word": "Training",
+    "bengaliMeaningBook": "প্রশিক্ষণ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The result of good upbringing (especially knowledge of correct social behavior).",
+    "partOfSpeech": "Noun",
+    "ipa": "/trˈeɪnɪŋ/",
+    "wordFamily": [
+      "educate",
+      "trainee",
+      "trainer",
+      "preparatory"
+    ],
+    "synonyms": [
+      "education",
+      "breeding",
+      "train",
+      "develop",
+      "prepare"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The old master is training world-class violinists.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "tranquil",
+    "word": "Tranquil",
+    "bengaliMeaningBook": "শান্ত।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(of a body of water) free from disturbance by heavy waves.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/trˈæŋkwəl/",
+    "wordFamily": [
+      "placidness",
+      "quietness",
+      "stillness",
+      "tranquility"
+    ],
+    "synonyms": [
+      "Placid",
+      "Halcyon",
+      "Serene",
+      "placid",
+      "quiet"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A lake of tranquil blue water reflecting a tranquil blue sky.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tranquility",
+    "word": "Tranquility",
+    "bengaliMeaningBook": "শান্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A disposition free from stress or emotion.",
+    "partOfSpeech": "Noun",
+    "ipa": "/træŋkwˈɪlɪtiː/",
+    "wordFamily": [
+      "quiet",
+      "placid",
+      "tranquil"
+    ],
+    "synonyms": [
+      "repose",
+      "quiet",
+      "placidity",
+      "serenity",
+      "tranquillity"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "transient",
+    "word": "Transient",
+    "bengaliMeaningBook": "ক্ষণস্থায়ী, অস্থায়ী।",
+    "englishNoteBook": "Something that lasts only for a while",
+    "wnMatched": true,
+    "englishDefinition": "One who stays for only a short time.",
+    "partOfSpeech": "Noun",
+    "ipa": "/trˈænʒənt/",
+    "wordFamily": [
+      "ephemera",
+      "ephemeralness",
+      "ephemerality",
+      "transiency"
+    ],
+    "synonyms": [
+      "ephemeral",
+      "passing",
+      "short-lived",
+      "transitory",
+      "fugacious"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Transient laborers.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "transitory",
+    "word": "Transitory",
+    "bengaliMeaningBook": "ক্ষণস্থায়ী",
+    "englishNoteBook": "= Evanescent, Fleeting, Transient.",
+    "wnMatched": true,
+    "englishDefinition": "Lasting a very short time.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/trˈænzətˌɔːriː/",
+    "wordFamily": [
+      "ephemera",
+      "ephemeralness",
+      "ephemerality",
+      "transient"
+    ],
+    "synonyms": [
+      "Transient",
+      "Fleeting",
+      "Evanescent",
+      "ephemeral",
+      "passing"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Love is transitory but it is eternal.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "transmit",
+    "word": "Transmit",
+    "bengaliMeaningBook": "প্রেরণ করা/ ছড়িয়ে পড়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Transfer to another.",
+    "partOfSpeech": "Verb",
+    "ipa": "/trænzmˈɪt/",
+    "wordFamily": [
+      "transmissible",
+      "transmission",
+      "transmitter",
+      "communication"
+    ],
+    "synonyms": [
+      "convey",
+      "communicate",
+      "impart",
+      "conduct",
+      "carry"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Communicate a disease.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "transparency",
+    "word": "Transparency",
+    "bengaliMeaningBook": "স্বচ্ছতা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Permitting the free passage of electromagnetic radiation.",
+    "partOfSpeech": "Noun",
+    "ipa": "/trænspˈɛrənsiː/",
+    "wordFamily": [
+      "transparent"
+    ],
+    "synonyms": [
+      "transparence",
+      "transparentness",
+      "foil"
+    ],
+    "antonyms": [
+      "opacity"
+    ],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "transparent",
+    "word": "Transparent",
+    "bengaliMeaningBook": "স্বচ্ছ।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Transmitting light; able to be seen through with clarity.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/trænspˈɛrənt/",
+    "wordFamily": [
+      "limpidity",
+      "pellucidity",
+      "pellucidness",
+      "transparency"
+    ],
+    "synonyms": [
+      "Limpid",
+      "crystalline",
+      "crystal clear",
+      "limpid",
+      "lucid"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Transparent crystal.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "transpire",
+    "word": "Transpire",
+    "bengaliMeaningBook": "ঘটা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Come about, happen, or occur.",
+    "partOfSpeech": "Verb",
+    "ipa": "/trænspˈaɪər/",
+    "wordFamily": [
+      "transpiration"
+    ],
+    "synonyms": [
+      "Happen"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Several important events transpired last week.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "treachery",
+    "word": "Treachery",
+    "bengaliMeaningBook": "বিশ্বাসঘাতকতা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "An act of deliberate betrayal.",
+    "partOfSpeech": "Noun",
+    "ipa": "/trˈɛtʃəriː/",
+    "wordFamily": [
+      "treacherous",
+      "betray",
+      "treasonist",
+      "perfidious"
+    ],
+    "synonyms": [
+      "Betrayal",
+      "betrayal",
+      "treason",
+      "perfidy",
+      "perfidiousness"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "treat",
+    "word": "Treat",
+    "bengaliMeaningBook": "চিকিৎসা করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Interact in a certain way.",
+    "partOfSpeech": "Verb",
+    "ipa": "/trˈiːt/",
+    "wordFamily": [
+      "dainty",
+      "processor",
+      "processing",
+      "treatment"
+    ],
+    "synonyms": [
+      "handle",
+      "do by",
+      "dainty",
+      "delicacy",
+      "goody"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Treat him with caution, please.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "treatise",
+    "word": "Treatise",
+    "bengaliMeaningBook": "গবেষণামূলক আলোচনা গ্রন্থ।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A formal exposition.",
+    "partOfSpeech": "Noun",
+    "ipa": "/trˈiːtəs/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "tremulousness",
+    "word": "Tremulousness",
+    "bengaliMeaningBook": "ভয়ে কাঁপা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "tribute",
+    "word": "Tribute",
+    "bengaliMeaningBook": "শ্রদ্ধা বা গুণমুগ্ধতা প্রকাশের জন্য প্রদত্ত কোন Expression",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Payment extorted by gangsters on threat of violence.",
+    "partOfSpeech": "Noun",
+    "ipa": "/trˈɪbjuːt/",
+    "wordFamily": [
+      "testimonial"
+    ],
+    "synonyms": [
+      "protection",
+      "testimonial"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Every store in the neighborhood had to pay him protection.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "trifling",
+    "word": "Trifling",
+    "bengaliMeaningBook": "তুচ্ছ / নগণ্য",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The deliberate act of delaying and playing instead of working.",
+    "partOfSpeech": "Noun",
+    "ipa": "/trˈaɪflɪŋ/",
+    "wordFamily": [
+      "dally",
+      "dawdle",
+      "trifle"
+    ],
+    "synonyms": [
+      "dalliance",
+      "dawdling",
+      "dally",
+      "trifle",
+      "play"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He is trifling with her.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "trim",
+    "word": "Trim",
+    "bengaliMeaningBook": "ছাঁটা/কাটা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A state of arrangement or appearance.",
+    "partOfSpeech": "Noun",
+    "ipa": "/trˈɪm/",
+    "wordFamily": [
+      "parer",
+      "trimmer"
+    ],
+    "synonyms": [
+      "trimness",
+      "trimming",
+      "passementerie",
+      "pare"
+    ],
+    "antonyms": [],
+    "exampleSentence": "In good trim.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "triumph",
+    "word": "Triumph",
+    "bengaliMeaningBook": "বিজয়; সাফল্য",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A successful ending of a struggle or contest.",
+    "partOfSpeech": "Noun",
+    "ipa": "/trˈaɪəmf/",
+    "wordFamily": [
+      "victorious",
+      "triumphant",
+      "triumphal"
+    ],
+    "synonyms": [
+      "victory",
+      "prevail"
+    ],
+    "antonyms": [
+      "defeat"
+    ],
+    "exampleSentence": "The agreement was a triumph for common sense.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "trivial",
+    "word": "Trivial",
+    "bengaliMeaningBook": "তুচ্ছ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(informal) small and of little importance.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/trˈɪviːəl/",
+    "wordFamily": [
+      "littleness",
+      "pettiness",
+      "trivialize",
+      "trivia"
+    ],
+    "synonyms": [
+      "fiddling",
+      "footling",
+      "lilliputian",
+      "little",
+      "niggling"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Only trivial objections.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "trivial point",
+    "word": "Trivial point",
+    "bengaliMeaningBook": "তুচ্ছ ব্যাপার; ভাসাভাসা ধারণা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/trˈɪviːəl/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "truism",
+    "word": "Truism",
+    "bengaliMeaningBook": "স্বতঃসিদ্ধ সত্য/ প্রতীয়মান সত্য",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "An obvious truth.",
+    "partOfSpeech": "Noun",
+    "ipa": "/trˈuːɪzəm/",
+    "wordFamily": [],
+    "synonyms": [
+      "Obvious truth"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "easy",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "trustfulness",
+    "word": "Trustfulness",
+    "bengaliMeaningBook": "আস্থাশীলতা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The trait of believing in the honesty and reliability of others.",
+    "partOfSpeech": "Noun",
+    "ipa": "",
+    "wordFamily": [
+      "trusty",
+      "trust",
+      "trusting",
+      "trustful"
+    ],
+    "synonyms": [
+      "trust",
+      "trustingness"
+    ],
+    "antonyms": [
+      "distrust"
+    ],
+    "exampleSentence": "The experience destroyed his trust and personal dignity.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "tumult",
+    "word": "Tumult",
+    "bengaliMeaningBook": "শোরগোল; কোলাহল; দাঙ্গা; বিক্ষোভ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A state of commotion and noise and confusion.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈuːməlt/",
+    "wordFamily": [
+      "tumultuous",
+      "uproarious",
+      "rumpus"
+    ],
+    "synonyms": [
+      "tumultuousness",
+      "uproar",
+      "garboil",
+      "turmoil",
+      "commotion"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "turbulence",
+    "word": "Turbulence",
+    "bengaliMeaningBook": "অশান্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A state of violent disturbance and disorder (as in politics or social conditions generally).",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɜːrbjələns/",
+    "wordFamily": [
+      "turbulent"
+    ],
+    "synonyms": [
+      "upheaval",
+      "Sturm und Drang",
+      "turbulency"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The industrial revolution was a period of great turbulence.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "turn down",
+    "word": "Turn down",
+    "bengaliMeaningBook": "বাতিল করা; প্রত্যাখ্যান করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Refuse to accept.",
+    "partOfSpeech": "Verb",
+    "ipa": "/tˈɜːrn/",
+    "wordFamily": [
+      "refusal",
+      "rejection",
+      "turndown",
+      "declination"
+    ],
+    "synonyms": [
+      "refuse",
+      "reject",
+      "pass up",
+      "decline",
+      "turn away"
+    ],
+    "antonyms": [
+      "accept",
+      "admit"
+    ],
+    "exampleSentence": "They turned away hundreds of fans.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "turn someone aside",
+    "word": "Turn someone aside",
+    "bengaliMeaningBook": "অনেকের মধ্য থেকে কাউকে একপাশে সরিয়ে দেয়া",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈɜːrn/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "turn something aside",
+    "word": "Turn something aside",
+    "bengaliMeaningBook": "কোন কিছু এড়িয়ে যাওয়া",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈɜːrn/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "turquoise",
+    "word": "Turquoise",
+    "bengaliMeaningBook": "সবুজাভ Blue রংয়ের Gem (দামী পাথর)",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A blue to grey green mineral consisting of copper aluminum phosphate.",
+    "partOfSpeech": "Noun",
+    "ipa": "/tˈɜːrkwɔɪz/",
+    "wordFamily": [],
+    "synonyms": [
+      "greenish blue",
+      "aqua",
+      "aquamarine",
+      "cobalt blue",
+      "peacock blue"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Blue turquoise is valued as a gemstone.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "twist",
+    "word": "Twist",
+    "bengaliMeaningBook": "সংকুচিত করা, মোচড়ানো।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "An unforeseen development.",
+    "partOfSpeech": "Noun",
+    "ipa": "/twˈɪst/",
+    "wordFamily": [
+      "turn"
+    ],
+    "synonyms": [
+      "turn",
+      "turn of events",
+      "construction",
+      "device",
+      "gimmick"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Events suddenly took an awkward turn.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "typical behavior",
+    "word": "Typical behavior",
+    "bengaliMeaningBook": "বিশিষ্ট আচরণ বা ব্যবহার",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/tˈɪpəkəl/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "ulterior",
+    "word": "Ulterior",
+    "bengaliMeaningBook": "গোপন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Lying beyond what is openly revealed or avowed (especially being kept in the background or deliberately concealed); ; - Bertrand Russell.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/əltˈɪriːər/",
+    "wordFamily": [],
+    "synonyms": [
+      "subterranean",
+      "subterraneous",
+      "later",
+      "posterior"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Looked too closely for an ulterior purpose in all knowledge.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unambiguous",
+    "word": "Unambiguous",
+    "bengaliMeaningBook": "দ্ব্যর্থহীন, স্পষ্ট",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Having or exhibiting a single clearly defined meaning; - Mario Vargas Llosa.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ˌʌnæmbˈɪɡjəwəs/",
+    "wordFamily": [
+      "unambiguity",
+      "unequivocalness"
+    ],
+    "synonyms": [
+      "unequivocal",
+      "univocal"
+    ],
+    "antonyms": [
+      "ambiguous",
+      "equivocal"
+    ],
+    "exampleSentence": "As a horror, apartheid...is absolutely unambiguous.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unassuming",
+    "word": "Unassuming",
+    "bengaliMeaningBook": "নিজেকে জাহির করে না এমন ব্যক্তি",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not arrogant or presuming.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ˌʌnəsˈuːmɪŋ/",
+    "wordFamily": [
+      "unassumingness"
+    ],
+    "synonyms": [
+      "retiring"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Unassuming to a fault, skeptical about the value of his work.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "uncanny",
+    "word": "Uncanny",
+    "bengaliMeaningBook": "রহস্যময়, বিদঘুটে, উদ্ভট",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Suggesting the operation of supernatural influences; ; ; - John Galsworthy; ; - Henry Kingsley.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənkˈæniː/",
+    "wordFamily": [
+      "weirdness"
+    ],
+    "synonyms": [
+      "eldritch",
+      "weird",
+      "unearthly",
+      "preternatural"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Stumps...had uncanny shapes as of monstrous creatures.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unchaste",
+    "word": "Unchaste",
+    "bengaliMeaningBook": "অসংযমী; অপবিত্র",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not chaste.",
+    "partOfSpeech": "Adjective",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [
+      "chaste"
+    ],
+    "exampleSentence": "Unchaste conduct.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unclear",
+    "word": "Unclear",
+    "bengaliMeaningBook": "অস্পষ্ট।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Poorly stated or described.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənklˈɪr/",
+    "wordFamily": [
+      "unclearness"
+    ],
+    "synonyms": [
+      "ill-defined",
+      "indecipherable",
+      "undecipherable",
+      "unreadable"
+    ],
+    "antonyms": [
+      "well-defined",
+      "clear"
+    ],
+    "exampleSentence": "The law itself was unclear on that point.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "uncontrolled",
+    "word": "Uncontrolled",
+    "bengaliMeaningBook": "অনিয়ন্ত্রিত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not being under control; out of control.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ˌʌnkəntrˈoʊld/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [
+      "controlled"
+    ],
+    "exampleSentence": "The greatest uncontrolled health problem is AIDS.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "undaunted",
+    "word": "Undaunted",
+    "bengaliMeaningBook": "অকুতোভয়",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Unshaken in purpose.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/əndˈɔːntɪd/",
+    "wordFamily": [],
+    "synonyms": [
+      "undismayed",
+      "unshaken"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Undaunted in the face of death.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "underlying",
+    "word": "Underlying",
+    "bengaliMeaningBook": "মৌলিক।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "In the nature of something though not readily apparent.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ˌʌndərlˈaɪɪŋ/",
+    "wordFamily": [
+      "inhere"
+    ],
+    "synonyms": [
+      "implicit in",
+      "inherent",
+      "underlie"
+    ],
+    "antonyms": [],
+    "exampleSentence": "An underlying meaning.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "understatement",
+    "word": "Understatement",
+    "bengaliMeaningBook": "কমিয়ে বলা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A statement that is restrained in ironic contrast to what might have been said.",
+    "partOfSpeech": "Noun",
+    "ipa": "/ˈʌndərstˌeɪtmənt/",
+    "wordFamily": [
+      "understate"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "overstatement"
+    ],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "undertake",
+    "word": "Undertake",
+    "bengaliMeaningBook": "শুরু করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Accept as a challenge.",
+    "partOfSpeech": "Verb",
+    "ipa": "/ˈʌndərtˌeɪk/",
+    "wordFamily": [
+      "guarantee",
+      "undertaking"
+    ],
+    "synonyms": [
+      "tackle",
+      "take on",
+      "guarantee",
+      "set about",
+      "attempt"
+    ],
+    "antonyms": [],
+    "exampleSentence": "I'll tackle this difficult task.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unequal",
+    "word": "Unequal",
+    "bengaliMeaningBook": "অসমান",
+    "englishNoteBook": "= Not fair or balanced.",
+    "wnMatched": true,
+    "englishDefinition": "Poorly balanced or matched in quantity or value or measure.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənˈiːkwəl/",
+    "wordFamily": [
+      "inadequateness"
+    ],
+    "synonyms": [
+      "Not fair or balanced",
+      "inadequate"
+    ],
+    "antonyms": [
+      "equal",
+      "adequate"
+    ],
+    "exampleSentence": "She was unequal to the task.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unequivocal",
+    "word": "Unequivocal",
+    "bengaliMeaningBook": "Unequivocal এর বৈশিষ্ট্য হলো Clear.",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Admitting of no doubt or misunderstanding; having only one meaning or interpretation and leading to only one conclusion.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ˌʌnɪkwˈɪvəkəl/",
+    "wordFamily": [
+      "unequivocalness",
+      "unambiguity"
+    ],
+    "synonyms": [
+      "univocal",
+      "unambiguous",
+      "definitive"
+    ],
+    "antonyms": [
+      "equivocal"
+    ],
+    "exampleSentence": "Unequivocal evidence.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unfathomable",
+    "word": "Unfathomable",
+    "bengaliMeaningBook": "অতল/গভীর",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Resembling an abyss in depth; so deep as to be unmeasurable.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənfˈæðəməbəl/",
+    "wordFamily": [
+      "abysm",
+      "abyss"
+    ],
+    "synonyms": [
+      "abysmal",
+      "abyssal"
+    ],
+    "antonyms": [
+      "fathomable"
+    ],
+    "exampleSentence": "The abyssal depths of the ocean.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unfeigned",
+    "word": "Unfeigned",
+    "bengaliMeaningBook": "অকৃত্রিম; অকপট",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not pretended; sincerely felt or expressed.",
+    "partOfSpeech": "Adjective",
+    "ipa": "",
+    "wordFamily": [
+      "genuineness"
+    ],
+    "synonyms": [
+      "genuine",
+      "true"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Her interest in people was unfeigned.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unfounded",
+    "word": "Unfounded",
+    "bengaliMeaningBook": "অমূল; ভিত্তিহীন; নির্মূল",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Without a basis in reason or fact.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənfˈaʊndɪd/",
+    "wordFamily": [
+      "idleness"
+    ],
+    "synonyms": [
+      "baseless",
+      "groundless",
+      "idle",
+      "unwarranted",
+      "wild"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Unfounded suspicions.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unfriendly",
+    "word": "Unfriendly",
+    "bengaliMeaningBook": "বিরাগপূর্ণ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not easy to understand or use.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənfrˈɛndliː/",
+    "wordFamily": [
+      "unfriendliness",
+      "enmity"
+    ],
+    "synonyms": [
+      "inimical"
+    ],
+    "antonyms": [
+      "friendly"
+    ],
+    "exampleSentence": "User-unfriendly.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "uniformity",
+    "word": "Uniformity",
+    "bengaliMeaningBook": "একমত হওয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A condition in which everything is regular and unvarying.",
+    "partOfSpeech": "Noun",
+    "ipa": "/jˌuːnəfˈɔːrmətiː/",
+    "wordFamily": [
+      "uniform"
+    ],
+    "synonyms": [
+      "uniformness"
+    ],
+    "antonyms": [
+      "nonuniformity"
+    ],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "unimaginable",
+    "word": "Unimaginable",
+    "bengaliMeaningBook": "অকল্পনীয়",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Totally unlikely.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ˌʌnɪmˈædʒɪnəbəl/",
+    "wordFamily": [
+      "impossibleness",
+      "inconceivableness",
+      "inconceivability"
+    ],
+    "synonyms": [
+      "impossible",
+      "inconceivable",
+      "out of the question"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unlimited",
+    "word": "Unlimited",
+    "bengaliMeaningBook": "সীমিত নয় এমন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Having no limits in range or scope; - Philip Rahv.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənlˈɪmətəd/",
+    "wordFamily": [
+      "limitlessness"
+    ],
+    "synonyms": [
+      "limitless",
+      "inexhaustible",
+      "outright",
+      "straight-out"
+    ],
+    "antonyms": [
+      "limited"
+    ],
+    "exampleSentence": "To start with a theory of unlimited freedom is to end up with unlimited despotism.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unpalatable",
+    "word": "Unpalatable",
+    "bengaliMeaningBook": "স্বাদহীন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not pleasant or acceptable to the taste or mind.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənpˈælətəbəl/",
+    "wordFamily": [
+      "unpalatableness",
+      "unpalatability"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "palatable"
+    ],
+    "exampleSentence": "An unpalatable meal.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unpredictable",
+    "word": "Unpredictable",
+    "bengaliMeaningBook": "খেয়ালী",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Unknown in advance.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ˌʌnprɪdˈɪktəbəl/",
+    "wordFamily": [
+      "unpredictability",
+      "irregularity"
+    ],
+    "synonyms": [
+      "Whimsical",
+      "irregular"
+    ],
+    "antonyms": [
+      "predictable"
+    ],
+    "exampleSentence": "An unpredictable (or indeterminable) future.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unreadable",
+    "word": "Unreadable",
+    "bengaliMeaningBook": "অপাঠ্য",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not easily deciphered.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənrˈiːdəbəl/",
+    "wordFamily": [
+      "unclearness"
+    ],
+    "synonyms": [
+      "indecipherable",
+      "unclear",
+      "undecipherable"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Indecipherable handwriting.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unruly",
+    "word": "Unruly",
+    "bengaliMeaningBook": "অভদ্র।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Noisy and lacking in restraint or discipline.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənrˈuːliː/",
+    "wordFamily": [
+      "boisterousness",
+      "unruliness",
+      "disobedience",
+      "disobey"
+    ],
+    "synonyms": [
+      "boisterous",
+      "rambunctious",
+      "robustious",
+      "rumbustious",
+      "disobedient"
+    ],
+    "antonyms": [],
+    "exampleSentence": "An unruly class.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unsuitable",
+    "word": "Unsuitable",
+    "bengaliMeaningBook": "অনুপযুক্ত, অযোগ্য",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not meant or adapted for a particular purpose.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənsˈuːtəbəl/",
+    "wordFamily": [
+      "unsuitableness",
+      "unsuitability",
+      "inapplicability"
+    ],
+    "synonyms": [
+      "inapplicable"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A solvent unsuitable for use on wood surfaces.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "untamed",
+    "word": "Untamed",
+    "bengaliMeaningBook": "বন্য, অশান্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "In a natural state; not tamed or domesticated or cultivated.",
+    "partOfSpeech": "Adjective",
+    "ipa": "",
+    "wordFamily": [
+      "wild",
+      "wilderness"
+    ],
+    "synonyms": [
+      "wild"
+    ],
+    "antonyms": [
+      "tame"
+    ],
+    "exampleSentence": "Wild geese.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "untenable",
+    "word": "Untenable",
+    "bengaliMeaningBook": "টিকিয়ে রাখা যায় না এমন।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(of theories etc) incapable of being defended or justified.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/əntˈɛnəbəl/",
+    "wordFamily": [],
+    "synonyms": [
+      "indefensible"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unthoughtful",
+    "word": "Unthoughtful",
+    "bengaliMeaningBook": "চিন্তার উদ্রেক করে না এমন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not exhibiting or characterized by careful thought.",
+    "partOfSpeech": "Adjective",
+    "ipa": "",
+    "wordFamily": [
+      "unthoughtfulness"
+    ],
+    "synonyms": [
+      "unreflective",
+      "unthinking"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unwanted",
+    "word": "Unwanted",
+    "bengaliMeaningBook": "যা চাওয়া হয় না",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not wanted; not needed.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənwˈɔːntɪd/",
+    "wordFamily": [
+      "undesirable",
+      "undesirability"
+    ],
+    "synonyms": [
+      "undesirable"
+    ],
+    "antonyms": [
+      "wanted",
+      "desirable"
+    ],
+    "exampleSentence": "Tried to give away unwanted kittens.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unwilling",
+    "word": "Unwilling",
+    "bengaliMeaningBook": "অনিচ্ছুক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not disposed or inclined toward.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənwˈɪlɪŋ/",
+    "wordFamily": [
+      "unwillingness"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "willing"
+    ],
+    "exampleSentence": "An unwilling assistant.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "unwitting",
+    "word": "Unwitting",
+    "bengaliMeaningBook": "অনিচ্ছাকৃত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Not done with purpose or intent.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ənwˈɪtɪŋ/",
+    "wordFamily": [
+      "ignorance",
+      "unknowing",
+      "unknowingness"
+    ],
+    "synonyms": [
+      "unintentional",
+      "unplanned",
+      "ignorant",
+      "unknowledgeable",
+      "unknowing"
+    ],
+    "antonyms": [
+      "witting"
+    ],
+    "exampleSentence": "An unwitting mistake may be overlooked.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "urbane",
+    "word": "Urbane",
+    "bengaliMeaningBook": "সুসংস্কৃত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Showing a high degree of refinement and the assurance that comes from wide social experience.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/ərbˈeɪn/",
+    "wordFamily": [
+      "urbanity"
+    ],
+    "synonyms": [
+      "polished",
+      "refined",
+      "svelte"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Maintained an urbane tone in his letters.",
+    "difficulty": "easy",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "urgency",
+    "word": "Urgency",
+    "bengaliMeaningBook": "জরুরী",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Pressing importance requiring speedy action.",
+    "partOfSpeech": "Noun",
+    "ipa": "/ˈɜːrdʒənsiː/",
+    "wordFamily": [
+      "urgent"
+    ],
+    "synonyms": [
+      "Pressing"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The urgency of his need.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "usurp",
+    "word": "Usurp",
+    "bengaliMeaningBook": "জবর দখল/ অন্যায়ভাবে দখল করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Seize and take control without authority and possibly with force; take as one's right or possession.",
+    "partOfSpeech": "Verb",
+    "ipa": "/jˌuːsˈɜːrp/",
+    "wordFamily": [
+      "assumption",
+      "usurpation",
+      "usurper",
+      "takeover"
+    ],
+    "synonyms": [
+      "assume",
+      "seize",
+      "take over",
+      "arrogate"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He usurped my rights.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "usury",
+    "word": "Usury",
+    "bengaliMeaningBook": "অতিরিক্ত সুদ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "An exorbitant or unlawful rate of interest.",
+    "partOfSpeech": "Noun",
+    "ipa": "/jˈuːʒəriː/",
+    "wordFamily": [
+      "usurious"
+    ],
+    "synonyms": [
+      "vigorish"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "utopia",
+    "word": "Utopia",
+    "bengaliMeaningBook": "যেখানে সবকিছু Perfect হিসেবে কল্পনা করা হয়",
+    "englishNoteBook": "= An ideal society = A place of ideal peace and happiness.",
+    "wnMatched": true,
+    "englishDefinition": "A book written by Sir Thomas More (1516) describing the perfect society on an imaginary island.",
+    "partOfSpeech": "Noun",
+    "ipa": "/juːtˈoʊpiːə/",
+    "wordFamily": [
+      "Utopian"
+    ],
+    "synonyms": [
+      "A place of ideal peace and happiness",
+      "An ideal society",
+      "Zion",
+      "Sion"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "vacillate",
+    "word": "Vacillate",
+    "bengaliMeaningBook": "দ্বিধা করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Be undecided about something; waver between conflicting positions or courses of action.",
+    "partOfSpeech": "Verb",
+    "ipa": "/vˈæsəlˌeɪt/",
+    "wordFamily": [
+      "vacillant",
+      "vacillation",
+      "vacillator",
+      "oscillation"
+    ],
+    "synonyms": [
+      "hover",
+      "vibrate",
+      "oscillate",
+      "fluctuate",
+      "waver"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The line on the monitor vacillated.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "vacillation",
+    "word": "Vacillation",
+    "bengaliMeaningBook": "দ্বিধা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Indecision in speech or action.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vˌæsəlˈeɪʃən/",
+    "wordFamily": [
+      "hesitate",
+      "vacillate",
+      "waver",
+      "swing"
+    ],
+    "synonyms": [
+      "hesitation",
+      "wavering",
+      "swing",
+      "swinging"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "validate",
+    "word": "Validate",
+    "bengaliMeaningBook": "যথার্থতা সমর্থন করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Declare or make legally valid.",
+    "partOfSpeech": "Verb",
+    "ipa": "/vˈælədeɪt/",
+    "wordFamily": [
+      "formalization",
+      "formalisation",
+      "validatory",
+      "validation"
+    ],
+    "synonyms": [
+      "formalize",
+      "formalise"
+    ],
+    "antonyms": [
+      "invalidate"
+    ],
+    "exampleSentence": "Validate a ticket.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "vanishing",
+    "word": "Vanishing",
+    "bengaliMeaningBook": "হারিয়ে যাওয়া, শেষ হওয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Get lost, as without warning or explanation.",
+    "partOfSpeech": "Verb",
+    "ipa": "/vˈænɪʃɪŋ/",
+    "wordFamily": [
+      "disappearance",
+      "disappearing",
+      "vanisher",
+      "vanish"
+    ],
+    "synonyms": [
+      "disappear",
+      "vanish",
+      "go away"
+    ],
+    "antonyms": [
+      "appear"
+    ],
+    "exampleSentence": "He disappeared without a trace.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "vantage",
+    "word": "Vantage",
+    "bengaliMeaningBook": "এমন এক জায়গা যেখান থেকে কোন কাজ করতে সুবিধা হয়",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The quality of having a superior or more favorable position.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vˈæntədʒ/",
+    "wordFamily": [
+      "advantageous",
+      "advantage"
+    ],
+    "synonyms": [
+      "advantage"
+    ],
+    "antonyms": [
+      "disadvantage"
+    ],
+    "exampleSentence": "The experience gave him the advantage over me.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "vaporize",
+    "word": "Vaporize",
+    "bengaliMeaningBook": "বাষ্পে পরিণত করা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Kill with or as if with a burst of gunfire or electric current or as if by shooting.",
+    "partOfSpeech": "Verb",
+    "ipa": "/vˈeɪpərˌaɪz/",
+    "wordFamily": [
+      "zapper",
+      "gasification",
+      "gas",
+      "vaporizable"
+    ],
+    "synonyms": [
+      "zap",
+      "gasify",
+      "vaporise",
+      "aerify",
+      "evaporate"
+    ],
+    "antonyms": [],
+    "exampleSentence": "In this computer game, space travellers are vaporized by aliens.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "variety",
+    "word": "Variety",
+    "bengaliMeaningBook": "বিভিন্ন প্রকার",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A collection containing a variety of sorts of things.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vərˈaɪətiː/",
+    "wordFamily": [
+      "mix",
+      "motley",
+      "diverse",
+      "diversify"
+    ],
+    "synonyms": [
+      "assortment",
+      "mixture",
+      "mixed bag",
+      "miscellany",
+      "miscellanea"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He had a variety of disorders.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "various",
+    "word": "Various",
+    "bengaliMeaningBook": "নানাবিধ; বহুমুখী; নানারকম",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Of many different kinds purposefully arranged but lacking any uniformity.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈɛriːəs/",
+    "wordFamily": [
+      "diversity"
+    ],
+    "synonyms": [
+      "assorted",
+      "respective",
+      "several",
+      "diverse"
+    ],
+    "antonyms": [],
+    "exampleSentence": "His disguises are many and various.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "vary",
+    "word": "Vary",
+    "bengaliMeaningBook": "ভিন্ন; পরিবর্তন করা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Become different in some particular way, without permanently losing one's or its former characteristics or essence.",
+    "partOfSpeech": "Verb",
+    "ipa": "/vˈɛriː/",
+    "wordFamily": [
+      "change",
+      "variable",
+      "variant",
+      "variation"
+    ],
+    "synonyms": [
+      "change",
+      "alter",
+      "variegate",
+      "motley"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Prices vary.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "velocity",
+    "word": "Velocity",
+    "bengaliMeaningBook": "বেগ।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Distance travelled per unit time.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vəlˈɑːsətiː/",
+    "wordFamily": [
+      "speedy",
+      "speed"
+    ],
+    "synonyms": [
+      "Speed",
+      "speed"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "venation",
+    "word": "Venation",
+    "bengaliMeaningBook": "শিরাবিন্যাস",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(botany) the arrangement of veins in a leaf.",
+    "partOfSpeech": "Noun",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [
+      "venous blood system"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "veneer",
+    "word": "Veneer",
+    "bengaliMeaningBook": "মুখোশ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Cover with veneer.",
+    "partOfSpeech": "Verb",
+    "ipa": "/vənˈɪr/",
+    "wordFamily": [
+      "veneering",
+      "face"
+    ],
+    "synonyms": [
+      "veneering",
+      "facing"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Veneer the furniture to protect it.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "venerate",
+    "word": "Venerate",
+    "bengaliMeaningBook": "শ্রদ্ধা করা, সম্মান",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Regard with feelings of respect and reverence; consider hallowed or exalted or be in awe of.",
+    "partOfSpeech": "Verb",
+    "ipa": "/vˈɛnərˌeɪt/",
+    "wordFamily": [
+      "reverence",
+      "fear",
+      "reverent",
+      "veneration"
+    ],
+    "synonyms": [
+      "Respect",
+      "reverence",
+      "fear",
+      "revere"
+    ],
+    "antonyms": [],
+    "exampleSentence": "We venerate genius.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "venturesome",
+    "word": "Venturesome",
+    "bengaliMeaningBook": "সাহসী।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Disposed to venture or take risks.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈɛntʃərsəm/",
+    "wordFamily": [
+      "audacity",
+      "audaciousness",
+      "venturesomeness",
+      "venture"
+    ],
+    "synonyms": [
+      "Valorous",
+      "Spunky",
+      "Plucky",
+      "audacious",
+      "daring"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A venturesome investor.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "veranda",
+    "word": "Veranda",
+    "bengaliMeaningBook": "আর Room এর চেয়ে ছোট Veranda",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A porch along the outside of a building (sometimes partly enclosed).",
+    "partOfSpeech": "Noun",
+    "ipa": "/vərˈændə/",
+    "wordFamily": [],
+    "synonyms": [
+      "verandah",
+      "gallery"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "verbal",
+    "word": "Verbal",
+    "bengaliMeaningBook": "শব্দঘটিত, বাচক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Communicated in the form of words.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈɜːrbəl/",
+    "wordFamily": [
+      "verb"
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "Verbal imagery.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "verbatim",
+    "word": "Verbatim",
+    "bengaliMeaningBook": "আক্ষরিক; অক্ষরে অক্ষরে",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "In precisely the same words used by a writer or speaker.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vərbˈeɪtəm/",
+    "wordFamily": [],
+    "synonyms": [
+      "direct",
+      "word for word"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Repeated their dialog verbatim.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "verbose",
+    "word": "Verbose",
+    "bengaliMeaningBook": "শব্দবহুল",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Using or containing too many words.",
+    "partOfSpeech": "Adjective",
+    "ipa": "",
+    "wordFamily": [
+      "long-windedness",
+      "tediousness",
+      "verboseness",
+      "verbosity"
+    ],
+    "synonyms": [
+      "long-winded",
+      "tedious",
+      "windy",
+      "wordy"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Verbose and ineffective instructional methods.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "verdict",
+    "word": "Verdict",
+    "bengaliMeaningBook": "কোন রায় দেয়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(law) the findings of a jury on issues of fact submitted to it for decision; can be used in formulating a judgment.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vˈɜːrdɪkt/",
+    "wordFamily": [],
+    "synonyms": [
+      "finding of fact"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "verified",
+    "word": "Verified",
+    "bengaliMeaningBook": "নিশ্চিত করা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Confirm the truth of.",
+    "partOfSpeech": "Verb",
+    "ipa": "/vˈɛrəfˌaɪd/",
+    "wordFamily": [
+      "verificatory",
+      "verifiable",
+      "verification",
+      "verifier"
+    ],
+    "synonyms": [
+      "verify",
+      "control",
+      "affirm",
+      "assert",
+      "avow"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Please verify that the doors are closed.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "versatile",
+    "word": "Versatile",
+    "bengaliMeaningBook": "বহুমুখী বিষয়ে দক্ষ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Having great diversity or variety.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈɜːrsətəl/",
+    "wordFamily": [
+      "versatility"
+    ],
+    "synonyms": [
+      "various"
+    ],
+    "antonyms": [],
+    "exampleSentence": "His vast and versatile erudition.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "versatility",
+    "word": "Versatility",
+    "bengaliMeaningBook": "বহুমুখী।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Having a wide variety of skills.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vˌɜːrsətˈɪlətiː/",
+    "wordFamily": [
+      "versatile"
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "vicariously",
+    "word": "Vicariously",
+    "bengaliMeaningBook": "অন্যের বর্ণনা, লেখা বা কথা শুনে পরোক্ষভাবে কোন কিছু অনুভব করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Indirectly, as, by, or through a substitute.",
+    "partOfSpeech": "Adverb",
+    "ipa": "/vaɪkˈɛriːəsliː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "She enjoyed the wedding vicariously.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "vicious",
+    "word": "Vicious",
+    "bengaliMeaningBook": "দূষিত, কুলষিত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "(of persons or their actions) able or disposed to inflict pain or suffering.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈɪʃəs/",
+    "wordFamily": [
+      "barbarousness",
+      "brutality",
+      "cruelness",
+      "savage"
+    ],
+    "synonyms": [
+      "barbarous",
+      "brutal",
+      "cruel",
+      "fell",
+      "roughshod"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Vicious kicks.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "view through",
+    "word": "View through",
+    "bengaliMeaningBook": "কোনো কিছুর ভেতর দিয়ে দেখা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/vjˈuː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "vigilant",
+    "word": "Vigilant",
+    "bengaliMeaningBook": "সতর্ক।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Carefully observant or attentive; on the lookout for possible danger.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈɪdʒələnt/",
+    "wordFamily": [
+      "vigilance",
+      "wakefulness"
+    ],
+    "synonyms": [
+      "argus-eyed",
+      "open-eyed",
+      "wakeful"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The vigilant eye of the town watch.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "vigor",
+    "word": "Vigor",
+    "bengaliMeaningBook": "শারীরিক বা মানসিক শক্তি।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Forceful exertion.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vˈɪɡər/",
+    "wordFamily": [
+      "energetic",
+      "energize",
+      "vigorous",
+      "zippy"
+    ],
+    "synonyms": [
+      "energy",
+      "vigour",
+      "zip",
+      "muscularity",
+      "vim"
+    ],
+    "antonyms": [],
+    "exampleSentence": "He plays tennis with great energy.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "vigorous exercise",
+    "word": "Vigorous exercise",
+    "bengaliMeaningBook": "সেই ব্যায়াম যা করতে প্রচুর পরিশ্রম করতে হয়, শরীরে অনেক ঘাম ঝড়ে",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/vˈɪɡərəs/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "vindictive",
+    "word": "Vindictive",
+    "bengaliMeaningBook": "হিংসাত্মক।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Disposed to seek revenge or intended for revenge; - Shakespeare; - M.R.Cohen.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vɪndˈɪktɪv/",
+    "wordFamily": [
+      "vindictiveness",
+      "vengefulness",
+      "spitefulness"
+    ],
+    "synonyms": [
+      "revengeful",
+      "vengeful",
+      "despiteful",
+      "spiteful"
+    ],
+    "antonyms": [],
+    "exampleSentence": "More vindictive than jealous love.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "violent",
+    "word": "Violent",
+    "bengaliMeaningBook": "প্রচণ্ড; প্রবল; তীব্র; হিংস্র; উগ্র",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Acting with or marked by or resulting from great force or energy or emotional intensity.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈaɪələnt/",
+    "wordFamily": [
+      "violence",
+      "wildness"
+    ],
+    "synonyms": [
+      "wild"
+    ],
+    "antonyms": [
+      "nonviolent"
+    ],
+    "exampleSentence": "A violent attack.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "violet",
+    "word": "Violet",
+    "bengaliMeaningBook": "মিষ্টি স্বাদযুক্ত Blue / White Flower",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Any of numerous low-growing violas with small flowers.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vˈaɪəlɪt/",
+    "wordFamily": [
+      "purple",
+      "purpleness"
+    ],
+    "synonyms": [
+      "reddish blue",
+      "purple",
+      "purplish"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "virtuosity",
+    "word": "Virtuosity",
+    "bengaliMeaningBook": "অত্যন্ত দক্ষ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Technical skill or fluency or style exhibited by a virtuoso.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vərtʃuːˈɑːsɪtiː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "visible",
+    "word": "Visible",
+    "bengaliMeaningBook": "দৃশ্যমান।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Capable of being seen; or open to easy view.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈɪzəbəl/",
+    "wordFamily": [
+      "visibleness",
+      "visibility"
+    ],
+    "synonyms": [
+      "seeable"
+    ],
+    "antonyms": [
+      "invisible"
+    ],
+    "exampleSentence": "A visible object.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "vitality",
+    "word": "Vitality",
+    "bengaliMeaningBook": "প্রাণশক্তি/ জীবনীশক্তি",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A healthy capacity for vigorous activity.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vaɪtˈælətiː/",
+    "wordFamily": [
+      "energetic",
+      "energize",
+      "vital"
+    ],
+    "synonyms": [
+      "energy",
+      "vim",
+      "verve",
+      "animation"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The vitality of a seed.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "vociferous",
+    "word": "Vociferous",
+    "bengaliMeaningBook": "শব্দবহুল।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Conspicuously and offensively loud; given to vehement outcry.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/voʊsˈɪfərəs/",
+    "wordFamily": [
+      "blatancy",
+      "clamor",
+      "stridency",
+      "stridence"
+    ],
+    "synonyms": [
+      "blatant",
+      "clamant",
+      "clamorous",
+      "strident"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A vociferous mob.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "volatile",
+    "word": "Volatile",
+    "bengaliMeaningBook": "পরিবর্তনশীল; চঞ্চল",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A volatile substance; a substance that changes readily from solid or liquid to a vapor.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vˈɑːlətəl/",
+    "wordFamily": [
+      "volatilize",
+      "volatility"
+    ],
+    "synonyms": [
+      "explosive"
+    ],
+    "antonyms": [
+      "nonvolatile"
+    ],
+    "exampleSentence": "It was heated to evaporate the volatiles.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "voluble",
+    "word": "Voluble",
+    "bengaliMeaningBook": "দ্রুতভাষী; গড় গড় করে কথা বলে",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Marked by a ready flow of speech.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈɑːljəbəl/",
+    "wordFamily": [
+      "volubility"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "taciturn"
+    ],
+    "exampleSentence": "She is an extremely voluble young woman who engages in soliloquies not conversations.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "volume",
+    "word": "Volume",
+    "bengaliMeaningBook": "পরিমাণ; আয়তন।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The amount of 3-dimensional space occupied by an object.",
+    "partOfSpeech": "Noun",
+    "ipa": "/vˈɑːljuːm/",
+    "wordFamily": [
+      "voluminous",
+      "bulky",
+      "booklet"
+    ],
+    "synonyms": [
+      "bulk",
+      "mass",
+      "book"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The gas expanded to twice its original volume.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "voluntary",
+    "word": "Voluntary",
+    "bengaliMeaningBook": "অবৈতনিক; স্বেচ্ছায়।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Of your own free will or design; done by choice; not forced or compelled.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/vˈɑːləntɛriː/",
+    "wordFamily": [
+      "volunteer"
+    ],
+    "synonyms": [
+      "volunteer",
+      "military volunteer"
+    ],
+    "antonyms": [
+      "involuntary",
+      "draftee"
+    ],
+    "exampleSentence": "Man is a voluntary agent.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "walk",
+    "word": "Walk",
+    "bengaliMeaningBook": "পায়চারা; পদচারণা; হাঁটাহাঁটি।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The act of traveling by foot.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈɔːk/",
+    "wordFamily": [],
+    "synonyms": [
+      "walking",
+      "base on balls",
+      "pass",
+      "manner of walking"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Walking is a healthy form of exercise.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "walk through wood",
+    "word": "Walk through wood",
+    "bengaliMeaningBook": "বনের ভিতর দিয়ে যাওয়া",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/wˈɔːk/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "wander",
+    "word": "Wander",
+    "bengaliMeaningBook": "উদ্দেশ্যহীনভাবে ভ্রমণ করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Move about aimlessly or without any destination, often in search of food or employment.",
+    "partOfSpeech": "Verb",
+    "ipa": "/wˈɑːndər/",
+    "wordFamily": [
+      "wanderer",
+      "wandering",
+      "stray",
+      "strayer"
+    ],
+    "synonyms": [
+      "roll",
+      "swan",
+      "stray",
+      "tramp",
+      "roam"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The wandering Jew.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "wanderlust",
+    "word": "Wanderlust",
+    "bengaliMeaningBook": "ভ্রমণপিপাসু",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Very strong or irresistible impulse to travel.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈɑːndərlˌʌst/",
+    "wordFamily": [],
+    "synonyms": [
+      "itchy feet"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "wanton",
+    "word": "Wanton",
+    "bengaliMeaningBook": "চরিত্রহীন, স্বেচ্ছাচারী, কৌতুকপ্রিয়, খেয়ালি",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Lewd or lascivious woman.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈɔːntən/",
+    "wordFamily": [
+      "trifling"
+    ],
+    "synonyms": [
+      "wanton away",
+      "trifle away",
+      "piddle",
+      "piddle away",
+      "trifle"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Wanton one's money away.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "warm compliment",
+    "word": "Warm compliment",
+    "bengaliMeaningBook": "উষ্ণ শুভকামনা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/wˈɔːrm/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "warranted",
+    "word": "Warranted",
+    "bengaliMeaningBook": "ন্যায্য হয়েছে/গ্যারান্টি দেয়া হয়েছে এমন",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Show to be reasonable or provide adequate ground for.",
+    "partOfSpeech": "Verb",
+    "ipa": "/wˈɔːrəntɪd/",
+    "wordFamily": [
+      "justificative",
+      "justificatory",
+      "justifiable",
+      "justification"
+    ],
+    "synonyms": [
+      "justify",
+      "warrant",
+      "guarantee"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The emergency does not warrant all of us buying guns.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "warranty",
+    "word": "Warranty",
+    "bengaliMeaningBook": "কর্তৃত্ব; গ্যারান্টি; বদলে দেবার প্রতিজ্ঞা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A written assurance that some product or service will be provided or will meet certain specifications.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈɔːrəntiː/",
+    "wordFamily": [
+      "guarantee",
+      "warrant"
+    ],
+    "synonyms": [
+      "guarantee",
+      "warrant",
+      "warrantee"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Communication"
+    ]
+  },
+  {
+    "key": "watchful",
+    "word": "Watchful",
+    "bengaliMeaningBook": "সতর্ক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Engaged in or accustomed to close observation.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/wˈɑːtʃfəl/",
+    "wordFamily": [
+      "alert",
+      "alertness",
+      "watchfulness",
+      "sleeplessness"
+    ],
+    "synonyms": [
+      "alert",
+      "insomniac",
+      "sleepless"
+    ],
+    "antonyms": [
+      "unalert"
+    ],
+    "exampleSentence": "Twenty watchful, weary, tedious nights.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "waver",
+    "word": "Waver",
+    "bengaliMeaningBook": "টলমল করতে করতে এদিক ওদিক দেখা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The act of pausing uncertainly.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈeɪvər/",
+    "wordFamily": [
+      "hesitate",
+      "falter",
+      "wave",
+      "hesitant"
+    ],
+    "synonyms": [
+      "hesitation",
+      "falter",
+      "faltering",
+      "hesitate",
+      "waffle"
+    ],
+    "antonyms": [],
+    "exampleSentence": "There was a hesitation in his speech.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "wayward",
+    "word": "Wayward",
+    "bengaliMeaningBook": "স্বেচ্ছাচারী",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Resistant to guidance or discipline.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/wˈeɪwərd/",
+    "wordFamily": [
+      "contrariness",
+      "perverseness",
+      "perversity"
+    ],
+    "synonyms": [
+      "contrary",
+      "obstinate",
+      "perverse"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Wayward behavior.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "weal and woe",
+    "word": "Weal and Woe",
+    "bengaliMeaningBook": "সুখ-দুঃখ",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [
+      "Joy and sorrow"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "weave",
+    "word": "Weave",
+    "bengaliMeaningBook": "বোনা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Create a piece of cloth by interlacing strands of fabric, such as wool or cotton.",
+    "partOfSpeech": "Verb",
+    "ipa": "/wˈiːv/",
+    "wordFamily": [
+      "weaver",
+      "weaving"
+    ],
+    "synonyms": [
+      "tissue",
+      "interweave"
+    ],
+    "antonyms": [
+      "unweave"
+    ],
+    "exampleSentence": "Tissue textiles.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "web",
+    "word": "Web",
+    "bengaliMeaningBook": "মাকড়সার জাল এর কেন্দ্র।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "An intricate network suggesting something that was formed by weaving or interweaving.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈɛb/",
+    "wordFamily": [
+      "webby",
+      "network",
+      "entangle"
+    ],
+    "synonyms": [
+      "network",
+      "entanglement"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The trees cast a delicate web of shadows over the lawn.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Objects & Craft"
+    ]
+  },
+  {
+    "key": "weight / ounce",
+    "word": "Weight / Ounce",
+    "bengaliMeaningBook": "আর Weight মাপা হয় Ounce এ।",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/wˈeɪt/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "weight : ounce",
+    "word": "weight : Ounce",
+    "bengaliMeaningBook": "weight এর একক Ounce",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The relative importance granted to something.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈeɪt/",
+    "wordFamily": [
+      "weighty"
+    ],
+    "synonyms": [
+      "weight",
+      "weightiness",
+      "free weight",
+      "exercising weight"
+    ],
+    "antonyms": [],
+    "exampleSentence": "His opinion carries great weight.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "welter",
+    "word": "Welter",
+    "bengaliMeaningBook": "গড়াগড়ি খাওয়া; বিশৃঙ্খলা; বিক্ষোভ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Toss, roll, or rise and fall in an uncontrolled way.",
+    "partOfSpeech": "Verb",
+    "ipa": "/wˈɛltər/",
+    "wordFamily": [
+      "wallow",
+      "clutter",
+      "jumble",
+      "muddle"
+    ],
+    "synonyms": [
+      "wallow",
+      "clutter",
+      "jumble",
+      "muddle",
+      "fuddle"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The shipwrecked survivors weltered in the sea for hours.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "whimsical",
+    "word": "Whimsical",
+    "bengaliMeaningBook": "খামখেয়ালীপূর্ণ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Determined by chance or impulse or whim rather than by necessity or reason.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/wˈɪmzɪkəl/",
+    "wordFamily": [
+      "caprice",
+      "capriciousness",
+      "impulsiveness",
+      "whimsy"
+    ],
+    "synonyms": [
+      "capricious",
+      "impulsive"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The victim of whimsical persecutions.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "white elephant",
+    "word": "White elephant",
+    "bengaliMeaningBook": "হাতি পোষা মানে অনেক দাম দিয়ে এমন জিনিস রাখা যা থেকে উপকার হয় না; অলাভজনক বিনিয়োগ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A valuable possession whose upkeep is excessively expensive.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈaɪt/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "wholesale",
+    "word": "Wholesale",
+    "bengaliMeaningBook": "পাইকারী",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Ignoring distinctions.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/hˈoʊlsˌeɪl/",
+    "wordFamily": [],
+    "synonyms": [
+      "sweeping"
+    ],
+    "antonyms": [
+      "retail"
+    ],
+    "exampleSentence": "Wholesale destruction.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "wick",
+    "word": "Wick",
+    "bengaliMeaningBook": "মোমের সলতে।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Any piece of cord that conveys liquid by capillary action.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈɪk/",
+    "wordFamily": [],
+    "synonyms": [
+      "taper"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The physician put a wick in the wound to drain it.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "wide",
+    "word": "Wide",
+    "bengaliMeaningBook": "প্রশস্ত",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Having great (or a certain) extent from one side to the other.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/wˈaɪd/",
+    "wordFamily": [
+      "wideness",
+      "broadness",
+      "extensiveness"
+    ],
+    "synonyms": [
+      "broad",
+      "across-the-board",
+      "all-embracing",
+      "all-encompassing",
+      "all-inclusive"
+    ],
+    "antonyms": [
+      "narrow"
+    ],
+    "exampleSentence": "Wide roads.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "widespread",
+    "word": "Widespread",
+    "bengaliMeaningBook": "চারিদিকে ছড়ানো",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Widely circulated or diffused.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/wˈaɪdsprˈɛd/",
+    "wordFamily": [],
+    "synonyms": [
+      "far-flung"
+    ],
+    "antonyms": [],
+    "exampleSentence": "A widespread doctrine.",
+    "difficulty": "hard",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "windfall",
+    "word": "Windfall",
+    "bengaliMeaningBook": "অপ্রত্যাশিতভাবে পাওয়া সুফল বিশেষ",
+    "englishNoteBook": "An unexpected piece of good fortune",
+    "wnMatched": true,
+    "englishDefinition": "A sudden happening that brings good fortune (as a sudden opportunity to make money).",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈɪndfˌɔːl/",
+    "wordFamily": [],
+    "synonyms": [
+      "boom",
+      "bonanza",
+      "gold rush",
+      "gravy",
+      "godsend"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The demand for testing has created a boom for those unregulated laboratories where boxes of specimen jars are processed like an assembly line.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "wire",
+    "word": "Wire",
+    "bengaliMeaningBook": "তার",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Ligament made of metal and used to fasten things or make cages or fences etc.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈaɪər/",
+    "wordFamily": [
+      "wiry",
+      "wirer",
+      "wiring"
+    ],
+    "synonyms": [
+      "conducting wire"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Wire the addition to the house.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "wisdom",
+    "word": "Wisdom",
+    "bengaliMeaningBook": "জ্ঞান, প্রজ্ঞা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Accumulated knowledge or erudition or enlightenment.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈɪzdəm/",
+    "wordFamily": [
+      "wise",
+      "sapient"
+    ],
+    "synonyms": [
+      "wiseness",
+      "sapience"
+    ],
+    "antonyms": [
+      "folly"
+    ],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "with hold",
+    "word": "With hold",
+    "bengaliMeaningBook": "স্থগিত রাখা, আটকে রাখা",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/wˈɪð/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "withhold",
+    "word": "Withhold",
+    "bengaliMeaningBook": "পেছনে টেনে রাখা; আটকিয়ে রাখা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Hold back; refuse to hand over or share.",
+    "partOfSpeech": "Verb",
+    "ipa": "/wɪθhˈoʊld/",
+    "wordFamily": [
+      "withholder",
+      "withholding",
+      "deductible"
+    ],
+    "synonyms": [
+      "keep back",
+      "deduct",
+      "recoup"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The father is withholding the allowance until the son cleans his room.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "wonder",
+    "word": "Wonder",
+    "bengaliMeaningBook": "বিস্ময়",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Something that causes feelings of wonder.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈʌndər/",
+    "wordFamily": [
+      "wondrous",
+      "marvelous",
+      "marvellous",
+      "marvel"
+    ],
+    "synonyms": [
+      "marvel",
+      "wonderment",
+      "admiration",
+      "inquire",
+      "enquire"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The wonders of modern science.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "work at home",
+    "word": "Work at home",
+    "bengaliMeaningBook": "বাসাবাড়ির ছোট খাটো কাজ",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/wˈɜːrk/",
+    "wordFamily": [],
+    "synonyms": [
+      "Chores"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "worldly",
+    "word": "Worldly",
+    "bengaliMeaningBook": "জাগতিক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Characteristic of or devoted to the temporal world as opposed to the spiritual world.",
+    "partOfSpeech": "Adjective",
+    "ipa": "/wˈɜːrldliː/",
+    "wordFamily": [
+      "worldliness",
+      "world"
+    ],
+    "synonyms": [
+      "secular",
+      "temporal",
+      "blase"
+    ],
+    "antonyms": [
+      "unworldly"
+    ],
+    "exampleSentence": "Worldly goods and advancement.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "worry",
+    "word": "Worry",
+    "bengaliMeaningBook": "উদ্বেগ, আকুলতা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Something or someone that causes anxiety; a source of unhappiness.",
+    "partOfSpeech": "Noun",
+    "ipa": "/wˈɜːriː/",
+    "wordFamily": [
+      "concern",
+      "vex",
+      "trouble",
+      "worriment"
+    ],
+    "synonyms": [
+      "concern",
+      "headache",
+      "vexation",
+      "trouble"
+    ],
+    "antonyms": [],
+    "exampleSentence": "It's a major worry.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "worsen",
+    "word": "Worsen",
+    "bengaliMeaningBook": "খারাপ করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Grow worse.",
+    "partOfSpeech": "Verb",
+    "ipa": "/wˈɜːrsən/",
+    "wordFamily": [
+      "worsening",
+      "decline",
+      "declension",
+      "declination"
+    ],
+    "synonyms": [
+      "decline",
+      "aggravate",
+      "exacerbate",
+      "exasperate"
+    ],
+    "antonyms": [
+      "better"
+    ],
+    "exampleSentence": "Conditions in the slum worsened.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "worship",
+    "word": "Worship",
+    "bengaliMeaningBook": "প্রকাশ করা হয়; পূজা করা; উপসানা করা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Love unquestioningly and uncritically or to excess; venerate as an idol.",
+    "partOfSpeech": "Verb",
+    "ipa": "/wˈɜːrʃəp/",
+    "wordFamily": [
+      "idolization",
+      "idolizer",
+      "idol",
+      "idolisation"
+    ],
+    "synonyms": [
+      "idolize",
+      "idolise",
+      "hero-worship",
+      "revere"
+    ],
+    "antonyms": [],
+    "exampleSentence": "Many Hindus worship Shiva.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Action & Change"
+    ]
+  },
+  {
+    "key": "worthy of",
+    "word": "Worthy of",
+    "bengaliMeaningBook": "যোগ্য",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "/wˈɜːrðiː/",
+    "wordFamily": [],
+    "synonyms": [],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Idioms & Phrasal Verbs"
+    ]
+  },
+  {
+    "key": "wrath",
+    "word": "Wrath",
+    "bengaliMeaningBook": "রাগ, তীব্র ক্রোধ।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Intense anger (usually on an epic scale).",
+    "partOfSpeech": "Noun",
+    "ipa": "/rˈæθ/",
+    "wordFamily": [
+      "angry",
+      "anger"
+    ],
+    "synonyms": [
+      "anger",
+      "ire",
+      "ira"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Mind & Behavior"
+    ]
+  },
+  {
+    "key": "wreck",
+    "word": "Wreck",
+    "bengaliMeaningBook": "ধ্বংস, বিনাশ",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "Something or someone that has suffered ruin or dilapidation.",
+    "partOfSpeech": "Noun",
+    "ipa": "/rˈɛk/",
+    "wordFamily": [
+      "crash",
+      "shipwreck"
+    ],
+    "synonyms": [
+      "Destroy",
+      "crash",
+      "shipwreck"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The house was a wreck when they bought it.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Qualities & States"
+    ]
+  },
+  {
+    "key": "yelding",
+    "word": "Yelding",
+    "bengaliMeaningBook": "সহজেই মেনে নেয় এমন।",
+    "englishNoteBook": "",
+    "wnMatched": false,
+    "englishDefinition": "",
+    "partOfSpeech": "",
+    "ipa": "",
+    "wordFamily": [],
+    "synonyms": [
+      "Acquiescent"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "yield",
+    "word": "Yield",
+    "bengaliMeaningBook": "আত্মসমর্পণ করা।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The income or profit arising from such transactions as the sale of land or other property.",
+    "partOfSpeech": "Noun",
+    "ipa": "/jˈiːld/",
+    "wordFamily": [
+      "return",
+      "take",
+      "output"
+    ],
+    "synonyms": [
+      "return",
+      "issue",
+      "take",
+      "takings",
+      "proceeds"
+    ],
+    "antonyms": [],
+    "exampleSentence": "The average return was about 5%.",
+    "difficulty": "medium",
+    "topicTags": [
+      "Finance & Quantity"
+    ]
+  },
+  {
+    "key": "yolk",
+    "word": "Yolk",
+    "bengaliMeaningBook": "ডিমের কুসুম।",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The yellow spherical part of an egg that is surrounded by the albumen.",
+    "partOfSpeech": "Noun",
+    "ipa": "/jˈoʊk/",
+    "wordFamily": [],
+    "synonyms": [
+      "egg yolk",
+      "vitellus"
+    ],
+    "antonyms": [],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "zealot",
+    "word": "Zealot",
+    "bengaliMeaningBook": "অন্ধ সমর্থক",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "A member of an ancient Jewish sect in Judea in the first century who fought to the death against the Romans and who killed or persecuted Jews who collaborated with the Romans.",
+    "partOfSpeech": "Noun",
+    "ipa": "/zˈɛlət/",
+    "wordFamily": [
+      "partisanship"
+    ],
+    "synonyms": [
+      "partisan",
+      "drumbeater"
+    ],
+    "antonyms": [
+      "nonpartisan"
+    ],
+    "exampleSentence": "",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  },
+  {
+    "key": "zenith",
+    "word": "Zenith",
+    "bengaliMeaningBook": "চূড়া",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "The point above the observer that is directly opposite the nadir on the imaginary sphere against which celestial bodies appear to be projected.",
+    "partOfSpeech": "Noun",
+    "ipa": "/zˈiːnəθ/",
+    "wordFamily": [
+      "zenithal"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "nadir"
+    ],
+    "exampleSentence": "",
+    "difficulty": "easy",
+    "topicTags": [
+      "Bank Exam Core"
+    ]
+  },
+  {
+    "key": "zoology",
+    "word": "Zoology",
+    "bengaliMeaningBook": "প্রাণীবিদ্যা",
+    "englishNoteBook": "",
+    "wnMatched": true,
+    "englishDefinition": "All the animal life in a particular region or period.",
+    "partOfSpeech": "Noun",
+    "ipa": "/zoʊˈɑːlədʒiː/",
+    "wordFamily": [
+      "zoological",
+      "zoologist"
+    ],
+    "synonyms": [
+      "fauna",
+      "zoological science"
+    ],
+    "antonyms": [
+      "flora"
+    ],
+    "exampleSentence": "The zoology of the Pliocene epoch.",
+    "difficulty": "medium",
+    "topicTags": [
+      "People & Society"
+    ]
+  }
+]

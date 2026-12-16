@@ -1,0 +1,2816 @@
+{
+  "batch": "book2_e",
+  "pdfPages": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50],
+  "trailingNote": "Q.908 stem, options, answer key ('ans. D'), and partial S: table (Admonition, Warning, Threat) appear at the bottom of Book p. 163 (PDF p. 50R); any remaining S: solution continues onto Book p. 164 (PDF p. 51L).",
+  "exams": [
+    {
+      "examIndex": "b2-e1",
+      "continuationOfExam": "Sonali Bank Ltd. Officer and Officer (Cash) – 2013",
+      "originalHeading": "Sonali Bank Ltd. Officer and Officer (Cash) – 2013 (cont.)",
+      "normalizedExamName": "Sonali Bank Ltd. Officer and Officer (Cash) – 2013",
+      "organization": "Sonali Bank Ltd.",
+      "position": "Officer and Officer (Cash)",
+      "year": 2013,
+      "bankType": "govt_bank",
+      "pdfPages": [41],
+      "bookPages": ["144"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q802",
+          "originalNumber": "802",
+          "pdfPage": 41,
+          "bookPage": "144",
+          "solutionPdfPage": 41,
+          "direction": "",
+          "questionText": "I was ____ surprised sometime ago to ____ a greeting card from a stranger in Dhaka.",
+          "targetWord": "pleasantly, receive",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "wonderfully, present" },
+            { "key": "b", "text": "pleasantly, receive" },
+            { "key": "c", "text": "rudely, send" },
+            { "key": "d", "text": "pleasantly, accept" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Continues under the heading 'Sonali Bank Ltd. Officer and Officer (Cash) – 2013' from Book p. 143 (PDF p. 40R).",
+          "solutionTable": [],
+          "solutionExplanation": "২য় অংশে অপরিচিতর কাছ থেকে Greeting Card পাওয়ার কথা বলা হয়েছে। নিশ্চয়ই বুঝতে পারছেন অপরিচিতর কাছ থেকে উপহার কার্ড পেলে মানুষ Surprised হয়। আর যেহেতু Greeting Card হলো সম্ভাষণের Card, তাই Pleasantly surprised হবে।"
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e2",
+      "originalHeading": "Sonali Bank Ltd. Senior officer – 2013",
+      "normalizedExamName": "Sonali Bank Ltd. Senior Officer – 2013",
+      "organization": "Sonali Bank Ltd.",
+      "position": "Senior Officer",
+      "year": 2013,
+      "bankType": "govt_bank",
+      "pdfPages": [41],
+      "bookPages": ["144"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q803",
+          "originalNumber": "803",
+          "pdfPage": 41,
+          "bookPage": "144",
+          "solutionPdfPage": 41,
+          "direction": "",
+          "questionText": "Which of the following is a synonym of acceleration?",
+          "targetWord": "acceleration",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "Hastening" },
+            { "key": "b", "text": "Slackening" },
+            { "key": "c", "text": "Braking" },
+            { "key": "d", "text": "Slowing down" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Braking", "meaning": "গতিরোধ", "synonym": "" },
+            { "word": "Slackening", "meaning": "ঝিমুনি", "synonym": "" }
+          ],
+          "solutionExplanation": "Acceleration ও Hastening সমার্থক শব্দ যার মানে হচ্ছে দ্রুত চলা।"
+        },
+        {
+          "uniqueKey": "b2-q804",
+          "originalNumber": "804",
+          "pdfPage": 41,
+          "bookPage": "144",
+          "solutionPdfPage": 41,
+          "direction": "",
+          "questionText": "Health experts say people still need moderate to vigorous exercise, which has been shown to reduce risks of cardiovascular disease and other disorders. Which of the following is closer in meaning to vigorous?",
+          "targetWord": "vigorous",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "Lethargic" },
+            { "key": "b", "text": "Sluggish" },
+            { "key": "c", "text": "Lengthy" },
+            { "key": "d", "text": "Energetic" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Lethargic", "meaning": "নিষ্ক্রিয়", "synonym": "" },
+            { "word": "Sluggish", "meaning": "মন্থরগতি", "synonym": "" },
+            { "word": "Vigorous", "meaning": "সবল", "synonym": "" },
+            { "word": "Energetic", "meaning": "সবল", "synonym": "" },
+            { "word": "Lengthy", "meaning": "দীর্ঘ", "synonym": "" },
+            { "word": "Moderate", "meaning": "মাঝারি", "synonym": "" }
+          ],
+          "solutionExplanation": "এখানে Vigorous exercise বলতে সেই ব্যায়ামকে বোঝানো হয়েছে যা করতে প্রচুর পরিশ্রম করতে হয়। শরীরে অনেক ঘাম ঝড়ে।"
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e3",
+      "originalHeading": "Karmashongsthan Bank. Senior officer – 2013",
+      "normalizedExamName": "Karmashongsthan Bank Senior Officer – 2013",
+      "organization": "Karmashongsthan Bank",
+      "position": "Senior Officer",
+      "year": 2013,
+      "bankType": "govt_bank",
+      "pdfPages": [41],
+      "bookPages": ["144", "145"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q805",
+          "originalNumber": "805",
+          "pdfPage": 41,
+          "bookPage": "144",
+          "solutionPdfPage": 41,
+          "direction": "Write the meaning of following pairs of words and make sentences with them:",
+          "questionText": "Write the meaning of following pairs of words and make sentences with them:\na) Decent, Descent\nb) Emigrant, Immigrant\nc) Medal, Meddle\nd) Ordinance, Ordnance\ne) Wonder, Wander",
+          "targetWord": "Decent, Descent; Emigrant, Immigrant; Medal, Meddle; Ordinance, Ordnance; Wonder, Wander",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "Written question 805 sub-items a–c appear on Book p. 144 (PDF p. 41L) and sub-items d–e continue onto Book p. 145 (PDF p. 41R).",
+          "solutionTable": [
+            { "word": "Decent", "meaning": "সুন্দর", "synonym": "" },
+            { "word": "Descent", "meaning": "নামা বা অবরোহণ", "synonym": "" },
+            { "word": "Emigrant", "meaning": "দেশান্তরী", "synonym": "" },
+            { "word": "Immigrant", "meaning": "অভিবাসী", "synonym": "" },
+            { "word": "Medal", "meaning": "পদক", "synonym": "" },
+            { "word": "Meddle", "meaning": "হস্তক্ষেপ করা", "synonym": "" },
+            { "word": "Ordinance", "meaning": "জরুরী বিধি", "synonym": "" },
+            { "word": "Ordnance", "meaning": "যুদ্ধাস্ত্র", "synonym": "" },
+            { "word": "Wonder", "meaning": "বিস্ময়", "synonym": "" },
+            { "word": "Wander", "meaning": "উদ্দেশ্যহীনভাবে ভ্রমণ করা", "synonym": "" }
+          ],
+          "solutionExplanation": "a) Decent, Descent\nDecent (সুন্দর)- They just need a decent idea for the title.\nDescent (নামা বা অবরোহণ)- Her premiership's descent into crisis has been just as rapid.\n\nb) Emigrant, Immigrant\nEmigrant (দেশান্তরী)- An emigrant is a person who leaves her home country to live permanently in another country\nImmigrant (অভিবাসী)- The United States is a country of immigrants\n\nc) Medal, Meddle\nMedal (পদক)- A medal is an award for some contest or achievement.\nMeddle (হস্তক্ষেপ করা)- Russia has warned the EU and other western powers not to meddle in the Ukrainian crisis.\n\nd) Ordinance, Ordnance\nOrdinance (জরুরী বিধি)- The new city ordinance aims to consolidate ownership of the properties under the roof of the Land Bank.\nOrdnance (যুদ্ধাস্ত্র)- All around are blasts from heavy ordnance and the chatter of machine-guns.\n\ne) Wonder, Wander\nWonder (বিস্ময়)- Sometimes we still wonder what we want to be when we grow up\nWander (উদ্দেশ্যহীনভাবে ভ্রমণ করা)- The air was thick; it felt as if one had wandered into a steam bath."
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e4",
+      "originalHeading": "BASIC Bank Ltd. Assistant Manager – 2013",
+      "normalizedExamName": "BASIC Bank Ltd. Assistant Manager – 2013",
+      "organization": "BASIC Bank Ltd.",
+      "position": "Assistant Manager",
+      "year": 2013,
+      "bankType": "govt_bank",
+      "pdfPages": [41, 42, 43],
+      "bookPages": ["145", "146", "147", "148"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q806",
+          "originalNumber": "806",
+          "pdfPage": 41,
+          "bookPage": "145",
+          "solutionPdfPage": 41,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "The manager was chagrined when he learnt that his colleagues had lodged a complaint against him.",
+          "targetWord": "chagrined",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "irked" },
+            { "key": "b", "text": "distraught" },
+            { "key": "c", "text": "imposed" },
+            { "key": "d", "text": "exultant" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Chagrin", "meaning": "বিরক্তি/ হতাশাগ্রস্থ করা, বিরক্তিবোধ", "synonym": "" },
+            { "word": "Lodge a complaint", "meaning": "অফিসিয়ালি অভিযোগ করা", "synonym": "" },
+            { "word": "Irk", "meaning": "বিরক্ত/উত্যক্ত হওয়া", "synonym": "" },
+            { "word": "Distraught", "meaning": "অত্যধিক বিমর্ষ ও দুঃখী", "synonym": "" },
+            { "word": "Exultant", "meaning": "অত্যন্ত আনন্দিত/উল্লসিত", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যটিতে Chagrin এর পরিবর্তে Irk বসবে।\nবাক্যের অর্থঃ ম্যানেজার বিরক্ত হলেন যখন তিনি জানলেন যে তার সহকর্মীরা তার বিরুদ্ধে লিখিত অভিযোগ করেছে।"
+        },
+        {
+          "uniqueKey": "b2-q807",
+          "originalNumber": "807",
+          "pdfPage": 41,
+          "bookPage": "145",
+          "solutionPdfPage": 41,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "Labor rights activists claimed the number of mortalities in the fire is much higher than the official count.",
+          "targetWord": "mortalities",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "refugees" },
+            { "key": "b", "text": "casualties" },
+            { "key": "c", "text": "celebrities" },
+            { "key": "d", "text": "tenant" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Mortality", "meaning": "নির্দিষ্ট সময়ে মৃত্যুর সংখ্যা", "synonym": "" },
+            { "word": "Tenant", "meaning": "ভাড়াটিয়া", "synonym": "" },
+            { "word": "Casualty", "meaning": "মারাত্মক দুর্ঘটনায় মৃত বা আহত ব্যক্তি", "synonym": "" },
+            { "word": "Celebrity", "meaning": "মিডিয়ার বিখ্যাত ব্যক্তি", "synonym": "" },
+            { "word": "Labor rights Activists", "meaning": "শ্রম অধিকারের দাবি আদায়কারীরা", "synonym": "" },
+            { "word": "Refugees", "meaning": "শরণার্থী", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যটিতে Mortalities এর পরিবর্তে Casualties বসবে।\nবাক্যের অর্থঃ শ্রমিক অধিকারের কর্মীরা অভিযোগ/দাবি করেছিল যে, আগুনে পুড়ে মৃতের সংখ্যা সরকারি হিসাবের চাইতে অনেক বেশি।"
+        },
+        {
+          "uniqueKey": "b2-q808",
+          "originalNumber": "808",
+          "pdfPage": 41,
+          "bookPage": "145",
+          "solutionPdfPage": 41,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "Who planned such an audacious undertaking?",
+          "targetWord": "audacious",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "reclusive" },
+            { "key": "b", "text": "prevalent" },
+            { "key": "c", "text": "implacable" },
+            { "key": "d", "text": "improbable" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Book prints 'ans. D' and states 'Audacious এর পরিবর্তে Improbable বসবে' in S:, though 'audacious' means bold/daring rather than 'improbable'.",
+          "solutionTable": [
+            { "word": "Audacious", "meaning": "দুঃসাহসিক / ঝুঁকিপূর্ণ", "synonym": "" },
+            { "word": "Undertaking", "meaning": "দায়িত্ব বা ভার গ্রহণ করা", "synonym": "" },
+            { "word": "Recluse", "meaning": "সন্ন্যাসী, নির্জনবাসী", "synonym": "" },
+            { "word": "Prevalent", "meaning": "প্রচলিত; সর্বত্র বিরাজমান", "synonym": "" },
+            { "word": "Implacable", "meaning": "অদম্য", "synonym": "" },
+            { "word": "Improbable", "meaning": "অসম্ভাব্য; ঝুঁকিপূর্ণ", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যটিতে Audacious এর পরিবর্তে Improbable বসবে।\nবাক্যের অর্থঃ এমন একটি দুঃসাহসিক কাজের পরিকল্পনা কে করল?"
+        },
+        {
+          "uniqueKey": "b2-q809",
+          "originalNumber": "809",
+          "pdfPage": 42,
+          "bookPage": "146",
+          "solutionPdfPage": 42,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "The men walked about with the sober dignity of kings.",
+          "targetWord": "sober",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "Restrained" },
+            { "key": "b", "text": "Demonstrative" },
+            { "key": "c", "text": "Ambiguous" },
+            { "key": "d", "text": "Frantic" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Sober", "meaning": "গাম্ভীর্যপূর্ণ ও শান্ত", "synonym": "" },
+            { "word": "Restrained", "meaning": "নিয়ন্ত্রিত চাল-চলন", "synonym": "" },
+            { "word": "Ambiguous", "meaning": "দ্ব্যর্থবোধক", "synonym": "" },
+            { "word": "Frantic", "meaning": "নিয়ন্ত্রণহীন/অস্থির অবস্থা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যটিতে Sober এর পরিবর্তে Restrained বসবে।\nবাক্যের অর্থঃ লোকটি রাজাদের মত গম্ভীরভাবে ঘোরাফেরা করেছিল।"
+        },
+        {
+          "uniqueKey": "b2-q810",
+          "originalNumber": "810",
+          "pdfPage": 42,
+          "bookPage": "146",
+          "solutionPdfPage": 42,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "After the accident, he was admonished to drive with greater care.",
+          "targetWord": "admonished",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "Initiated" },
+            { "key": "b", "text": "Reconciled" },
+            { "key": "c", "text": "Revealed" },
+            { "key": "d", "text": "Chided" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Book prints 'Chided' in option d) and 'Chide' in the S: table and explanation.",
+          "solutionTable": [
+            { "word": "Admonish", "meaning": "সতর্ক করা", "synonym": "" },
+            { "word": "Chide", "meaning": "তীব্র ভাষায় সতর্ক/বকাঝকা করা", "synonym": "" },
+            { "word": "Reveal", "meaning": "বিস্ময়কর/গোপন কিছু প্রকাশ করা", "synonym": "" },
+            { "word": "Reconciled", "meaning": "সমঝোতা হয়েছে এমন", "synonym": "" },
+            { "word": "Reconcile", "meaning": "দুটি বিপরীত বিশ্বাস/পরিস্থিতির মধ্যে সমন্বয়", "synonym": "" },
+            { "word": "Initiate", "meaning": "শুরু করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যটিতে Admonish এর পরিবর্তে Chide বসবে।\nবাক্যের অর্থঃ দুর্ঘটনার পরে আরো বেশি যত্নের/সতর্কতার সাথে গাড়ি চালাতে তাকে সতর্ক করে দেয়া হয়েছিল।"
+        },
+        {
+          "uniqueKey": "b2-q811",
+          "originalNumber": "811",
+          "pdfPage": 42,
+          "bookPage": "146",
+          "solutionPdfPage": 42,
+          "direction": "Correct Prefix/Suffix usage - Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "questionText": "Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "targetWord": "Equidivision",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "Equilateral" },
+            { "key": "b", "text": "Equivocal" },
+            { "key": "c", "text": "Equilibrate" },
+            { "key": "d", "text": "Equidivision" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Equilateral", "meaning": "সমবাহু", "synonym": "" },
+            { "word": "Equivocal", "meaning": "দ্ব্যর্থবোধক", "synonym": "" },
+            { "word": "Equilibrate", "meaning": "ভারসাম্য", "synonym": "" }
+          ],
+          "solutionExplanation": "Division এর সাথে Equi বসে কোন নতুন শব্দ হয় না। মানে এটিতে Prefix এ ভুল।"
+        },
+        {
+          "uniqueKey": "b2-q812",
+          "originalNumber": "812",
+          "pdfPage": 42,
+          "bookPage": "146",
+          "solutionPdfPage": 42,
+          "direction": "Correct Prefix/Suffix usage - Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "questionText": "Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "targetWord": "Contratake",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "Partake" },
+            { "key": "b", "text": "Contratake" },
+            { "key": "c", "text": "Undertake" },
+            { "key": "d", "text": "Intake" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Partake", "meaning": "অংশগ্রহণ করা", "synonym": "" },
+            { "word": "Undertake", "meaning": "শুরু করা", "synonym": "" },
+            { "word": "Intake", "meaning": "পানাহার; গ্রহণ", "synonym": "" }
+          ],
+          "solutionExplanation": "Take এর আগে Contra এর ব্যবহার ভুল।"
+        },
+        {
+          "uniqueKey": "b2-q813",
+          "originalNumber": "813",
+          "pdfPage": 42,
+          "bookPage": "146",
+          "solutionPdfPage": 42,
+          "direction": "Correct Prefix/Suffix usage - Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "questionText": "Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "targetWord": "Ambignosis",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "Ambivalent" },
+            { "key": "b", "text": "Ambiguous" },
+            { "key": "c", "text": "Ambidextrous" },
+            { "key": "d", "text": "Ambignosis" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Ambignosis এ ধরণের কোন শব্দই নেই।"
+        },
+        {
+          "uniqueKey": "b2-q814",
+          "originalNumber": "814",
+          "pdfPage": 42,
+          "bookPage": "146",
+          "solutionPdfPage": 42,
+          "direction": "Correct Prefix/Suffix usage - Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "questionText": "Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "targetWord": "Unretractable",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "Unretractable" },
+            { "key": "b", "text": "Unreadable" },
+            { "key": "c", "text": "Unimaginable" },
+            { "key": "d", "text": "Unfathomable" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Unreadable", "meaning": "অপাঠ্য", "synonym": "" },
+            { "word": "Unimaginable", "meaning": "অকল্পনীয়", "synonym": "" },
+            { "word": "Unfathomable", "meaning": "অতল/গভীর", "synonym": "" }
+          ],
+          "solutionExplanation": "Retractable এর সাথে Prefix হিসেবে 'UN' ব্যবহৃত হয় না।"
+        },
+        {
+          "uniqueKey": "b2-q815",
+          "originalNumber": "815",
+          "pdfPage": 42,
+          "bookPage": "147",
+          "solutionPdfPage": 42,
+          "direction": "Correct Prefix/Suffix usage - Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "questionText": "Choose the option where the suffix or prefix has been INCORRECTLY used.",
+          "targetWord": "Regnify",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "Simplify" },
+            { "key": "b", "text": "Regnify" },
+            { "key": "c", "text": "Magnify" },
+            { "key": "d", "text": "Rectify" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Simplify", "meaning": "সরল", "synonym": "" },
+            { "word": "Magnify", "meaning": "বিবর্ধিত করা", "synonym": "" },
+            { "word": "Rectify", "meaning": "শুদ্ধ করা", "synonym": "" }
+          ],
+          "solutionExplanation": "এইখানে Regnify বলে কোন অর্থবোধক শব্দ নেই।"
+        },
+        {
+          "uniqueKey": "b2-q816",
+          "originalNumber": "816",
+          "pdfPage": 42,
+          "bookPage": "147",
+          "solutionPdfPage": 42,
+          "direction": "Finding the Alien one from a list of words: Find the odd word from each of the following questions.",
+          "questionText": "Find the odd word from each of the following questions.",
+          "targetWord": "Conduit",
+          "questionType": "odd_one_out",
+          "options": [
+            { "key": "a", "text": "Conscript" },
+            { "key": "b", "text": "Recruit" },
+            { "key": "c", "text": "Novice" },
+            { "key": "d", "text": "Rookie" },
+            { "key": "e", "text": "Conduit" }
+          ],
+          "originalBookAnswer": "E",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Conduit = তরল প্রবাহের পাইপ বা চ্যানেল। কিন্তু Conscript = Recruit = Novice = Rookie = নতুন নিয়োগপ্রাপ্ত অনভিজ্ঞ কর্মীকে বুঝায়।"
+        },
+        {
+          "uniqueKey": "b2-q817",
+          "originalNumber": "817",
+          "pdfPage": 42,
+          "bookPage": "147",
+          "solutionPdfPage": 42,
+          "direction": "Finding the Alien one from a list of words: Find the odd word from each of the following questions.",
+          "questionText": "Find the odd word from each of the following questions.",
+          "targetWord": "Devoid",
+          "questionType": "odd_one_out",
+          "options": [
+            { "key": "a", "text": "Traduce" },
+            { "key": "b", "text": "Disparage" },
+            { "key": "c", "text": "Denigrate" },
+            { "key": "d", "text": "Devoid" },
+            { "key": "e", "text": "Vilify" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Devoid = কোন কিছু থেকে পুরোপুরি বঞ্চিত বা ঘাটতি। আর Traduce = Disparage = Denigrate = Vilify = কাউকে অপবাদ দেয়া।"
+        },
+        {
+          "uniqueKey": "b2-q818",
+          "originalNumber": "818",
+          "pdfPage": 42,
+          "bookPage": "147",
+          "solutionPdfPage": 42,
+          "direction": "Finding the Alien one from a list of words: Find the odd word from each of the following questions.",
+          "questionText": "Find the odd word from each of the following questions.",
+          "targetWord": "Validate",
+          "questionType": "odd_one_out",
+          "options": [
+            { "key": "a", "text": "Repeal" },
+            { "key": "b", "text": "Validate" },
+            { "key": "c", "text": "Quash" },
+            { "key": "d", "text": "Rescind" },
+            { "key": "e", "text": "Annul" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Validate = আইনগত বৈধতা দান করা। আর Repeal = Quash = Rescind = Annul = বাতিল করা।"
+        },
+        {
+          "uniqueKey": "b2-q819",
+          "originalNumber": "819",
+          "pdfPage": 42,
+          "bookPage": "147",
+          "solutionPdfPage": 42,
+          "direction": "Finding the Alien one from a list of words: Find the odd word from each of the following questions.",
+          "questionText": "Find the odd word from each of the following questions.",
+          "targetWord": "Endearing",
+          "questionType": "odd_one_out",
+          "options": [
+            { "key": "a", "text": "Arduous" },
+            { "key": "b", "text": "Onerous" },
+            { "key": "c", "text": "Grueling" },
+            { "key": "d", "text": "Laborious" },
+            { "key": "e", "text": "Endearing" }
+          ],
+          "originalBookAnswer": "E",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Endearing = স্নেহ বা সহানুভূতির উদ্রেক করে এমন। আর Arduous = Onerous = Grueling = Laborious = কষ্টসাধ্য বা পরিশ্রমসাধ্য কিছু।"
+        },
+        {
+          "uniqueKey": "b2-q820",
+          "originalNumber": "820",
+          "pdfPage": 42,
+          "bookPage": "147",
+          "solutionPdfPage": 42,
+          "direction": "Finding the Alien one from a list of words: Find the odd word from each of the following questions.",
+          "questionText": "Find the odd word from each of the following questions.",
+          "targetWord": "Propensity",
+          "questionType": "odd_one_out",
+          "options": [
+            { "key": "a", "text": "Propensity" },
+            { "key": "b", "text": "Conceivable" },
+            { "key": "c", "text": "Plausible" },
+            { "key": "d", "text": "Credible" },
+            { "key": "e", "text": "Probable" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Plausible = Credible = Probable = Conceivable = সম্ভাব্য বা বিশ্বাসযোগ্য। আর Propensity = প্রবণতা।"
+        },
+        {
+          "uniqueKey": "b2-q821",
+          "originalNumber": "821",
+          "pdfPage": 42,
+          "bookPage": "147",
+          "solutionPdfPage": 43,
+          "direction": "Improper usage of words: In each of the following questions, choose the option where the underlined word(s) has been used incorrectly.",
+          "questionText": "i) You need to hear both sides of the story before making up your mind.\nii) We are making up more beds as some unexpected guests have come.\niii) The curtains are make up of Indian silk.",
+          "targetWord": "making up / make up",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "i only" },
+            { "key": "b", "text": "ii only" },
+            { "key": "c", "text": "iii only" },
+            { "key": "d", "text": "i and ii" },
+            { "key": "e", "text": "No Error." }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "Question stem, options, and answer key ('ans. C') appear at the bottom of Book p. 147 (PDF p. 42R); its S: explanation appears at the top of Book p. 148 (PDF p. 43L).",
+          "solutionTable": [],
+          "solutionExplanation": "iii) নং বাক্যটি Passive voice বলে এই বাক্যে Make up এর বদলে Made up হবে।\nব্যাখ্যাঃ\ni) নং বাক্যটি সঠিক। এখানে Make up your mind মানে মনস্থির করা/ সিদ্ধান্ত নেওয়া। আর বাক্যটির অর্থ হলোঃ সিদ্ধান্ত নেওয়ার আগে আপনার ঘটনাটির পক্ষে-বিপক্ষে শোনা প্রয়োজন।\nii) নং বাক্যটি সঠিক। এখানে Make up a bed for someone মানে কারো ঘুমানোর জন্য বিছানা করা/সাজানো। আর বাক্যটির অর্থ হলোঃ আমরা আরও বিছানা প্রস্তুত করছি কারণ কিছু অপ্রত্যাশিত মেহমান এসেছে।\niii) নং বাক্যটি Passive voice বলে এই বাক্যে Make up এর বদলে Made up হবে। এখানে Be made up of something মানে কোন কিছু দিয়ে তৈরী। আর বাক্যটির অর্থ হলোঃ মশারিটি ইন্ডিয়ান সিল্ক দ্বারা তৈরী।"
+        },
+        {
+          "uniqueKey": "b2-q822",
+          "originalNumber": "822",
+          "pdfPage": 43,
+          "bookPage": "148",
+          "solutionPdfPage": 43,
+          "direction": "Improper usage of words: In each of the following questions, choose the option where the underlined word(s) has been used incorrectly.",
+          "questionText": "i) This batsman does not perform well in pressure.\nii) You need to put more pressure to open the box.\niii) The manager has put immense pressure on the sales team to meet their yearly targets.",
+          "targetWord": "in pressure / more pressure / immense pressure",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "i only" },
+            { "key": "b", "text": "ii only" },
+            { "key": "c", "text": "iii only" },
+            { "key": "d", "text": "i and ii" },
+            { "key": "e", "text": "No Error." }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "i) নং বাক্যে In pressure না হয়ে Under pressure হলে সঠিক হত। Under pressure মানে চাপ থাকা অবস্থায়। যদি 5 রানে 6 উইকেট পড়ে যায় তবে ব্যাটসম্যানের যে অবস্থায় থাকে সেটাই Under pressure. আর বাক্যটির অর্থ হলোঃ এই ব্যাটসম্যান চাপে থাকা অবস্থায় ভাল খেলতে পারে না।\nii) Put light/firm/ downward pressure মানে কম/ বেশি/ নিচের দিকে চাপ প্রয়োগ করা। এই বাক্যে বেশি চাপ/ বল প্রয়োগ অর্থে More এর বদলে Firm pressure বসবে। আর বাক্যটির অর্থ হলোঃ বাক্সটি খুলতে বেশি চাপ প্রয়োগ করা প্রয়োজন।\niii) Immense/ Intense pressure অর্থ মারাত্মক/ভয়ানক চাপ। এ বাক্যে Immense pressure এর ব্যবহার সঠিক আছে। আর বাক্যটির অর্থ হলোঃ বাৎসরিক টার্গেট পুরা করতে ম্যানেজার বিক্রয় টিমকে মারাত্মক চাপ দিয়েছি।\n(i) ও (ii) নম্বরে ভুল বলে উত্তর d)."
+        },
+        {
+          "uniqueKey": "b2-q823",
+          "originalNumber": "823",
+          "pdfPage": 43,
+          "bookPage": "148",
+          "solutionPdfPage": 43,
+          "direction": "Improper usage of words: In each of the following questions, choose the option where the underlined word(s) has been used incorrectly.",
+          "questionText": "i) It is animal nature to horde food for the winter.\nii) This is the time of the year when the roads are crowded as hordes of tourists roam the area.\niii) You have no excuse for your accident. Have you not seen the hoarding cautioning passers-by of the construction of the billboard?",
+          "targetWord": "horde / hordes / hoarding",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "i and ii" },
+            { "key": "b", "text": "ii and iii" },
+            { "key": "c", "text": "i and iii" },
+            { "key": "d", "text": "ii only" },
+            { "key": "e", "text": "All three" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Direction asks for incorrect usage (which applies to i only), whereas the S: explanation checks which sentences are correct ((ii) and (iii)) and the book prints 'ans. D' (ii only).",
+          "solutionTable": [],
+          "solutionExplanation": "(i) Hoard = মজুতদারী, কোন কিছু প্রচুর পরিমাণ সংগ্রহ করে নিরাপদ স্থানে সংরক্ষণ করা। আর Horde = লোকসমাগম = লোকদের বড় দল। তাই বাক্য To horde না হয়ে To hoard হবে।\n(ii) এটি সঠিক আছে। এখানে Hordes of tourists = পর্যটকদের সমাগম।\n(iii) Hoarding billboard মানে রাস্তার পাশে বড় বোর্ডের বিজ্ঞাপন। Hoarding cautioning = Hoarding which cautions = সতর্ককারী বিলবোর্ড। অর্থাৎ Which উঠিয়ে দিলে Caution শব্দটি Cautioning হয়ে যাবে। এই বাক্যটিও সঠিক। কাজেই Horde ও Hoarding শব্দটির ব্যবহার (ii) ও (iii) নং বাক্যে সঠিক আছে।"
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e5",
+      "originalHeading": "Exim Bank Ltd. Officer (IT) – 2013",
+      "normalizedExamName": "EXIM Bank Ltd. Officer (IT) – 2013",
+      "organization": "EXIM Bank Ltd.",
+      "position": "Officer (IT)",
+      "year": 2013,
+      "bankType": "private_bank",
+      "pdfPages": [43, 44],
+      "bookPages": ["148", "149", "150", "151"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q824",
+          "originalNumber": "824",
+          "pdfPage": 43,
+          "bookPage": "148",
+          "solutionPdfPage": 43,
+          "direction": "Instruction: Select the word(s) that appropriately fill in the gap(s) in each sentence.",
+          "questionText": "Despite the heat and rain, the patrol advanced ____ towards the hill where the enemy were believed to be ____.",
+          "targetWord": "doggedly - waiting",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "hurriedly - abhorrent" },
+            { "key": "b", "text": "sluggishly - wandering" },
+            { "key": "c", "text": "doggedly - waiting" },
+            { "key": "d", "text": "indolently - present" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "Question stem, options, and 'ans. C' appear at the bottom of Book p. 148 (PDF p. 43L); its S: table and explanation appear at the top of Book p. 149 (PDF p. 43R).",
+          "solutionTable": [
+            { "word": "Hurriedly", "meaning": "দ্রুত", "synonym": "" },
+            { "word": "Abhorrent", "meaning": "ঘৃণিত; বিতৃষ্ণাজনক", "synonym": "" },
+            { "word": "Sluggishly", "meaning": "আস্তে; মন্থরগতিতে", "synonym": "" },
+            { "word": "Wander", "meaning": "বেড়ান; প্রলাপ বকা", "synonym": "" },
+            { "word": "Patrol", "meaning": "টহলদার", "synonym": "" },
+            { "word": "Indolent", "meaning": "অলস; কুড়ে; পরিশ্রমবিমুখ", "synonym": "" },
+            { "word": "Doggedly", "meaning": "কোন কাজ করা কঠিন হওয়া সত্ত্বেও তা দৃঢ়সংকল্পভাবে করা", "synonym": "" }
+          ],
+          "solutionExplanation": "প্রথমেই Despite আছে। কাজেই প্রথম অংশে যা বলা হবে পরের অংশে তার উল্টা বক্তব্য হবে। প্রথমে বলা হয়েছে প্রচণ্ড তাপ এবং বৃষ্টি হয়েছে। ফলে Common Sense অনুযায়ী, Patrol অর্থাৎ টহলদাররা আস্তে চলাচল করার কথা। কিন্তু যেহেতু Despite আছে শুরুতে তাই স্বাভাবিকভাবেই “আস্তে” এর উল্টা “দ্রুত” জাতীয় শব্দ হবে। এজন্য b) এবং d) বাদ। এবার ২য় অংশ পড়া যাক: যেখানে বলা হয়েছে পাহাড়ে শত্রুরা — করছে। নিশ্চয়ই বুঝতে পারছেন শত্রুরা ঘৃণা (Abhor) করছে না। তাই a) বাদ। বরং শত্রুরা অপেক্ষা করছে (Waiting); এজন্য c) উত্তর। বাক্যের অর্থঃ তাপ এবং বৃষ্টি সত্ত্বেও টহলদাররা দৃঢ়সংকল্পবদ্ধভাবে পাহাড়ের দিকে এগিয়েছিল, যেখানে শত্রুরা অপেক্ষা করছিল বলে মনে করা হয়েছিল।"
+        },
+        {
+          "uniqueKey": "b2-q824-special",
+          "originalNumber": "824-special",
+          "pdfPage": 43,
+          "bookPage": "149",
+          "solutionPdfPage": 43,
+          "direction": "Special Vocabulary",
+          "questionText": "Special Vocabulary: Dog, Cow ইত্যাদির প্রধান অর্থ আমরা জানি, কিন্তু এই শব্দগুলোর Secondary অর্থ আছে:",
+          "targetWord": "Cow, Cower, Coward, Dog, Dogged determination",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "Special Vocabulary box printed right after Q.824 S: explanation on Book p. 149 (PDF p. 43R).",
+          "solutionTable": [
+            { "word": "Cow", "meaning": "ভয় দেখানো", "synonym": "" },
+            { "word": "Cower", "meaning": "ভয় পেয়ে বসে পড়া", "synonym": "" },
+            { "word": "Coward", "meaning": "ভীতু", "synonym": "" },
+            { "word": "Dog", "meaning": "লেগে থাকা, দৃঢ় সংকল্প", "synonym": "" },
+            { "word": "Dogged determination", "meaning": "দৃঢ় সংকল্প", "synonym": "" }
+          ],
+          "solutionExplanation": "Special Vocabulary:\nDog, Cow ইত্যাদির প্রধান অর্থ আমরা জানি, কিন্তু এই শব্দগুলোর Secondary অর্থ আছে:\nCow – ভয় দেখানো\nCower – ভয় পেয়ে বসে পড়া\nCoward – ভীতু\nDog – লেগে থাকা, দৃঢ় সংকল্প\nDogged determination – দৃঢ় সংকল্প"
+        },
+        {
+          "uniqueKey": "b2-q825",
+          "originalNumber": "825",
+          "pdfPage": 43,
+          "bookPage": "149",
+          "solutionPdfPage": 43,
+          "direction": "Instruction: Select the word(s) that appropriately fill in the gap(s) in each sentence.",
+          "questionText": "What did the injured man say when he —?",
+          "targetWord": "reached us",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "came to" },
+            { "key": "b", "text": "reached us" },
+            { "key": "c", "text": "came into" },
+            { "key": "d", "text": "went under" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Book prints 'ans. B' (reached us) and argues 'Reached Us সঠিক' in S:, though idiomatically 'came to' (regained consciousness) is standard.",
+          "solutionTable": [],
+          "solutionExplanation": "যেহেতু আহত ব্যক্তি কিছু বলছে। তাই আহত ব্যক্তিটি কী বলছে সেটার ইঙ্গিত অবশ্যই শূন্যস্থানে থাকতে হবে। এজন্য Reached Us সঠিক। কারণ এখানে Us দ্বারা “কাদের” উত্তর পাওয়া যায়। আর Reach এর অর্থ হলো কোন স্থানে পৌঁছা বা কারো সাথে যোগাযোগ করা। বাক্যের অর্থঃ আহত ব্যক্তি কী বলল যখন সে আমাদের কাছে পৌঁছাল/ যোগাযোগ করল?"
+        },
+        {
+          "uniqueKey": "b2-q826",
+          "originalNumber": "826",
+          "pdfPage": 43,
+          "bookPage": "149",
+          "solutionPdfPage": 43,
+          "direction": "Instruction: Select the word(s) that appropriately fill in the gap(s) in each sentence.",
+          "questionText": "His one — and so it is not surprising that as he aged he became increasingly —.",
+          "targetWord": "gluttony - corpulent",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "generosity - emaciated" },
+            { "key": "b", "text": "greed - disillusioned" },
+            { "key": "c", "text": "gluttony - corpulent" },
+            { "key": "d", "text": "impersonation - carping" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "Book omits a word such as 'vice was' after 'His one —', printing literally 'His one — and so...'.",
+          "solutionTable": [
+            { "word": "Generosity", "meaning": "মহত্ত্ব; দাক্ষিণ্য; ঔদার্য", "synonym": "" },
+            { "word": "Emaciate", "meaning": "নষ্ট করা; ক্ষয় করা", "synonym": "" },
+            { "word": "Greed", "meaning": "লোভ", "synonym": "" },
+            { "word": "Disillusioned", "meaning": "হতাশ ও নিরাশ হওয়া", "synonym": "" },
+            { "word": "Gluttony", "meaning": "অতিভোজন; পেটুকবৃত্তি", "synonym": "" },
+            { "word": "Corpulent", "meaning": "মোটা; স্থূলকায়; মাংসল", "synonym": "" },
+            { "word": "Impersonation", "meaning": "ব্যক্তিত্বারোপ; রূপায়ণ", "synonym": "" },
+            { "word": "Carp", "meaning": "দোষারোপ করা; খচখচ করা", "synonym": "" },
+            { "word": "Vice", "meaning": "অসদ গুণ", "synonym": "" }
+          ],
+          "solutionExplanation": "এই প্রশ্নের উত্তরের সূত্র আছে মাঝামাঝিতে। প্রথম অংশে তার দোষ (Vice) এর কথা আছে। এরপর বলা হয়েছে এই-দোষের কারণে তার বয়স বাড়ার সাথে সাথে সে — হয়ে গেল। a) এবং d) বাদ কারণ এখানে ১ম অংশে কোন দোষ নেই। b) বাদ কারণ Greed এর কারণে একজন Disillusioned নাও হতে পারে। কিন্তু c) হতে পারে কারণ কেউ যদি পেটুক (Glutton) হয় তবে বয়স বাড়ার সাথে সাথে সে মোটা (Corpulent) হয়ে যাবে।\nবাক্যের অর্থঃ তার একটি বদগুণ হলো পেটুকস্বভাব এবং একারণে এটি আশ্চর্যের নয় যে যখন সে বয়স্ক হলে সে খুব মোটা হয়ে গেলো।"
+        },
+        {
+          "uniqueKey": "b2-q827",
+          "originalNumber": "827",
+          "pdfPage": 43,
+          "bookPage": "149",
+          "solutionPdfPage": 44,
+          "direction": "Instruction: Select the word(s) that appropriately fill in the gap(s) in each sentence.",
+          "questionText": "Punishment for transgressions of the law ceases to have a ____ effect if the punishment is frequently ____.",
+          "targetWord": "deterrent - waived",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "positive - applied" },
+            { "key": "b", "text": "deterrent - waived" },
+            { "key": "c", "text": "profound - commuted" },
+            { "key": "d", "text": "prevalent - lenient" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Question stem, options, and answer key ('ans. B') appear at the bottom of Book p. 149 (PDF p. 43R); its S: table and explanation appear at the top of Book p. 150 (PDF p. 44L).",
+          "solutionTable": [
+            { "word": "Transgress", "meaning": "আইন বা নীতি ভংগ করা", "synonym": "" },
+            { "word": "Waive", "meaning": "মওকুফ করা", "synonym": "" },
+            { "word": "Profound", "meaning": "গভীর; প্রগাঢ়; অগাধ; অসীম", "synonym": "" },
+            { "word": "Prevalent", "meaning": "বিজয়ী; প্রভাবশালী; ব্যাপক", "synonym": "" },
+            { "word": "Lenient", "meaning": "কোমল; ক্ষমাশীল; উপশমক", "synonym": "" },
+            { "word": "Commute", "meaning": "বিনিময় করা", "synonym": "" },
+            { "word": "Deterrent effect", "meaning": "এমন প্রভাব যার কারণে অন্য একটি অপরাধ সংঘটিত হতে পারে না", "synonym": "" }
+          ],
+          "solutionExplanation": "প্রথম অংশে আছে আইন ভাঙ্গার শাস্তি তার — ফল হারাবে, যদি প্রায়শঃ শাস্তিকে — করা হয়। আইনের একটি উদ্দেশ্যে হলো অন্য কেউ যাতে আইন ভঙ্গ না করে সেই পরিস্থিতি সৃষ্টি করা। আর একেই Deterrent effect বলে। আর এটা ফল হারাবে যদি শাস্তিকে প্রায়ই মার্জনা (Waive) করা হয়।"
+        },
+        {
+          "uniqueKey": "b2-q828",
+          "originalNumber": "828",
+          "pdfPage": 44,
+          "bookPage": "150",
+          "solutionPdfPage": 44,
+          "direction": "Meaning of the Underlined word\nInstruction: Select the word/ phrase you think is closest in meaning to the word/ words underlined.",
+          "questionText": "Why don't you put up a plan to expand the company?",
+          "targetWord": "put up",
+          "questionType": "idiom_phrase",
+          "options": [
+            { "key": "a", "text": "devise" },
+            { "key": "b", "text": "recreate" },
+            { "key": "c", "text": "annul" },
+            { "key": "d", "text": "revise" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Annul", "meaning": "বাতিল করা", "synonym": "" },
+            { "word": "Recreate", "meaning": "মনোরঞ্জন করা", "synonym": "" }
+          ],
+          "solutionExplanation": "Put up a plan মানে কোন পরিকল্পনা নিয়ে আসা বা প্রস্তাব করা। আর Devise মানে পরিকল্পনা করা"
+        },
+        {
+          "uniqueKey": "b2-q829",
+          "originalNumber": "829",
+          "pdfPage": 44,
+          "bookPage": "150",
+          "solutionPdfPage": 44,
+          "direction": "Meaning of the Underlined word\nInstruction: Select the word/ phrase you think is closest in meaning to the word/ words underlined.",
+          "questionText": "A taxi ran into the back of a bus.",
+          "targetWord": "ran into",
+          "questionType": "idiom_phrase",
+          "options": [
+            { "key": "a", "text": "caught up" },
+            { "key": "b", "text": "passed" },
+            { "key": "c", "text": "met" },
+            { "key": "d", "text": "collided" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Run into মানে সংঘর্ষ হওয়া = Collide."
+        },
+        {
+          "uniqueKey": "b2-q830",
+          "originalNumber": "830",
+          "pdfPage": 44,
+          "bookPage": "150",
+          "solutionPdfPage": 44,
+          "direction": "Meaning of the Underlined word\nInstruction: Select the word/ phrase you think is closest in meaning to the word/ words underlined.",
+          "questionText": "The young wrestler gave in when his opponent caught him in a hold from which he could not escape.",
+          "targetWord": "gave in",
+          "questionType": "idiom_phrase",
+          "options": [
+            { "key": "a", "text": "cried" },
+            { "key": "b", "text": "fled" },
+            { "key": "c", "text": "surrendered" },
+            { "key": "d", "text": "won" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Give in মানে পরাজয় বা নতি স্বীকার করা = Surrender। আর Flee অর্থ হলো পালায়ন করা।"
+        },
+        {
+          "uniqueKey": "b2-q831",
+          "originalNumber": "831",
+          "pdfPage": 44,
+          "bookPage": "150",
+          "solutionPdfPage": 44,
+          "direction": "Meaning of the Underlined word\nInstruction: Select the word/ phrase you think is closest in meaning to the word/ words underlined.",
+          "questionText": "How did he come by such an expensive watch?",
+          "targetWord": "come by",
+          "questionType": "idiom_phrase",
+          "options": [
+            { "key": "a", "text": "collect" },
+            { "key": "b", "text": "obtain" },
+            { "key": "c", "text": "steal" },
+            { "key": "d", "text": "show" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Come by মানে প্রচেষ্টার দ্বারা কিছু পাওয়া বা হঠাৎ করে পাওয়া = Obtain."
+        },
+        {
+          "uniqueKey": "b2-q832",
+          "originalNumber": "832",
+          "pdfPage": 44,
+          "bookPage": "150",
+          "solutionPdfPage": 44,
+          "direction": "Find Sentence Completion:",
+          "questionText": "Many students will now be starting to ____ about their exam result.",
+          "targetWord": "worry",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "worry" },
+            { "key": "b", "text": "reflect" },
+            { "key": "c", "text": "Inquire" },
+            { "key": "d", "text": "comment" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Worry", "meaning": "উদ্বিগ্ন", "synonym": "" },
+            { "word": "Reflect", "meaning": "প্রতিফলন", "synonym": "" },
+            { "word": "Inquire", "meaning": "খোঁজা", "synonym": "" },
+            { "word": "Comment", "meaning": "মন্তব্য", "synonym": "" }
+          ],
+          "solutionExplanation": "যেহেতু, পরীক্ষার ফলাফল সন্নিকটে, তাই Tense এর এই ভাবকে বুঝানোর জন্য Worry বসেছে, যার অর্থ উদ্বিগ্ন।"
+        },
+        {
+          "uniqueKey": "b2-q833",
+          "originalNumber": "833",
+          "pdfPage": 44,
+          "bookPage": "151",
+          "solutionPdfPage": 44,
+          "direction": "Find Sentence Completion:",
+          "questionText": "The man died ____ over eating,",
+          "targetWord": "from",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "by" },
+            { "key": "b", "text": "of" },
+            { "key": "c", "text": "for" },
+            { "key": "d", "text": "from" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Die for", "meaning": "কোন কিছুর জন্য জীবন উৎসর্গ করা", "synonym": "" },
+            { "word": "Die of", "meaning": "রোগে মারা যাওয়া", "synonym": "" },
+            { "word": "Die by", "meaning": "দুর্ঘটনায় মারা যাওয়া", "synonym": "" },
+            { "word": "Die from", "meaning": "অতিরিক্ত খাদ্য গ্রহণ (over eating) এর জন্য মারা যাওয়া", "synonym": "" }
+          ],
+          "solutionExplanation": "লোকটি Over eating বা বেশি খাওয়ার জন্য মারা গেল। এখানে Die হলো Verb আর এরসাথে নিচের Preposition গুলো বসে ভিন্ন ভিন্ন অর্থ দেয় :"
+        },
+        {
+          "uniqueKey": "b2-q834",
+          "originalNumber": "834",
+          "pdfPage": 44,
+          "bookPage": "151",
+          "solutionPdfPage": 44,
+          "direction": "Find Sentence Completion:",
+          "questionText": "The police is looking ____ the case.",
+          "targetWord": "into",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "after" },
+            { "key": "b", "text": "on" },
+            { "key": "c", "text": "up" },
+            { "key": "d", "text": "into" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Look at", "meaning": "পরীক্ষা / পর্যবেক্ষণ করা", "synonym": "" },
+            { "word": "Look up", "meaning": "বই বা অন্য কিছু হতে তথ্য খুঁজে বের করা", "synonym": "" },
+            { "word": "Look into", "meaning": "তদন্ত করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থ : পুলিশ মামলাটি তদন্ত করছে আর তদন্ত করা মানে Look into.\nLook at (পরীক্ষা / পর্যবেক্ষণ করা) – Example: The doctor looks at the wounds.\nLook up (বই বা অন্য কিছু হতে তথ্য খুঁজে বের করা) – Example: Look up the word in dictionary.\nLook into (তদন্ত করা) – Example: The police look into the matter."
+        },
+        {
+          "uniqueKey": "b2-q835",
+          "originalNumber": "835",
+          "pdfPage": 44,
+          "bookPage": "151",
+          "solutionPdfPage": 44,
+          "direction": "Find Sentence Completion:",
+          "questionText": "____ your shoes before entering the room.",
+          "targetWord": "put off",
+          "questionType": "idiom_phrase",
+          "options": [
+            { "key": "a", "text": "put out" },
+            { "key": "b", "text": "put off" },
+            { "key": "c", "text": "put away" },
+            { "key": "d", "text": "put on" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Put off", "meaning": "জুতা/ পোশাক খুলে ফেলা", "synonym": "" },
+            { "word": "Put on", "meaning": "পরিধান করা", "synonym": "" },
+            { "word": "Put out", "meaning": "বাতি নিভানো", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থ : রুমে ঢুকতে হলে জুতা ---- করতে হবে। নিশ্চয়ই বুঝতে পারছেন জুতা খুলতে হবে। তাই put off হবে। কারণ:"
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e6",
+      "originalHeading": "Islami Bank Bangladesh Ltd. AO (Grade-3) – 2013",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Assistant Officer (AO, Grade-3) – 2013",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Assistant Officer (AO, Grade-3)",
+      "year": 2013,
+      "bankType": "private_bank",
+      "pdfPages": [44, 45],
+      "bookPages": ["151", "152", "153"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q836",
+          "originalNumber": "836",
+          "pdfPage": 44,
+          "bookPage": "151",
+          "solutionPdfPage": 44,
+          "direction": "Select the correct word or phrase which is almost opposite in meaning to the word.",
+          "questionText": "ALLY",
+          "targetWord": "ALLY",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "Enemy" },
+            { "key": "b", "text": "Beautiful" },
+            { "key": "c", "text": "Answer below" },
+            { "key": "d", "text": "Conduct" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Ally", "meaning": "ঐক্য; বন্ধু", "synonym": "" },
+            { "word": "Enemy", "meaning": "শত্রু", "synonym": "" },
+            { "word": "Conduct", "meaning": "আচরণ", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q837",
+          "originalNumber": "837",
+          "pdfPage": 44,
+          "bookPage": "151",
+          "solutionPdfPage": 44,
+          "direction": "Select the correct word or phrase which is almost opposite in meaning to the word.",
+          "questionText": "BEND",
+          "targetWord": "BEND",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "Right" },
+            { "key": "b", "text": "Tough" },
+            { "key": "c", "text": "Elegant" },
+            { "key": "d", "text": "Straight" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Bend", "meaning": "বাঁকানো", "synonym": "" },
+            { "word": "Tough", "meaning": "কঠিন", "synonym": "" },
+            { "word": "Straight", "meaning": "সোজা", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q838",
+          "originalNumber": "838",
+          "pdfPage": 45,
+          "bookPage": "152",
+          "solutionPdfPage": 45,
+          "direction": "Select the correct word or phrase which is almost opposite in meaning to the word.",
+          "questionText": "BLUNT",
+          "targetWord": "BLUNT",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "Sharp" },
+            { "key": "b", "text": "Ripple" },
+            { "key": "c", "text": "Triple" },
+            { "key": "d", "text": "Select" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Blunt", "meaning": "ভোঁতা", "synonym": "" },
+            { "word": "Sharp", "meaning": "তীক্ষ্ণ", "synonym": "" },
+            { "word": "Ripple", "meaning": "ঢেউয়ের মত উঁচু নিচু", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q839",
+          "originalNumber": "839",
+          "pdfPage": 45,
+          "bookPage": "152",
+          "solutionPdfPage": 45,
+          "direction": "Select the correct word or phrase which is almost opposite in meaning to the word.",
+          "questionText": "BLESS",
+          "targetWord": "BLESS",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "Waste" },
+            { "key": "b", "text": "Curse" },
+            { "key": "c", "text": "Tamarind" },
+            { "key": "d", "text": "House" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Bless", "meaning": "আশীর্বাদ", "synonym": "" },
+            { "word": "Curse", "meaning": "অভিশাপ", "synonym": "" },
+            { "word": "Tamarind", "meaning": "এক ধরনের শক্ত গাছ, ফল; তেঁতুল গাছ বা তেঁতুল", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q840",
+          "originalNumber": "840",
+          "pdfPage": 45,
+          "bookPage": "152",
+          "solutionPdfPage": 45,
+          "direction": "Select the correct word or phrase which is almost opposite in meaning to the word.",
+          "questionText": "BORROW",
+          "targetWord": "BORROW",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "Lend" },
+            { "key": "b", "text": "Youth" },
+            { "key": "c", "text": "Yield" },
+            { "key": "d", "text": "Produce" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Borrow", "meaning": "ধার নেয়া", "synonym": "" },
+            { "word": "Lend", "meaning": "ধার দেয়া", "synonym": "" },
+            { "word": "Produce", "meaning": "উৎপন্ন করা", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q841",
+          "originalNumber": "841",
+          "pdfPage": 45,
+          "bookPage": "152",
+          "solutionPdfPage": 45,
+          "direction": "Choose the correct pair of words that are similar meaning of the given pair of words.",
+          "questionText": "Month: March",
+          "targetWord": "Month: March",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Play : Shakespeare" },
+            { "key": "b", "text": "Cinema : Name" },
+            { "key": "c", "text": "Nobel : Title" },
+            { "key": "d", "text": "City : Tokyo" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "একটি মাসের নাম হলো মার্চ আর একটি শহরের নাম হলো Tokyo."
+        },
+        {
+          "uniqueKey": "b2-q842",
+          "originalNumber": "842",
+          "pdfPage": 45,
+          "bookPage": "152",
+          "solutionPdfPage": 45,
+          "direction": "Choose the correct pair of words that are similar meaning of the given pair of words.",
+          "questionText": "Bench : Stool",
+          "targetWord": "Bench : Stool",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Room: Veranda" },
+            { "key": "b", "text": "Cup: Saucer" },
+            { "key": "c", "text": "Yardstick: Foot rule" },
+            { "key": "d", "text": "Table : Cupboard" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "Book prints 'ans. C' (Yardstick: Foot rule), whereas the S: explanation justifies 'Room: Veranda' (option a).",
+          "solutionTable": [],
+          "solutionExplanation": "Bench এর চেয়ে ছোট Stool (বসার জন্য ছোট টুল)। আর Room এর চেয়ে ছোট Veranda."
+        },
+        {
+          "uniqueKey": "b2-q843",
+          "originalNumber": "843",
+          "pdfPage": 45,
+          "bookPage": "152",
+          "solutionPdfPage": 45,
+          "direction": "Choose the correct pair of words that are similar meaning of the given pair of words.",
+          "questionText": "Money: Misappropriation",
+          "targetWord": "Money: Misappropriation",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Writing : Plagiarism" },
+            { "key": "b", "text": "Gold : Theft" },
+            { "key": "c", "text": "Confidence : Deception" },
+            { "key": "d", "text": "Germ : Diseases" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Misappropriation", "meaning": "আত্মসাৎ", "synonym": "" },
+            { "word": "Plagiarism", "meaning": "লেখা চুরি", "synonym": "" },
+            { "word": "Deception", "meaning": "ধোকা", "synonym": "" },
+            { "word": "Germ", "meaning": "জীবাণু", "synonym": "" }
+          ],
+          "solutionExplanation": "অন্যের Money যখন দুর্নীতি/চুরির মাধ্যমে আত্মসাৎ করা হয় তখন তা Misappropriation.\nঅন্যের Writing বা লেখা দুর্নীতি/চুরির মাধ্যমে আত্মসাৎ করা হয় তখন তা Plagiarism."
+        },
+        {
+          "uniqueKey": "b2-q844",
+          "originalNumber": "844",
+          "pdfPage": 45,
+          "bookPage": "152",
+          "solutionPdfPage": 45,
+          "direction": "Choose the correct pair of words that are similar meaning of the given pair of words.",
+          "questionText": "Tooth: Gum",
+          "targetWord": "Tooth: Gum",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Chest: Ribs" },
+            { "key": "b", "text": "Bone: Joint" },
+            { "key": "c", "text": "Heart: Aorta" },
+            { "key": "d", "text": "Eye: Socket" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Question stem, options, and 'ans. D' appear at the bottom of Book p. 152 (PDF p. 45L); its S: explanation appears at the top of Book p. 153 (PDF p. 45R).",
+          "solutionTable": [],
+          "solutionExplanation": "এটি সমাধান করার জন্য আপনাকে Socket অর্থ জানতে হবে। Socket মানে সাধারণত আমরা জানি যেখানে Plug আটকানো থাকে তবে আপনি জেনে অবাক হবেন যে, শরীরবিদ্যার ভাষায় Socket হলো যেখানে Eye আটকানো থাকে। তাই Tooth আটকানো থাকে Gum বা মাড়িতে। আর Eye আটকানো থাকে Socket এ।"
+        },
+        {
+          "uniqueKey": "b2-q845",
+          "originalNumber": "845",
+          "pdfPage": 45,
+          "bookPage": "153",
+          "solutionPdfPage": 45,
+          "direction": "Choose the correct pair of words that are similar meaning of the given pair of words.",
+          "questionText": "Diamond : Necklace",
+          "targetWord": "Diamond : Necklace",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Cars : Roads" },
+            { "key": "b", "text": "Flowers : Bouquet" },
+            { "key": "c", "text": "Gold : Bangle" },
+            { "key": "d", "text": "Books : Shop" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Diamond", "meaning": "হীরক", "synonym": "" },
+            { "word": "Necklace", "meaning": "গহনা", "synonym": "" },
+            { "word": "Bouquet", "meaning": "তোড়া", "synonym": "" },
+            { "word": "Bangle", "meaning": "ব্রেসলেট", "synonym": "" }
+          ],
+          "solutionExplanation": "Diamond দিয়ে Necklace বানানো হয়। আর Flowers দিয়ে Bouquet বানানো হয়।"
+        },
+        {
+          "uniqueKey": "b2-q846",
+          "originalNumber": "846",
+          "pdfPage": 45,
+          "bookPage": "153",
+          "solutionPdfPage": 45,
+          "direction": "",
+          "questionText": "Give my ____ to him.",
+          "targetWord": "best compliment",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "warm compliment" },
+            { "key": "b", "text": "complements" },
+            { "key": "c", "text": "heartiest complement" },
+            { "key": "d", "text": "best compliment" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "এখানে b) এবং c) বাদ কারণ Complement মানে পরিপূরক যা বাক্যের অর্থের সাথে খাপ খায় না। d) হবে কারণ Compliment মানে কারো ভালো চাওয়া, শুভ কামনা করা। a) এর Warm compliment মানে উষ্ণ শুভকামনা - যা আসলে একটি Good answer কিন্তু d).এর Best compliment মানে আসলে Best wishes, যা এই বাক্যের জন্য Best answer, তাই উত্তর d). তবে d) না থাকল উত্তর a) হতো।"
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e7",
+      "originalHeading": "Islami Bank Bangladesh Ltd. Field Officer, RDS – 2013",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. Field Officer (RDS) – 2013",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Field Officer (RDS)",
+      "year": 2013,
+      "bankType": "private_bank",
+      "pdfPages": [45, 46],
+      "bookPages": ["153", "154"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q847",
+          "originalNumber": "847",
+          "pdfPage": 45,
+          "bookPage": "153",
+          "solutionPdfPage": 45,
+          "direction": "",
+          "questionText": "Every body should ____ their old parents.",
+          "targetWord": "Look after",
+          "questionType": "idiom_phrase",
+          "options": [
+            { "key": "a", "text": "Look at" },
+            { "key": "b", "text": "Look after" },
+            { "key": "c", "text": "Look up" },
+            { "key": "d", "text": "Look into" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Look at", "meaning": "তাকানো", "synonym": "" },
+            { "word": "Look up", "meaning": "বই বা অন্য কিছু হতে তথ্য খুঁজে বের করা", "synonym": "" },
+            { "word": "Look into", "meaning": "তদন্ত করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থ : প্রত্যেকের তাদের পিতামাতাকে দেখাশোনা/লালন পালন করা উচিত। আর Look after someone or something মানে কোন কিছুর যত্ন নেয়া, দেখাশোনা করা বা Take care করা। তাই এটি হবে।\nLook at (তাকানো) – Example: The doctor looks at the wounds.\nLook up (বই বা অন্য কিছু হতে তথ্য খুঁজে বের করা) – Example: Look up the word in dictionary.\nLook into (তদন্ত করা) – Example: The police look into the matter."
+        },
+        {
+          "uniqueKey": "b2-q848",
+          "originalNumber": "848",
+          "pdfPage": 45,
+          "bookPage": "153",
+          "solutionPdfPage": 45,
+          "direction": "",
+          "questionText": "They live ____ catching fish.",
+          "targetWord": "on",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "by" },
+            { "key": "b", "text": "on" },
+            { "key": "c", "text": "with" },
+            { "key": "d", "text": "for" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "বাক্যের অর্থ: তারা মাছ ধরে জীবিকা নির্বাহ করে।\nএখানে live on something মানে হলো কোন কিছুর মাধ্যমে জীবিকা নির্বাহ করা। তাই এটাই উত্তর।\nLive by something → কোন স্থানের পাশে বাস করা। যেমন: I would love to live by the sea.\nLive for someone or something → কারো জন্য বাঁচা। যেমন: She Just lives for her children.\nLive with something → কোনকিছু সহ্য করা। যেমন: Mary refused to live with the proposed change."
+        },
+        {
+          "uniqueKey": "b2-q849",
+          "originalNumber": "849",
+          "pdfPage": 46,
+          "bookPage": "154",
+          "solutionPdfPage": 46,
+          "direction": "",
+          "questionText": "Javed has no interest ____ music.",
+          "targetWord": "in",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "for" },
+            { "key": "b", "text": "in" },
+            { "key": "c", "text": "with" },
+            { "key": "d", "text": "at" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Interest in something মানে কোন কিছুর প্রতি তীব্র আকর্ষণ থাকা। এখানে বাক্যের অর্থ : জাবেদের সংগীতের প্রতি কোন তীব্র আকর্ষণ নেই।"
+        },
+        {
+          "uniqueKey": "b2-q850",
+          "originalNumber": "850",
+          "pdfPage": 46,
+          "bookPage": "154",
+          "solutionPdfPage": 46,
+          "direction": "",
+          "questionText": "Every body should ____ their old parents.",
+          "targetWord": "Look after",
+          "questionType": "idiom_phrase",
+          "options": [
+            { "key": "a", "text": "Look at" },
+            { "key": "b", "text": "Look after" },
+            { "key": "c", "text": "Look up" },
+            { "key": "d", "text": "Look into" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Book repeats Q.847 verbatim here as Q.850 (with 'পরীক্ষা / পর্যবেক্ষণ করা' for 'Look at' in the table).",
+          "solutionTable": [
+            { "word": "Look at", "meaning": "পরীক্ষা / পর্যবেক্ষণ করা", "synonym": "" },
+            { "word": "Look up", "meaning": "বই বা অন্য কিছু হতে তথ্য খুঁজে বের করা", "synonym": "" },
+            { "word": "Look into", "meaning": "তদন্ত করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থ : প্রত্যেকের তাদের পিতামাতাকে দেখাশোনা/লালন পালন করা উচিত। আর Look after someone or something মানে কোন কিছুর যত্ন নেয়া, দেখাশোনা করা বা Take care করা। তাই এটি হবে।\nLook at (পরীক্ষা / পর্যবেক্ষণ করা) – Example: The doctor looks at the wounds.\nLook up (বই বা অন্য কিছু হতে তথ্য খুঁজে বের করা) – Example: Look up the word in dictionary.\nLook into (তদন্ত করা) – Example: The police look into the matter."
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e8",
+      "originalHeading": "Shahjalal Islami Bank Ltd. TO (Cash) – 2013",
+      "normalizedExamName": "Shahjalal Islami Bank Ltd. Trainee Officer (Cash) – 2013",
+      "organization": "Shahjalal Islami Bank Ltd.",
+      "position": "Trainee Officer (Cash)",
+      "year": 2013,
+      "bankType": "private_bank",
+      "pdfPages": [46],
+      "bookPages": ["154", "155"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q851",
+          "originalNumber": "851",
+          "pdfPage": 46,
+          "bookPage": "154",
+          "solutionPdfPage": 46,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "The teacher ordered Kamal to leave the room and ____ him to return.",
+          "targetWord": "forbade",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "stopped" },
+            { "key": "b", "text": "refused" },
+            { "key": "c", "text": "forbade" },
+            { "key": "d", "text": "challenged" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Stopped", "meaning": "থামানো", "synonym": "" },
+            { "word": "Refuse", "meaning": "প্রত্যাখান করা", "synonym": "" },
+            { "word": "Forbade", "meaning": "নিষেধ করা", "synonym": "" },
+            { "word": "Challenge", "meaning": "প্রতিদ্বন্দ্বিতায় আহ্বান", "synonym": "" }
+          ],
+          "solutionExplanation": "Kamal কে শিক্ষক নিষেধ করে দিয়েছে রুমে ফিরে না আসতে।"
+        },
+        {
+          "uniqueKey": "b2-q852",
+          "originalNumber": "852",
+          "pdfPage": 46,
+          "bookPage": "154",
+          "solutionPdfPage": 46,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "I hope you must have ____ by now that failures are the stepping stones to success.",
+          "targetWord": "realised",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "known" },
+            { "key": "b", "text": "felt" },
+            { "key": "c", "text": "decided" },
+            { "key": "d", "text": "realised" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Decide", "meaning": "সিদ্ধান্ত গ্রহণ করা", "synonym": "" },
+            { "word": "Known", "meaning": "পরিচিত", "synonym": "" },
+            { "word": "Felt", "meaning": "পশমি বস্ত্র; অনুভব", "synonym": "" },
+            { "word": "Realised", "meaning": "অনুধাবন", "synonym": "" }
+          ],
+          "solutionExplanation": "আমি আশা করি তুমি অনুধাবন করেছ যে .....। তাই Realised হবে।"
+        },
+        {
+          "uniqueKey": "b2-q853",
+          "originalNumber": "853",
+          "pdfPage": 46,
+          "bookPage": "154",
+          "solutionPdfPage": 46,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "Cholera is mainly ____ through contaminated food and drinks.",
+          "targetWord": "transmitted",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "conducted" },
+            { "key": "b", "text": "transferred" },
+            { "key": "c", "text": "circulated" },
+            { "key": "d", "text": "transmitted" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Conduct", "meaning": "পরিচালনা করা", "synonym": "" },
+            { "word": "Transfer", "meaning": "স্থানান্তরিত", "synonym": "" },
+            { "word": "Circulate", "meaning": "প্রবাহিত করা", "synonym": "" },
+            { "word": "Transmit", "meaning": "প্রেরণ করা/ ছড়িয়ে পড়া", "synonym": "" }
+          ],
+          "solutionExplanation": "Cholera প্রধানত ছড়ায় খাদ্য দ্রব্য অথবা পানীয় থেকে। আর তাই Transmitted হবে।"
+        },
+        {
+          "uniqueKey": "b2-q854",
+          "originalNumber": "854",
+          "pdfPage": 46,
+          "bookPage": "155",
+          "solutionPdfPage": 46,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "He was not willing to accept the ____",
+          "targetWord": "blame",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "wrong" },
+            { "key": "b", "text": "blame" },
+            { "key": "c", "text": "fault" },
+            { "key": "d", "text": "sorry" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Wrong", "meaning": "ভুল/ অন্যায়", "synonym": "" },
+            { "word": "Blame", "meaning": "দায়ীকরা; দোষারোপ করা; অভিযোগ", "synonym": "" },
+            { "word": "Fault", "meaning": "দোষ", "synonym": "" },
+            { "word": "Willing", "meaning": "ইচ্ছুক", "synonym": "" }
+          ],
+          "solutionExplanation": "সে অভিযোগটি স্বীকার বা গ্রহণ করতে রাজি ছিল না। তাই Blame ব্যবহার হয়েছে।"
+        },
+        {
+          "uniqueKey": "b2-q855",
+          "originalNumber": "855",
+          "pdfPage": 46,
+          "bookPage": "155",
+          "solutionPdfPage": 46,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "They have ____ up the deficit.",
+          "targetWord": "covered",
+          "questionType": "idiom_phrase",
+          "options": [
+            { "key": "a", "text": "covered" },
+            { "key": "b", "text": "filled" },
+            { "key": "c", "text": "made" },
+            { "key": "d", "text": "pulled" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Book prints 'ans. B' (filled), whereas the S: explanation explicitly states `'Cover up' phrase টি ব্যবহৃত হয়েছে`, pointing to option A (covered).",
+          "solutionTable": [
+            { "word": "Cover", "meaning": "আবৃত করা", "synonym": "" },
+            { "word": "Fill", "meaning": "পূর্ণ করা বা হওয়া", "synonym": "" },
+            { "word": "Deficit", "meaning": "ঋণ, দেনা", "synonym": "" },
+            { "word": "Pull", "meaning": "টানা", "synonym": "" }
+          ],
+          "solutionExplanation": "ঘাটতি বা অভাব লুকানো বা গোপন করা অর্থে 'Cover up' phrase টি ব্যবহৃত হয়েছে।"
+        },
+        {
+          "uniqueKey": "b2-q856",
+          "originalNumber": "856",
+          "pdfPage": 46,
+          "bookPage": "155",
+          "solutionPdfPage": 46,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Advice, Advise",
+          "targetWord": "Advice, Advise",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "Book omits the Bengali meaning next to 'Advise' (printing 'উপদেশ দেওয়া' shifted onto Q.857 'Eminent').",
+          "solutionTable": [
+            { "word": "Advice", "meaning": "উপদেশ", "synonym": "" },
+            { "word": "Advise", "meaning": "", "synonym": "" }
+          ],
+          "solutionExplanation": "Advice – (উপদেশ) Test magic publication is always there to provide advice, to guide you through more complex issues.\nAdvise – Advise your clients in the choice of entity to utilize for any given business venture."
+        },
+        {
+          "uniqueKey": "b2-q857",
+          "originalNumber": "857",
+          "pdfPage": 46,
+          "bookPage": "155",
+          "solutionPdfPage": 46,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Eminent, Imminent",
+          "targetWord": "Eminent, Imminent",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "Misprint in book: '(উপদেশ দেওয়া)' (the Bengali meaning for 'Advise' in Q.856) is printed beside 'Eminent', while '(বিখ্যাত)' is shifted onto Q.858 'Habit'.",
+          "solutionTable": [
+            { "word": "Eminent", "meaning": "উপদেশ দেওয়া", "synonym": "" },
+            { "word": "Imminent", "meaning": "", "synonym": "" }
+          ],
+          "solutionExplanation": "Eminent – (উপদেশ দেওয়া) A transient association with owners, lodgers or tenants, however eminent, will not normally be considered important.\nImminent – There is a payoff seems imminent about the many the most puzzling"
+        },
+        {
+          "uniqueKey": "b2-q858",
+          "originalNumber": "858",
+          "pdfPage": 46,
+          "bookPage": "155",
+          "solutionPdfPage": 46,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Habit, Custom",
+          "targetWord": "Habit, Custom",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "Misprint in book: '(বিখ্যাত)' (the Bengali meaning for 'Eminent' in Q.857) is printed beside 'Habit' here.",
+          "solutionTable": [
+            { "word": "Habit", "meaning": "বিখ্যাত", "synonym": "" },
+            { "word": "Custom", "meaning": "", "synonym": "" }
+          ],
+          "solutionExplanation": "Habit – (বিখ্যাত) The change in eating habit has the report says been caused by the high pressure working culture in the united kingdom.\nCustom – customs officer, who ripped his head off in search of drugs."
+        },
+        {
+          "uniqueKey": "b2-q859",
+          "originalNumber": "859",
+          "pdfPage": 46,
+          "bookPage": "155",
+          "solutionPdfPage": 46,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Human, Humane",
+          "targetWord": "Human, Humane",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Human", "meaning": "মানুষ", "synonym": "" },
+            { "word": "Humane", "meaning": "", "synonym": "" }
+          ],
+          "solutionExplanation": "Human – (মানুষ) human rights watch - keeps an eye on human rights around the world.\nHumane – Art makes people humane, forms a wholesome personality; moreover, art is able to correct psychological pathologies."
+        },
+        {
+          "uniqueKey": "b2-q860",
+          "originalNumber": "860",
+          "pdfPage": 46,
+          "bookPage": "155",
+          "solutionPdfPage": 46,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Practice, Practise",
+          "targetWord": "Practice, Practise",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Practice", "meaning": "কর্ম; চেষ্টা", "synonym": "" },
+            { "word": "Practise", "meaning": "", "synonym": "" }
+          ],
+          "solutionExplanation": "Practice – (কর্ম; চেষ্টা) You need more practice.\nPractise – You should practise more.\nIn the main varieties of English from outside North America, PRACTICE is the noun, and PRACTISE is the verb. For instance, we would say that a doctor with a private practice practises privately. There is no such distinction in American English, where PRACTICE is both a noun and a verb, and PRACTISE is not used at all."
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e9",
+      "originalHeading": "Shahjalal Islami Bank Ltd. (TO) – 2013",
+      "normalizedExamName": "Shahjalal Islami Bank Ltd. Trainee Officer (TO) – 2013",
+      "organization": "Shahjalal Islami Bank Ltd.",
+      "position": "Trainee Officer (TO)",
+      "year": 2013,
+      "bankType": "private_bank",
+      "pdfPages": [46, 47],
+      "bookPages": ["155", "156"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q861",
+          "originalNumber": "861",
+          "pdfPage": 46,
+          "bookPage": "155",
+          "solutionPdfPage": 46,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "You need ____ shoes for walking in the hills.",
+          "targetWord": "sturdy",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "good" },
+            { "key": "b", "text": "comfortable" },
+            { "key": "c", "text": "satisfactory" },
+            { "key": "d", "text": "sturdy" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Satisfactory", "meaning": "সন্তোষজনক", "synonym": "" },
+            { "word": "Sturdy", "meaning": "শক্ত", "synonym": "" }
+          ],
+          "solutionExplanation": "একটি শক্ত জুতোর প্রয়োজন বুঝিয়েছে বাক্যটিতে।"
+        },
+        {
+          "uniqueKey": "b2-q862",
+          "originalNumber": "862",
+          "pdfPage": 47,
+          "bookPage": "156",
+          "solutionPdfPage": 47,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "Authority ____ when it is not supported by the moral purity of its user.",
+          "targetWord": "crumbles",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "waits" },
+            { "key": "b", "text": "crumbles" },
+            { "key": "c", "text": "empowers" },
+            { "key": "d", "text": "prevails" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Waits", "meaning": "অপেক্ষা করা", "synonym": "" },
+            { "word": "Crumbles", "meaning": "নষ্ট করে দেয়া", "synonym": "" },
+            { "word": "Empowers", "meaning": "ক্ষমতা দেয়া", "synonym": "" },
+            { "word": "Prevails", "meaning": "বিজয় লাভ করা", "synonym": "" }
+          ],
+          "solutionExplanation": "যখন গ্রাহকদের Moral এর কাজে লাগছে না, তাই Authority তা নষ্ট করে দিল।"
+        },
+        {
+          "uniqueKey": "b2-q863",
+          "originalNumber": "863",
+          "pdfPage": 47,
+          "bookPage": "156",
+          "solutionPdfPage": 47,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "No one likes to be forced into ____ situations.",
+          "targetWord": "humiliating",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "humble" },
+            { "key": "b", "text": "insulting" },
+            { "key": "c", "text": "humiliating" },
+            { "key": "d", "text": "infuriating" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Humble", "meaning": "বিনীত", "synonym": "" },
+            { "word": "Insulting", "meaning": "অপমানজনক", "synonym": "" },
+            { "word": "Situations", "meaning": "পরিস্থিতি", "synonym": "" },
+            { "word": "Humiliating", "meaning": "অবমাননাকর", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q864",
+          "originalNumber": "864",
+          "pdfPage": 47,
+          "bookPage": "156",
+          "solutionPdfPage": 47,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "The reward is a ____ of her service to mankind.",
+          "targetWord": "recognition",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "momento" },
+            { "key": "b", "text": "memorial" },
+            { "key": "c", "text": "recognition" },
+            { "key": "d", "text": "witness" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "এই পুরস্কারটি তার মানবজাতির সেবার স্বীকৃতিস্বরূপ।"
+        },
+        {
+          "uniqueKey": "b2-q865",
+          "originalNumber": "865",
+          "pdfPage": 47,
+          "bookPage": "156",
+          "solutionPdfPage": 47,
+          "direction": "Choose the most appropriate alternative to complete the sentence.",
+          "questionText": "Though they did not speak to each other much, there was a ____ understanding between them.",
+          "targetWord": "tacit",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "placid" },
+            { "key": "b", "text": "contractual" },
+            { "key": "c", "text": "tacit" },
+            { "key": "d", "text": "verbal" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Placid", "meaning": "শান্ত", "synonym": "" },
+            { "word": "Tacit", "meaning": "নির্বাক, মৌন", "synonym": "" }
+          ],
+          "solutionExplanation": "যদিও তারা নিজেদের মাঝে তেমন একটা কথা বলে না তবুও তাদের মধ্যে মৌন (Tacit) বোঝাপোড়া আছে।"
+        },
+        {
+          "uniqueKey": "b2-q866",
+          "originalNumber": "866",
+          "pdfPage": 47,
+          "bookPage": "156",
+          "solutionPdfPage": 47,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Access, Excess",
+          "targetWord": "Access, Excess",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Access", "meaning": "প্রবেশাধিকার", "synonym": "" },
+            { "word": "Excess", "meaning": "আধিক্য", "synonym": "" }
+          ],
+          "solutionExplanation": "Access – (প্রবেশাধিকার) He permitted the access to the vault.\nExcess – (আধিক্য) We applied excess force than necessary to blend the juice."
+        },
+        {
+          "uniqueKey": "b2-q867",
+          "originalNumber": "867",
+          "pdfPage": 47,
+          "bookPage": "156",
+          "solutionPdfPage": 47,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Cemetery, Symmetry",
+          "targetWord": "Cemetery, Symmetry",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Cemetery", "meaning": "সমাধি", "synonym": "" },
+            { "word": "Symmetry", "meaning": "প্রতিসাম্য", "synonym": "" }
+          ],
+          "solutionExplanation": "Cemetery – (সমাধি) President Jillur Rhaman was burried in a cemetery of his village.\nSymmetry – (প্রতিসাম্য) These buildings look symmetric."
+        },
+        {
+          "uniqueKey": "b2-q868",
+          "originalNumber": "868",
+          "pdfPage": 47,
+          "bookPage": "156",
+          "solutionPdfPage": 47,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Complement, Compliment",
+          "targetWord": "Complement, Compliment",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Complement", "meaning": "পরিপূরক", "synonym": "" },
+            { "word": "Compliment", "meaning": "প্রশংসা", "synonym": "" }
+          ],
+          "solutionExplanation": "Complement – (পরিপূরক) Tea is the complement of coffee.\nCompliment – (প্রশংসা) Watching her paintings, every one greeted her with Compliment."
+        },
+        {
+          "uniqueKey": "b2-q869",
+          "originalNumber": "869",
+          "pdfPage": 47,
+          "bookPage": "156",
+          "solutionPdfPage": 47,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Emerge, Immerse",
+          "targetWord": "Emerge, Immerse",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Emerge", "meaning": "প্রকাশিত হওয়া", "synonym": "" },
+            { "word": "Immerse", "meaning": "ডোবানো", "synonym": "" }
+          ],
+          "solutionExplanation": "Emerge – (প্রকাশিত হওয়া) Bangladesh is a emerging tiger in world economy.\nImmerse – (ডোবানো) Corruption immerse Bangladesh reputation."
+        },
+        {
+          "uniqueKey": "b2-q870",
+          "originalNumber": "870",
+          "pdfPage": 47,
+          "bookPage": "156",
+          "solutionPdfPage": 47,
+          "direction": "Make sentences with the following pairs of words:",
+          "questionText": "Make sentences with the following pairs of words: Emigrant, Immigrant",
+          "targetWord": "Emigrant, Immigrant",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Emigrant", "meaning": "দেশত্যাগকারী", "synonym": "" },
+            { "word": "Immigrant", "meaning": "অভিবাসী", "synonym": "" }
+          ],
+          "solutionExplanation": "Emigrant – (দেশত্যাগকারী) is a noun that describes someone who has left their native homeland in order to settle in another country: For example, “many emigrants left their European home nations in the nineteenth century and headed to the land of opportunity in the USA”.\nImmigrant – (অভিবাসী) is also a noun but this word describes someone who has already entered and settled in another country and has already embarked on a new life there. For example, “it is often the case that many new immigrants can only find low paying manual jobs.”"
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e10",
+      "originalHeading": "Bangladesh Bank (AD) – 2013",
+      "normalizedExamName": "Bangladesh Bank Assistant Director (AD) – 2013",
+      "organization": "Bangladesh Bank",
+      "position": "Assistant Director (AD)",
+      "year": 2013,
+      "bankType": "govt_bank",
+      "pdfPages": [47],
+      "bookPages": ["157"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q871",
+          "originalNumber": "871",
+          "pdfPage": 47,
+          "bookPage": "157",
+          "solutionPdfPage": 47,
+          "direction": "",
+          "questionText": "The synonym of 'notion' is:",
+          "targetWord": "notion",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "truth" },
+            { "key": "b", "text": "impression" },
+            { "key": "c", "text": "faith" },
+            { "key": "d", "text": "fact" },
+            { "key": "e", "text": "actually" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Notion অর্থ হলো ধারণা, মতামত। এর সবচেয়ে কাছাকাছি অর্থ হলো Impression (ধারণা)।"
+        },
+        {
+          "uniqueKey": "b2-q872",
+          "originalNumber": "872",
+          "pdfPage": 47,
+          "bookPage": "157",
+          "solutionPdfPage": 47,
+          "direction": "",
+          "questionText": "The antonym of 'native' is:",
+          "targetWord": "native",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "local" },
+            { "key": "b", "text": "congenial" },
+            { "key": "c", "text": "intrinsic" },
+            { "key": "d", "text": "inborn" },
+            { "key": "e", "text": "alien" }
+          ],
+          "originalBookAnswer": "E",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Local", "meaning": "স্থানীয়", "synonym": "" },
+            { "word": "Congenial", "meaning": "বন্ধুভাবাপন্ন", "synonym": "" },
+            { "word": "Inborn", "meaning": "সহজাত", "synonym": "" },
+            { "word": "Intrinsic", "meaning": "জন্মগত", "synonym": "" }
+          ],
+          "solutionExplanation": "Native মানে হলো স্বদেশী, আর Alien মানে হলো বিদেশী।"
+        },
+        {
+          "uniqueKey": "b2-q873",
+          "originalNumber": "873",
+          "pdfPage": 47,
+          "bookPage": "157",
+          "solutionPdfPage": 47,
+          "direction": "",
+          "questionText": "The synonym of 'reprimand' is:",
+          "targetWord": "reprimand",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "assume" },
+            { "key": "b", "text": "rebuke" },
+            { "key": "c", "text": "reward" },
+            { "key": "d", "text": "revive" },
+            { "key": "e", "text": "remand" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Assume", "meaning": "ধারণা, মনে করা", "synonym": "" },
+            { "word": "Revive", "meaning": "পুনঃপ্রচলন করা", "synonym": "" },
+            { "word": "Reward", "meaning": "পুরস্কার", "synonym": "" },
+            { "word": "Remand", "meaning": "আরো সাক্ষ্যপ্রমাণ সংগ্রহের জন্য (অভিযুক্ত ব্যক্তিকে আদালত থেকে) পুলিশের হেফাজতে পাঠানো", "synonym": "" }
+          ],
+          "solutionExplanation": "Reprimand ও Rebuke মানে হলো তিরস্কার করা।"
+        },
+        {
+          "uniqueKey": "b2-q874",
+          "originalNumber": "874",
+          "pdfPage": 47,
+          "bookPage": "157",
+          "solutionPdfPage": 47,
+          "direction": "",
+          "questionText": "The antonym of 'preserve' is:",
+          "targetWord": "preserve",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "protect" },
+            { "key": "b", "text": "secure" },
+            { "key": "c", "text": "measure" },
+            { "key": "d", "text": "defend" },
+            { "key": "e", "text": "ruin" }
+          ],
+          "originalBookAnswer": "E",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Preserve means securing something (সংরক্ষণ করা), এর বিপরীত শব্দ হলো Ruin (ধ্বংস করা)।"
+        },
+        {
+          "uniqueKey": "b2-q875",
+          "originalNumber": "875",
+          "pdfPage": 47,
+          "bookPage": "157",
+          "solutionPdfPage": 47,
+          "direction": "Fill in the blanks",
+          "questionText": "Lucky is to fortunate as weak is to ____.",
+          "targetWord": "fragile",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "humble" },
+            { "key": "b", "text": "obsolete" },
+            { "key": "c", "text": "legitimate" },
+            { "key": "d", "text": "fragile" },
+            { "key": "e", "text": "confused" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Humble", "meaning": "বিনীত", "synonym": "" },
+            { "word": "Legitimate", "meaning": "আইনসম্মত", "synonym": "" },
+            { "word": "Obsolete", "meaning": "পুরাতন বা অপ্রচলিত", "synonym": "" },
+            { "word": "Confused", "meaning": "হতবুদ্ধি করা", "synonym": "" }
+          ],
+          "solutionExplanation": "আমরা বাক্য দিয়ে বুঝতে চেষ্টা করি, As one is lucky, he/she becomes fortunate. As one is weak, he/she becomes fragile অতএব বোঝা যাচ্ছে সামগ্রিক অর্থ পরিব্যাপ্তিতে Weak এর সাথে Fragile এর Relation করা যায়।"
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e11",
+      "originalHeading": "Social Islami Bank Ltd. (PO) – 2013",
+      "normalizedExamName": "Social Islami Bank Ltd. Probationary Officer (PO) – 2013",
+      "organization": "Social Islami Bank Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2013,
+      "bankType": "private_bank",
+      "pdfPages": [48],
+      "bookPages": ["158"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q876",
+          "originalNumber": "876",
+          "pdfPage": 48,
+          "bookPage": "158",
+          "solutionPdfPage": 48,
+          "direction": "Make sentences with the following phrases.",
+          "questionText": "Make sentences with the following phrases: Far and wide",
+          "targetWord": "Far and wide",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Far and wide", "meaning": "সর্বত্র", "synonym": "" }
+          ],
+          "solutionExplanation": "Far and wide -(সর্বত্র) → People came from far and wide to see Taj Mahal"
+        },
+        {
+          "uniqueKey": "b2-q877",
+          "originalNumber": "877",
+          "pdfPage": 48,
+          "bookPage": "158",
+          "solutionPdfPage": 48,
+          "direction": "Make sentences with the following phrases.",
+          "questionText": "Make sentences with the following phrases: On the sly",
+          "targetWord": "On the sly",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "On the sly", "meaning": "গোপনে", "synonym": "" }
+          ],
+          "solutionExplanation": "On the sly -(গোপনে) → He went away from this meeting on the sly."
+        },
+        {
+          "uniqueKey": "b2-q878",
+          "originalNumber": "878",
+          "pdfPage": 48,
+          "bookPage": "158",
+          "solutionPdfPage": 48,
+          "direction": "Make sentences with the following phrases.",
+          "questionText": "Make sentences with the following phrases: In the wake of",
+          "targetWord": "In the wake of",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "In the wake of", "meaning": "অব্যবহিত পরে", "synonym": "" }
+          ],
+          "solutionExplanation": "In the wake of -(অব্যবহিত পরে) → In the wake of yesterday bomb attacks. Airport security was extra tight."
+        },
+        {
+          "uniqueKey": "b2-q879",
+          "originalNumber": "879",
+          "pdfPage": 48,
+          "bookPage": "158",
+          "solutionPdfPage": 48,
+          "direction": "Make sentences with the following phrases.",
+          "questionText": "Make sentences with the following phrases: Set apart",
+          "targetWord": "Set apart",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Set apart", "meaning": "অন্যদের চেয়ে আলাদা করে দেখানো", "synonym": "" }
+          ],
+          "solutionExplanation": "Set apart (অন্যদের চেয়ে আলাদা করে দেখানো) → What set apart her from the other candidates was that she had a lot of novel ideas."
+        },
+        {
+          "uniqueKey": "b2-q880",
+          "originalNumber": "880",
+          "pdfPage": 48,
+          "bookPage": "158",
+          "solutionPdfPage": 48,
+          "direction": "Make sentences with the following phrases.",
+          "questionText": "Make sentences with the following phrases: Turn aside",
+          "targetWord": "Turn aside",
+          "questionType": "written_sentence_making",
+          "options": [],
+          "originalBookAnswer": "",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "turn someone aside", "meaning": "অনেকের মধ্য থেকে কাউকে একপাশে সরিয়ে দেয়া", "synonym": "" },
+            { "word": "turn something aside", "meaning": "কোন কিছু এড়িয়ে যাওয়া", "synonym": "" }
+          ],
+          "solutionExplanation": "Turn aside – (Turn aside কে দুভাবে লেখা যায়)\ni) turn someone aside (অনেকের মধ্য থেকে কাউকে একপাশে সরিয়ে দেয়া)\nii) turn something aside (কোন কিছু এড়িয়ে যাওয়া)→ The Professor turned the awkward questions aside."
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e12",
+      "originalHeading": "Bangladesh Bank (AD) – 2014",
+      "normalizedExamName": "Bangladesh Bank Assistant Director (AD) – 2014",
+      "organization": "Bangladesh Bank",
+      "position": "Assistant Director (AD)",
+      "year": 2014,
+      "bankType": "govt_bank",
+      "pdfPages": [48, 49],
+      "bookPages": ["158", "159", "160"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q881",
+          "originalNumber": "881",
+          "pdfPage": 48,
+          "bookPage": "158",
+          "solutionPdfPage": 48,
+          "direction": "Select from the alternatives, the word that is most closely OPPOSITE in meaning to the word given in capital letters.",
+          "questionText": "DELETERIOUS",
+          "targetWord": "DELETERIOUS",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "impulsive" },
+            { "key": "b", "text": "salubrious" },
+            { "key": "c", "text": "pathetic" },
+            { "key": "d", "text": "inclusive" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Deleterious", "meaning": "ক্ষতিকর/ অনিষ্টকর", "synonym": "" },
+            { "word": "Inclusive", "meaning": "অন্তর্ভুক্তিমূলক", "synonym": "" },
+            { "word": "Pathetic", "meaning": "করুণ, মর্মস্পর্শী", "synonym": "" },
+            { "word": "Impulsive", "meaning": "আবেগপ্রবণ", "synonym": "" },
+            { "word": "Salubrious", "meaning": "স্বাস্থ্যপ্রদ/ স্বাস্থ্যকর", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q882",
+          "originalNumber": "882",
+          "pdfPage": 48,
+          "bookPage": "158",
+          "solutionPdfPage": 48,
+          "direction": "Select from the alternatives, the word that is most closely OPPOSITE in meaning to the word given in capital letters.",
+          "questionText": "USURP",
+          "targetWord": "USURP",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "rise rapidly" },
+            { "key": "b", "text": "usefully" },
+            { "key": "c", "text": "produce quickly" },
+            { "key": "d", "text": "own rightfully" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Rise rapidly", "meaning": "দ্রুততার সাথে বৃদ্ধি পাওয়া", "synonym": "" },
+            { "word": "Use fully", "meaning": "পরিপূর্ণ ব্যবহার", "synonym": "" },
+            { "word": "Rightfully", "meaning": "বৈধভাবে", "synonym": "" },
+            { "word": "Produce quickly", "meaning": "দ্রুত উৎপাদন করা", "synonym": "" },
+            { "word": "Usurp", "meaning": "জবরদখল/ অন্যায়ভাবে দখল করা", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q883",
+          "originalNumber": "883",
+          "pdfPage": 48,
+          "bookPage": "158",
+          "solutionPdfPage": 48,
+          "direction": "Select from the alternatives, the word that is most closely OPPOSITE in meaning to the word given in capital letters.",
+          "questionText": "DISCORDANT",
+          "targetWord": "DISCORDANT",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "harsh" },
+            { "key": "b", "text": "different" },
+            { "key": "c", "text": "harmonious" },
+            { "key": "d", "text": "separate" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Discordant", "meaning": "শ্রুতিকটু", "synonym": "" },
+            { "word": "Harsh", "meaning": "কর্কশ", "synonym": "" },
+            { "word": "Different", "meaning": "বিভিন্ন", "synonym": "" },
+            { "word": "Harmonious", "meaning": "সুরেলা", "synonym": "" },
+            { "word": "Separate", "meaning": "পৃথক", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q884",
+          "originalNumber": "884",
+          "pdfPage": 48,
+          "bookPage": "159",
+          "solutionPdfPage": 48,
+          "direction": "Select from the alternatives, the word that is most closely OPPOSITE in meaning to the word given in capital letters.",
+          "questionText": "INSOUCIANCE",
+          "targetWord": "INSOUCIANCE",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "indifferent" },
+            { "key": "b", "text": "composure" },
+            { "key": "c", "text": "interest" },
+            { "key": "d", "text": "slumber" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Insouciance", "meaning": "ঔদাসীন্য", "synonym": "" },
+            { "word": "Indifferent", "meaning": "উদাসীন", "synonym": "" },
+            { "word": "Composure", "meaning": "ধৈর্য্য/ আত্মসংযম/ শান্তি", "synonym": "" },
+            { "word": "Interest", "meaning": "আগ্রহ, কৌতূহল, সুদ", "synonym": "" },
+            { "word": "Slumber", "meaning": "তন্দ্রা; সুখে বা আরামে নিদ্রা যাওয়া", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q885",
+          "originalNumber": "885",
+          "pdfPage": 48,
+          "bookPage": "159",
+          "solutionPdfPage": 48,
+          "direction": "Select from the alternatives, the word that is most closely OPPOSITE in meaning to the word given in capital letters.",
+          "questionText": "GRANDIOSE",
+          "targetWord": "GRANDIOSE",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "pretentious" },
+            { "key": "b", "text": "brilliant" },
+            { "key": "c", "text": "egoistic" },
+            { "key": "d", "text": "modest" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Modest", "meaning": "মাঝারি, বিনয়ী, নম্র", "synonym": "" },
+            { "word": "Pretentious", "meaning": "দাম্ভিক", "synonym": "" },
+            { "word": "Brilliant", "meaning": "চকচকে/ প্রখর বুদ্ধিমত্তা", "synonym": "" },
+            { "word": "Egoistic", "meaning": "স্বার্থপর/ অহমিকযুক্ত", "synonym": "" },
+            { "word": "Grandiose", "meaning": "সুবিশাল/ জঁমকালো/ সাড়ম্বর", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q886",
+          "originalNumber": "886",
+          "pdfPage": 48,
+          "bookPage": "159",
+          "solutionPdfPage": 48,
+          "direction": "Select from the alternatives, the word that conveys the SAME MEANING as the word given in capital letters.",
+          "questionText": "INDOLENT",
+          "targetWord": "INDOLENT",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "casual" },
+            { "key": "b", "text": "lethargic" },
+            { "key": "c", "text": "boring" },
+            { "key": "d", "text": "disinterested" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Indolent", "meaning": "কুড়ে/অলস", "synonym": "" },
+            { "word": "Casual", "meaning": "আকস্মিক", "synonym": "" },
+            { "word": "Lethargic", "meaning": "অলস", "synonym": "" },
+            { "word": "Boring", "meaning": "বিরক্তিকর", "synonym": "" },
+            { "word": "Disinterested", "meaning": "নির্লিপ্ত", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q887",
+          "originalNumber": "887",
+          "pdfPage": 48,
+          "bookPage": "159",
+          "solutionPdfPage": 48,
+          "direction": "Select from the alternatives, the word that conveys the SAME MEANING as the word given in capital letters.",
+          "questionText": "HALCYON",
+          "targetWord": "HALCYON",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "luminous" },
+            { "key": "b", "text": "gentle" },
+            { "key": "c", "text": "motionless" },
+            { "key": "d", "text": "peaceful" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Halcyon", "meaning": "শান্ত/ শান্তিপূর্ণ", "synonym": "" },
+            { "word": "Luminous", "meaning": "উজ্জ্বল", "synonym": "" },
+            { "word": "Gentle", "meaning": "ভদ্র", "synonym": "" },
+            { "word": "Motionless", "meaning": "নিশ্চল", "synonym": "" },
+            { "word": "Peaceful", "meaning": "শান্তিপূর্ণ/ শান্তিকর্মী", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q888",
+          "originalNumber": "888",
+          "pdfPage": 48,
+          "bookPage": "159",
+          "solutionPdfPage": 48,
+          "direction": "Select from the alternatives, the word that conveys the SAME MEANING as the word given in capital letters.",
+          "questionText": "VENERATE",
+          "targetWord": "VENERATE",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "defame" },
+            { "key": "b", "text": "abuse" },
+            { "key": "c", "text": "respect" },
+            { "key": "d", "text": "accuse" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Venerate", "meaning": "শ্রদ্ধা করা", "synonym": "" },
+            { "word": "Defame", "meaning": "মানহানি করা", "synonym": "" },
+            { "word": "Abuse", "meaning": "অপব্যবহার করা", "synonym": "" },
+            { "word": "Respect", "meaning": "সম্মান করা", "synonym": "" },
+            { "word": "Accuse", "meaning": "অভিযুক্ত করা", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q889",
+          "originalNumber": "889",
+          "pdfPage": 49,
+          "bookPage": "160",
+          "solutionPdfPage": 49,
+          "direction": "Select from the alternatives, the word that conveys the SAME MEANING as the word given in capital letters.",
+          "questionText": "OBDURATE",
+          "targetWord": "OBDURATE",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "careless" },
+            { "key": "b", "text": "contrary" },
+            { "key": "c", "text": "callous" },
+            { "key": "d", "text": "stubborn" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Obdurate", "meaning": "বদ্ধমূল; অনমনীয়; একগুঁয়ে", "synonym": "" },
+            { "word": "Careless", "meaning": "উদ্বেগহীন", "synonym": "" },
+            { "word": "Contrary", "meaning": "বিপ্রীত; প্রতিকূল", "synonym": "" },
+            { "word": "Stubborn", "meaning": "একগুঁয়ে", "synonym": "" },
+            { "word": "Callous", "meaning": "অনুভূতিহীন; উদাসীন", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q890",
+          "originalNumber": "890",
+          "pdfPage": 49,
+          "bookPage": "160",
+          "solutionPdfPage": 49,
+          "direction": "Select from the alternatives, the word that conveys the SAME MEANING as the word given in capital letters.",
+          "questionText": "ENIGMATIC",
+          "targetWord": "ENIGMATIC",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "pithy" },
+            { "key": "b", "text": "puzzling" },
+            { "key": "c", "text": "complicated" },
+            { "key": "d", "text": "illusive" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Pithy", "meaning": "সারাংশ; সংক্ষিপ্ত", "synonym": "" },
+            { "word": "Illusive", "meaning": "মায়াময়; অলীক", "synonym": "" },
+            { "word": "Complicated", "meaning": "জটিল", "synonym": "" },
+            { "word": "Enigmatic", "meaning": "হেঁয়ালিপূর্ণ; বিভ্রান্তিকর", "synonym": "Puzzling" }
+          ],
+          "solutionExplanation": ""
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e13",
+      "originalHeading": "Bangladesh Commerce Bank Ltd. (JO) – 2014",
+      "normalizedExamName": "Bangladesh Commerce Bank Ltd. Junior Officer (JO) – 2014",
+      "organization": "Bangladesh Commerce Bank Ltd.",
+      "position": "Junior Officer (JO)",
+      "year": 2014,
+      "bankType": "private_bank",
+      "pdfPages": [49],
+      "bookPages": ["160", "161"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q891",
+          "originalNumber": "891",
+          "pdfPage": 49,
+          "bookPage": "160",
+          "solutionPdfPage": 49,
+          "direction": "In each of the following, choose the one which is nearest in meaning to the given wrod.",
+          "questionText": "Prognosis",
+          "targetWord": "Prognosis",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "scheme" },
+            { "key": "b", "text": "forecast" },
+            { "key": "c", "text": "preface" },
+            { "key": "d", "text": "identification" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Direction prints 'wrod.' instead of 'word.' in the original book.",
+          "solutionTable": [
+            { "word": "Prognosis", "meaning": "রোগের সম্ভাব্য গতিধারা সম্বন্ধে পূর্বাভাস", "synonym": "" },
+            { "word": "Scheme", "meaning": "পরিকল্পনা; চক্রান্ত", "synonym": "" },
+            { "word": "Forecast", "meaning": "ভবিষ্যদ্বাণী করা; পূর্বাভাষ দেয়া", "synonym": "" },
+            { "word": "Preface", "meaning": "মুখবন্ধ; প্রস্তাবনা", "synonym": "" },
+            { "word": "Identification", "meaning": "সনাক্তকরণ", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q892",
+          "originalNumber": "892",
+          "pdfPage": 49,
+          "bookPage": "160",
+          "solutionPdfPage": 49,
+          "direction": "In each of the following, choose the one which is nearest in meaning to the given wrod.",
+          "questionText": "Aromatic",
+          "targetWord": "Aromatic",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "crippled" },
+            { "key": "b", "text": "fragrant" },
+            { "key": "c", "text": "sentimental" },
+            { "key": "d", "text": "stinking" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "Book prints 'ans. C' (sentimental), which is a clear misprint for 'B' (fragrant), as confirmed by the S: table ('Aromatic – সুগন্ধময়', 'Fragrant – সুগন্ধময়').",
+          "solutionTable": [
+            { "word": "Aromatic", "meaning": "সুগন্ধময়", "synonym": "" },
+            { "word": "Crippled", "meaning": "খোঁড়া", "synonym": "" },
+            { "word": "Fragrant", "meaning": "সুগন্ধময়", "synonym": "" },
+            { "word": "Sentimental", "meaning": "আবেগসম্পৃক্ত; ভাবপ্রবণ", "synonym": "" },
+            { "word": "Stinking", "meaning": "তীব্র কটু গন্ধযুক্ত", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q893",
+          "originalNumber": "893",
+          "pdfPage": 49,
+          "bookPage": "160",
+          "solutionPdfPage": 49,
+          "direction": "In each of the following, choose the one which is nearest in meaning to the given wrod.",
+          "questionText": "Ostentatious",
+          "targetWord": "Ostentatious",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "wealthy" },
+            { "key": "b", "text": "talkative" },
+            { "key": "c", "text": "showy" },
+            { "key": "d", "text": "noisy" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Ostentatious", "meaning": "লোক দেখাতে পছন্দ করে এমন", "synonym": "" },
+            { "word": "Wealthy", "meaning": "বিত্তশালী", "synonym": "" },
+            { "word": "Talkative", "meaning": "বাচাল", "synonym": "" },
+            { "word": "Showy", "meaning": "লোক দেখাতে পছন্দ করে এমন", "synonym": "" },
+            { "word": "Noisy", "meaning": "কোলাহলপূর্ণ; হৈ চৈ পূর্ণ", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q894",
+          "originalNumber": "894",
+          "pdfPage": 49,
+          "bookPage": "161",
+          "solutionPdfPage": 49,
+          "direction": "In each of the following, choose the one which is OPPOSITE in meaning to the given word.",
+          "questionText": "Synchronized",
+          "targetWord": "Synchronized",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "noisy" },
+            { "key": "b", "text": "discordant" },
+            { "key": "c", "text": "consequent" },
+            { "key": "d", "text": "adorned" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Synchronized", "meaning": "যুগপৎ; সমকালীন", "synonym": "" },
+            { "word": "Noisy", "meaning": "কোলাহলপূর্ণ; হৈ চৈ পূর্ণ", "synonym": "" },
+            { "word": "Discordant", "meaning": "বিসদৃশ; বেসুরো; বেখাপ্পা", "synonym": "" },
+            { "word": "Adorned", "meaning": "অলঙ্কৃত", "synonym": "" },
+            { "word": "Consequent", "meaning": "প্রধানত কোনো কিছুর ফলস্বরূপ (অনুবর্তী; অনুগামী)", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q895",
+          "originalNumber": "895",
+          "pdfPage": 49,
+          "bookPage": "161",
+          "solutionPdfPage": 49,
+          "direction": "In each of the following, choose the one which is OPPOSITE in meaning to the given word.",
+          "questionText": "Facsimile",
+          "targetWord": "Facsimile",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "reproduction" },
+            { "key": "b", "text": "sincere" },
+            { "key": "c", "text": "original" },
+            { "key": "d", "text": "engineered" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Facsimile", "meaning": "লেখা বা ছবির অবিকল প্রতিরূপ", "synonym": "" },
+            { "word": "Reproduction", "meaning": "প্রজনন", "synonym": "" },
+            { "word": "Sincere", "meaning": "আন্তরিক; অকৃত্রিম", "synonym": "" },
+            { "word": "Original", "meaning": "আসল", "synonym": "" },
+            { "word": "Engineered", "meaning": "কোন কিছু দক্ষতার সাথে করা হয়েছে এমন", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e14",
+      "originalHeading": "Mutual Trust Bank Ltd. (MTO) – 2014",
+      "normalizedExamName": "Mutual Trust Bank Ltd. Management Trainee Officer (MTO) – 2014",
+      "organization": "Mutual Trust Bank Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2014,
+      "bankType": "private_bank",
+      "pdfPages": [49, 50],
+      "bookPages": ["161", "162"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q896",
+          "originalNumber": "896",
+          "pdfPage": 49,
+          "bookPage": "161",
+          "solutionPdfPage": 49,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "Lax intellectual property rights penalize cutting-edge research.",
+          "targetWord": "Lax",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "laborious" },
+            { "key": "b", "text": "stringent" },
+            { "key": "c", "text": "unambiguous" },
+            { "key": "d", "text": "innovative" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "E",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Lax", "meaning": "শিথিল বা অসর্তকভাবে করা এমন", "synonym": "" },
+            { "word": "Laborious", "meaning": "শ্রমসাধ্য", "synonym": "" },
+            { "word": "Stringent", "meaning": "কঠোর", "synonym": "" },
+            { "word": "Unambiguous", "meaning": "দ্ব্যর্থহীন, স্পষ্ট", "synonym": "" },
+            { "word": "Innovative", "meaning": "উদ্ভাবনমূলক", "synonym": "" }
+          ],
+          "solutionExplanation": "সমাধানঃ Lax এর কোনো সমার্থক শব্দ Answer choice এ নেই বলে উত্তর e).\nবাক্যের অর্থঃ মেধাসম্পদ স্বত্বেও শিথিল আইন অত্যাধুনিক (Cutting edge) গবেষণাকে অসুবিধায় ফেলে দেয়।"
+        },
+        {
+          "uniqueKey": "b2-q897",
+          "originalNumber": "897",
+          "pdfPage": 49,
+          "bookPage": "161",
+          "solutionPdfPage": 49,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "The government has failed to articulate the ideal regional order.",
+          "targetWord": "articulate",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "initiate" },
+            { "key": "b", "text": "reverberate" },
+            { "key": "c", "text": "resolve" },
+            { "key": "d", "text": "enunciate" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Book numbering skips Q.898 between Book p. 161 (Q.897) and Book p. 162 (Q.899).",
+          "solutionTable": [
+            { "word": "Ideal", "meaning": "আদর্শ", "synonym": "" },
+            { "word": "Initiate", "meaning": "শুরু করা", "synonym": "" },
+            { "word": "Articulate", "meaning": "সুস্পষ্টভাবে/ ব্যাখ্যা করা", "synonym": "" },
+            { "word": "Reverberate", "meaning": "প্রতিহত করা", "synonym": "" },
+            { "word": "Resolve", "meaning": "সমাধান করা", "synonym": "" },
+            { "word": "Enunciate", "meaning": "সুস্পষ্টভাবে বলা/ ঘোষণা করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ সরকার আদর্শ অঞ্চলিক অর্ডার সুস্পষ্টভাবে ব্যাখ্যা করতে ব্যর্থ হয়েছে।"
+        },
+        {
+          "uniqueKey": "b2-q899",
+          "originalNumber": "899",
+          "pdfPage": 50,
+          "bookPage": "162",
+          "solutionPdfPage": 50,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "The mystery has never been conclusively solved.",
+          "targetWord": "conclusively",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "drastically" },
+            { "key": "b", "text": "decisively" },
+            { "key": "c", "text": "disgracefully" },
+            { "key": "d", "text": "eventually" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "First question on Book p. 162; book numbering skips Q.898.",
+          "solutionTable": [
+            { "word": "Conclusively", "meaning": "সিদ্ধান্তমূলকভাবে; চূড়ান্তভাবে", "synonym": "" },
+            { "word": "Mystery", "meaning": "রহস্য", "synonym": "" },
+            { "word": "Drastically", "meaning": "জোরালোভাবে", "synonym": "" },
+            { "word": "Decisively", "meaning": "চূড়ান্তভাবে", "synonym": "" },
+            { "word": "Disgracefully", "meaning": "অসম্মানিতভাবে", "synonym": "" },
+            { "word": "Eventually", "meaning": "অবশেষে", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ রহস্যটি কখনোই চূড়ান্তভাবে উদঘাটন হয়নি।"
+        },
+        {
+          "uniqueKey": "b2-q900",
+          "originalNumber": "900",
+          "pdfPage": 50,
+          "bookPage": "162",
+          "solutionPdfPage": 50,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "When he was not invited to the wedding, he considered it a personal affront.",
+          "targetWord": "affront",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "slur" },
+            { "key": "b", "text": "veneration" },
+            { "key": "c", "text": "assuage" },
+            { "key": "d", "text": "tenacity" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Wedding", "meaning": "বিয়ে", "synonym": "" },
+            { "word": "Assuage", "meaning": "হ্রাস করা", "synonym": "" },
+            { "word": "Slur", "meaning": "দোষারোপ করা; কলঙ্ক; অপবাদ", "synonym": "" },
+            { "word": "Veneration", "meaning": "শ্রদ্ধা", "synonym": "" },
+            { "word": "Tenacity", "meaning": "জিদ; ধৈর্য্য; নাছোড়বান্দা", "synonym": "" },
+            { "word": "Affront", "meaning": "প্রকাশ্য অপমান", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ যখন তাকে বিয়ের অনুষ্ঠানে দাওয়াত দেয়া হয় নাই তখন এটাকে সে প্রকাশ্য ব্যক্তিগত অপমান হিসেবে বিবেচনা করেছিল।"
+        },
+        {
+          "uniqueKey": "b2-q901",
+          "originalNumber": "901",
+          "pdfPage": 50,
+          "bookPage": "162",
+          "solutionPdfPage": 50,
+          "direction": "Select the word that best expresses the meaning of the underlined word.",
+          "questionText": "The advent of television has had a profound effect upon people's lives.",
+          "targetWord": "advent",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "widespread" },
+            { "key": "b", "text": "prevalent" },
+            { "key": "c", "text": "induction" },
+            { "key": "d", "text": "consequence" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Advent", "meaning": "আগমন", "synonym": "" },
+            { "word": "Profound", "meaning": "গভীর; ব্যাপক", "synonym": "" },
+            { "word": "Widespread", "meaning": "বহুবিস্তৃত; বহুল প্রচলিত", "synonym": "" },
+            { "word": "Prevalent", "meaning": "বিদ্যমান", "synonym": "" },
+            { "word": "Induction", "meaning": "সূচনা; প্রবর্তন", "synonym": "" },
+            { "word": "Consequence", "meaning": "প্রভাব বা ফলাফল", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ টেলিভিশনের সূচনা জনসাধারণের জীবনকে গভীরভাবে প্রভাবিত করেছে।"
+        }
+      ]
+    },
+    {
+      "examIndex": "b2-e15",
+      "originalHeading": "Pubali Bank Ltd. Officer/Senior Office – 2014",
+      "normalizedExamName": "Pubali Bank Ltd. Officer / Senior Officer – 2014",
+      "organization": "Pubali Bank Ltd.",
+      "position": "Officer / Senior Officer",
+      "year": 2014,
+      "bankType": "private_bank",
+      "pdfPages": [50],
+      "bookPages": ["162", "163"],
+      "questions": [
+        {
+          "uniqueKey": "b2-q902",
+          "originalNumber": "902",
+          "pdfPage": 50,
+          "bookPage": "162",
+          "solutionPdfPage": 50,
+          "direction": "Select the one that is nearest in meaning to the given word",
+          "questionText": "ABASE",
+          "targetWord": "ABASE",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "low" },
+            { "key": "b", "text": "peaceful" },
+            { "key": "c", "text": "humble" },
+            { "key": "d", "text": "cruel" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Abase", "meaning": "অন্যের চেয়ে নীচ/ হেয় অবস্থা", "synonym": "Low" },
+            { "word": "Peaceful", "meaning": "শান্ত", "synonym": "" },
+            { "word": "Humble", "meaning": "নম্র", "synonym": "" },
+            { "word": "Cruel", "meaning": "হিংস্র", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q903",
+          "originalNumber": "903",
+          "pdfPage": 50,
+          "bookPage": "163",
+          "solutionPdfPage": 50,
+          "direction": "Select the one that is nearest in meaning to the given word",
+          "questionText": "ACUMEN",
+          "targetWord": "ACUMEN",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "beauty" },
+            { "key": "b", "text": "appearance" },
+            { "key": "c", "text": "insight" },
+            { "key": "d", "text": "distaste" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Acumen", "meaning": "অন্তর্দৃষ্টি, সূক্ষ্মবুদ্ধি", "synonym": "" },
+            { "word": "Insight", "meaning": "সূক্ষ্মদর্শিতা", "synonym": "" },
+            { "word": "Distaste", "meaning": "অরুচি, অপছন্দ", "synonym": "" },
+            { "word": "Appearance", "meaning": "চেহারা/ বাইরের অবস্থা", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q904",
+          "originalNumber": "904",
+          "pdfPage": 50,
+          "bookPage": "163",
+          "solutionPdfPage": 50,
+          "direction": "Choose the word(s) that best completes the relationship similar to that in the given pair",
+          "questionText": "Incubator : Infant:: ____ : ____",
+          "targetWord": "Incubator : Infant",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Hive : Bee" },
+            { "key": "b", "text": "greenhouse : Plant" },
+            { "key": "c", "text": "Bullet: Revolver" },
+            { "key": "d", "text": "Goalkeeper : Goalpost" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Incubator", "meaning": "অপরিণত অবস্থায় নবজাতক শিশুদের সযত্নে রাখার যন্ত্র", "synonym": "" },
+            { "word": "Hive", "meaning": "মৌচাক", "synonym": "" },
+            { "word": "Greenhouse", "meaning": "বৃক্ষাদি পরিচর্যার জন্য কাঁচের তৈরী বিশেষ ঘর", "synonym": "" },
+            { "word": "Infant", "meaning": "অপরিণত শিশু, নবজাতক", "synonym": "" }
+          ],
+          "solutionExplanation": "Incubator এর মাধ্যমে Infant কে লালনপালন/পরিচর্যা করা হয়। আর Greenhouse এর মাধ্যমে Plant কে লালনপালন/পরিচর্যা করা হয়।"
+        },
+        {
+          "uniqueKey": "b2-q905",
+          "originalNumber": "905",
+          "pdfPage": 50,
+          "bookPage": "163",
+          "solutionPdfPage": 50,
+          "direction": "Choose the word(s) that best completes the relationship similar to that in the given pair",
+          "questionText": "Sap : Vitality :: ____ : ____",
+          "targetWord": "Sap : Vitality",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Drain : Resolve" },
+            { "key": "b", "text": "Bore : Tedium" },
+            { "key": "c", "text": "Enhance : Allure" },
+            { "key": "d", "text": "Examine : Opinion" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Sap", "meaning": "প্রাণশক্তি নিঃশেষ হওয়া", "synonym": "" },
+            { "word": "Vitality", "meaning": "প্রাণশক্তি/ জীবনীশক্তি", "synonym": "" },
+            { "word": "Drain", "meaning": "নিঃসৃত হওয়া, কমিয়ে দেয়া", "synonym": "" },
+            { "word": "Resolve", "meaning": "স্থিরসংকল্প, দৃঢ় প্রতিজ্ঞ", "synonym": "" },
+            { "word": "Bore", "meaning": "একঘেয়েমি দ্বারা বিরক্ত হওয়া", "synonym": "" },
+            { "word": "Tedium", "meaning": "একঘেয়েমি", "synonym": "" },
+            { "word": "Enhance", "meaning": "বৃদ্ধি করা", "synonym": "" },
+            { "word": "Allure", "meaning": "প্রলুব্ধ করা", "synonym": "" }
+          ],
+          "solutionExplanation": "প্রাণশক্তি নিঃশেষ বা Sap হলে Vitality থাকে না। আর কোন কিছু করার ক্ষমতা Drain হলে Resolve থাকে না।"
+        },
+        {
+          "uniqueKey": "b2-q906",
+          "originalNumber": "906",
+          "pdfPage": 50,
+          "bookPage": "163",
+          "solutionPdfPage": 50,
+          "direction": "Choose the word(s) that best completes the relationship similar to that in the given pair",
+          "questionText": "Impromptu : Rehearsal :: ____ : ____",
+          "targetWord": "Impromptu : Rehearsal",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Numerical : Calculation" },
+            { "key": "b", "text": "Calculation : Calculator" },
+            { "key": "c", "text": "Offhand : Premeditation" },
+            { "key": "d", "text": "Makeshift: Fortitude" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Impromptu", "meaning": "পূর্বপ্রস্তুতি ছাড়া, তাৎক্ষণিক কৃত", "synonym": "" },
+            { "word": "Rehearsal", "meaning": "পূর্বপ্রস্তুতি, মহড়া", "synonym": "" },
+            { "word": "Offhand", "meaning": "পূর্বচিন্তা বা পূর্বপ্রস্তুতি ছাড়া; তাৎক্ষণিক, অভদ্র", "synonym": "" },
+            { "word": "Premeditation", "meaning": "পূর্বপরিকল্পনা", "synonym": "" },
+            { "word": "Makeshift", "meaning": "ক্ষণস্থায়ী, সাময়িক", "synonym": "" },
+            { "word": "Fortitude", "meaning": "বীরত্বপূর্ণ সহিষ্ণুতা", "synonym": "" }
+          ],
+          "solutionExplanation": "কোন কিছু Impromptu ভাবে করতে Rehearsal লাগে না। ঠিক তেমনি কোন কিছু Offhand ভাবে করতে Premeditation লাগে না।"
+        },
+        {
+          "uniqueKey": "b2-q907",
+          "originalNumber": "907",
+          "pdfPage": 50,
+          "bookPage": "163",
+          "solutionPdfPage": 50,
+          "direction": "Select the one that is opposite in meaning to the given word",
+          "questionText": "Assuage",
+          "targetWord": "Assuage",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "resolve" },
+            { "key": "b", "text": "decrease" },
+            { "key": "c", "text": "separate" },
+            { "key": "d", "text": "irritate" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Assuage", "meaning": "কমানো/প্রশমিত করা", "synonym": "" },
+            { "word": "Resolve", "meaning": "দৃঢ় প্রতিজ্ঞা, সমস্যার সমাধান করা", "synonym": "" },
+            { "word": "Decrease", "meaning": "কমানো", "synonym": "" },
+            { "word": "Irritate", "meaning": "বিরক্ত করা, উত্ত্যক্ত করা", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b2-q908",
+          "originalNumber": "908",
+          "pdfPage": 50,
+          "bookPage": "163",
+          "solutionPdfPage": 50,
+          "direction": "Select the one that is opposite in meaning to the given word",
+          "questionText": "Admonition",
+          "targetWord": "Admonition",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "warning" },
+            { "key": "b", "text": "threat" },
+            { "key": "c", "text": "fear" },
+            { "key": "d", "text": "request" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Partial S: table appears at the bottom of Book p. 163 (PDF p. 50R); any remaining S: solution rows/explanation continue onto Book p. 164 (PDF p. 51L).",
+          "solutionTable": [
+            { "word": "Admonition", "meaning": "মৃদু তিরস্কার", "synonym": "" },
+            { "word": "Warning", "meaning": "সতর্ক করা", "synonym": "" },
+            { "word": "Threat", "meaning": "হুমকি দেয়া", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        }
+      ]
+    }
+  ]
+}

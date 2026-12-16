@@ -1,0 +1,2048 @@
+[
+  {
+    "key": "platitude",
+    "word": "Platitude",
+    "bengaliMeaning": "গতানুগতিক, মামুলি কথা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Platitude – গতানুগতিক, মামুলি কথা । Epigram – সংক্ষিপ্ত বুদ্ধিদীপ্ত কৌতুক ।"
+  },
+  {
+    "key": "plausibility",
+    "word": "Plausibility",
+    "bengaliMeaning": "বিশ্বাসযোগ্যতা; সম্ভবপরতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Skepticism – সন্দেহবাদিতা । Plausibility – বিশ্বাসযোগ্যতা; সম্ভবপরতা ।"
+  },
+  {
+    "key": "plausible",
+    "word": "Plausible",
+    "bengaliMeaning": "সম্ভাব্য বা বিশ্বাসযোগ্য",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Credible",
+      "Probable",
+      "Conceivable"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Plausible = Credible = Probable = Conceivable = সম্ভাব্য বা বিশ্বাসযোগ্য । Propensity = প্রবণতা ।"
+  },
+  {
+    "key": "playwright",
+    "word": "Playwright",
+    "bengaliMeaning": "নাট্যকার",
+    "englishNote": "A person who writes plays.",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Playwright – নাট্যকার = A person who writes plays."
+  },
+  {
+    "key": "pledge",
+    "word": "Pledge",
+    "bengaliMeaning": "অঙ্গীকার",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Renounce – (কোন দাবি) ছেড়ে দেয়া । | Pledge – অঙ্গীকার ।"
+  },
+  {
+    "key": "plenitude",
+    "word": "Plenitude",
+    "bengaliMeaning": "প্রাচুর্য",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Abundance"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Plenitude = Abundance – প্রাচুর্য । Indurate – টেকসই করা । Perspicacity – প্রজ্ঞা, স্বচ্ছদৃষ্টিসম্পন্নতা ।"
+  },
+  {
+    "key": "plenty",
+    "word": "Plenty",
+    "bengaliMeaning": "প্রচুর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prolific – ফলদায়ক/ উৎপাদনশীল । Fertile – উর্বর । Plenty – প্রচুর ।"
+  },
+  {
+    "key": "plethora",
+    "word": "Plethora",
+    "bengaliMeaning": "আধিক্য বা প্রচুর পরিমাণ।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Profusion"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Plethora – আধিক্য বা প্রচুর পরিমাণ। Scarcity – স্বল্প।"
+  },
+  {
+    "key": "pliable",
+    "word": "Pliable",
+    "bengaliMeaning": "নম্র, বাধ্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Pliable – নম্র, বাধ্য । Recalcitrant=Stubborn = Obstinate = Intractable–অবাধ্য, শৃঙ্খলাভঙ্গকারী, একগুঁয়ে ।"
+  },
+  {
+    "key": "plot",
+    "word": "Plot",
+    "bengaliMeaning": "(গল্প বা নাটকের) রূপরেখা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Choreography – নৃত্য-কলা । Plot – (গল্প বা নাটকের) রূপরেখা ।"
+  },
+  {
+    "key": "pluck",
+    "word": "Pluck",
+    "bengaliMeaning": "সফল হতে প্রবল ইচ্ছা এবং সাহস",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pluck – সফল হতে প্রবল ইচ্ছা এবং সাহস । | Quit – হাল ছেড়ে দেয়া ।"
+  },
+  {
+    "key": "poignant",
+    "word": "Poignant",
+    "bengaliMeaning": "দুঃখ উদ্রেককারী, দ্রুত বোঝা যায় এমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Transient – ক্ষণস্থায়ী । Poignant – দুঃখ উদ্রেককারী, দ্রুত বোঝা যায় এমন । Arbitrary – স্বৈরাচারী ।"
+  },
+  {
+    "key": "polemical",
+    "word": "Polemical",
+    "bengaliMeaning": "বিবাদপ্রিয়; বিতর্কমূলক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Polemical – বিবাদপ্রিয়; বিতর্কমূলক । | Conciliatory – বিরোধ দূর করে এমন ।"
+  },
+  {
+    "key": "ponderous",
+    "word": "Ponderous",
+    "bengaliMeaning": "ভারী; গুরুভার; স্থূলকার",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ponderous – ভারী; গুরুভার; স্থূলকার । | Unthoughtful – চিন্তার উদ্রেক করে না এমন ।"
+  },
+  {
+    "key": "popular with",
+    "word": "Popular with",
+    "bengaliMeaning": "Popular with হবে যার মানে হলো জনপ্রিয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Popular with হবে যার মানে হলো জনপ্রিয় ।"
+  },
+  {
+    "key": "pore over",
+    "word": "Pore over",
+    "bengaliMeaning": "সতর্কতার/ নিবিষ্টভাবে সাথে (বই) পড়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Lead to – কোনো কিছু ঘটানো । | Pore over – সতর্কতার/ নিবিষ্টভাবে সাথে (বই) পড়া ।"
+  },
+  {
+    "key": "portend",
+    "word": "Portend",
+    "bengaliMeaning": "ভবিষ্যতে খারাপ কিছু হওয়ার আশঙ্কা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Malaise – অস্বস্তিকর অবস্থা । Portend – ভবিষ্যতে খারাপ কিছু হওয়ার আশঙ্কা ।"
+  },
+  {
+    "key": "possess",
+    "word": "Possess",
+    "bengaliMeaning": "পোষণ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Depict – চিত্রিত করা । Possess – পোষণ করা ।"
+  },
+  {
+    "key": "possessed",
+    "word": "Possessed",
+    "bengaliMeaning": "আবিষ্ট",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Possessed – আবিষ্ট ।"
+  },
+  {
+    "key": "postscript",
+    "word": "Postscript",
+    "bengaliMeaning": "পুনশ্চ; অতিরিক্ত, সর্বশেষ তথ্য",
+    "englishNote": "Anything written in a letter after it is signed",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Postscript – Anything written in a letter after it is signed."
+  },
+  {
+    "key": "postulate",
+    "word": "Postulate",
+    "bengaliMeaning": "সত্য বলে ধরে নেয়া; মৌলিক নীতি।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Claim",
+      "Assume"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Postulate = Claim – সত্য বলে ধরে নেয়া; মৌলিক নীতি।"
+  },
+  {
+    "key": "pouring over",
+    "word": "Pouring over",
+    "bengaliMeaning": "কোন কিছু সতর্কতার সাথে বারবার পড়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Inquiry into – কোন বিষয়ের তদন্ত করা । Pouring over – কোন কিছু সতর্কতার সাথে বারবার পড়া ।"
+  },
+  {
+    "key": "practicality",
+    "word": "Practicality",
+    "bengaliMeaning": "প্রায়োগিক দিক; প্রস্তাব ইত্যাদি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Immediacy – অত্যন্ত দ্রুত ঘটা, জরুরী । Practicality – প্রায়োগিক দিক; প্রস্তাব ইত্যাদি ।"
+  },
+  {
+    "key": "pragmatic",
+    "word": "Pragmatic",
+    "bengaliMeaning": "বাস্তবিক অর্থাৎ বাস্তব চিন্তা করে যে কাজ করে",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Practical"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pragmatic = Practical – বাস্তবিক অর্থাৎ বাস্তব চিন্তা করে যে কাজ করে ।"
+  },
+  {
+    "key": "praise",
+    "word": "Praise",
+    "bengaliMeaning": "প্রশংসা করা; তারিফ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Eulogy – প্রশংসামূলক কথা লেখা । | Praise – প্রশংসা করা; তারিফ করা ।"
+  },
+  {
+    "key": "preamble",
+    "word": "Preamble",
+    "bengaliMeaning": "প্রস্তাবনা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Preamble – প্রস্তাবনা । Postscript – পুনশ্চ; অতিরিক্ত, সর্বশেষ তথ্য ।"
+  },
+  {
+    "key": "precarious",
+    "word": "Precarious",
+    "bengaliMeaning": "অনিশ্চিত",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Unstable"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Precarious = Unstable – অনিশ্চিত । Temporal – পার্থিব, ধারাবাহিক ।"
+  },
+  {
+    "key": "precedence",
+    "word": "Precedence",
+    "bengaliMeaning": "পূর্ববর্তী",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Priority"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Precedence = Priority – পূর্ববর্তী । Tenure – কার্যকাল ।"
+  },
+  {
+    "key": "precinct",
+    "word": "Precinct",
+    "bengaliMeaning": "প্রাঙ্গণ; পরিসর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ridiculous – হাস্যকর । | Precinct – প্রাঙ্গণ; পরিসর ।"
+  },
+  {
+    "key": "precise",
+    "word": "Precise",
+    "bengaliMeaning": "যথাযথ; একেবারে নির্ভুল; কাঁটায় কাঁটায়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Precise – যথাযথ; একেবারে নির্ভুল; কাঁটায় কাঁটায় । Verbatim – আক্ষরিক; অক্ষরে অক্ষরে ।"
+  },
+  {
+    "key": "preconceive",
+    "word": "Preconceive",
+    "bengaliMeaning": "পূর্বানুমান",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Preconceive – পূর্বানুমান । Impoverished – দরিদ্র ।"
+  },
+  {
+    "key": "preconceived",
+    "word": "Preconceived",
+    "bengaliMeaning": "পূর্ব থেকেই কোন কিছু অনুমান বা ধারণা করে রাখা হয়েছে এমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Preconceived – পূর্ব থেকেই কোন কিছু অনুমান বা ধারণা করে রাখা হয়েছে এমন । Impoverished – খুব দরিদ্র ।"
+  },
+  {
+    "key": "predicament",
+    "word": "Predicament",
+    "bengaliMeaning": "সংকট, বিপাক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Delineate – চিত্রিত/বর্ণনা করা । Inclination – প্রবণতা, ঝোঁক । Predicament – সংকট, বিপাক ।"
+  },
+  {
+    "key": "predict",
+    "word": "Predict",
+    "bengaliMeaning": "ভবিষ্যৎবাণী করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Predict – ভবিষ্যৎবাণী করা । Stellar – নাক্ষত্রিক ।"
+  },
+  {
+    "key": "predictable",
+    "word": "Predictable",
+    "bengaliMeaning": "অনুমান/আন্দাজ করা যায় এমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Unpredictable = Whimsical – খেয়ালী । Predictable – অনুমান/আন্দাজ করা যায় এমন ।"
+  },
+  {
+    "key": "predictor",
+    "word": "Predictor",
+    "bengaliMeaning": "ভবিষ্যদ্বক্তা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Predictor – ভবিষ্যদ্বক্তা । Exposure – প্রকাশ ।"
+  },
+  {
+    "key": "prefer",
+    "word": "Prefer",
+    "bengaliMeaning": "পছন্দ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prefer – পছন্দ করা । Afford – চালাতে সক্ষম ।"
+  },
+  {
+    "key": "prejudice",
+    "word": "Prejudice",
+    "bengaliMeaning": "কুসংস্কার",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adore – গভীরভাবে ভালোবাসা ও শ্রদ্ধা করা; পূজা করা; উপাসনা করা । Prejudice – কুসংস্কার ।"
+  },
+  {
+    "key": "prejudiced",
+    "word": "Prejudiced",
+    "bengaliMeaning": "পক্ষপাতপূর্ণ, একদেশদর্শী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Biased – পক্ষপাতমূলক । Prejudiced – পক্ষপাতপূর্ণ, একদেশদর্শী । Leaning – ঝোঁক, পক্ষপাতী, প্রবণতা ।"
+  },
+  {
+    "key": "premeditation",
+    "word": "Premeditation",
+    "bengaliMeaning": "পূর্বপরিকল্পনা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Impromptu – পূর্বপ্রস্তুতি ছাড়া, তাৎক্ষণিক কৃত । Offhand – পূর্বচিন্তা বা পূর্বপ্রস্তুতি ছাড়া; তাৎক্ষণিক, অভদ্র । Premeditation – পূর্বপরিকল্পনা । Fortitude – বীরত্বপূর্ণ সহিষ্ণুতা ।"
+  },
+  {
+    "key": "preponderance",
+    "word": "Preponderance",
+    "bengaliMeaning": "ভারাদিক্য; বা সংখ্যায় অধিক এমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Preponderance – ভারাদিক্য; বা সংখ্যায় অধিক এমন । Propensity – স্বাভাবিক প্রবণতা । Plaintiff – বাদী ।"
+  },
+  {
+    "key": "prerequisite",
+    "word": "Prerequisite",
+    "bengaliMeaning": "প্রয়োজনীয় পূর্বশর্ত।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Required"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prerequisite = Required – প্রয়োজনীয় পূর্বশর্ত।"
+  },
+  {
+    "key": "presented",
+    "word": "Presented",
+    "bengaliMeaning": "পেশ /উপস্থাপন করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Offered – উপস্থাপন করা । Presented – পেশ /উপস্থাপন করা ।"
+  },
+  {
+    "key": "preserve",
+    "word": "Preserve",
+    "bengaliMeaning": "নিরাপদে রাখা",
+    "englishNote": "Securing something",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Preserve = Securing something –নিরাপদে রাখা । Ruin – ধ্বংস করা ।"
+  },
+  {
+    "key": "pretty penny",
+    "word": "Pretty penny",
+    "bengaliMeaning": "অত্যন্ত ব্যয় বহুল; বড় অংকের টাকা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Very expensive"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "idiom",
+    "sampleRaw": "Pretty penny = Very expensive – অত্যন্ত ব্যয় বহুল; বড় অংকের টাকা।"
+  },
+  {
+    "key": "prevail upon",
+    "word": "Prevail upon",
+    "bengaliMeaning": "কাউকে কোন কিছু করতে প্ররোচিত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prevail upon – কাউকে কোন কিছু করতে প্ররোচিত করা ।"
+  },
+  {
+    "key": "prevalent",
+    "word": "Prevalent",
+    "bengaliMeaning": "সুবিস্তৃত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Endemic – মহামারী । Prevalent – সুবিস্তৃত ।"
+  },
+  {
+    "key": "prick",
+    "word": "Prick",
+    "bengaliMeaning": "সূচ, কাঁটা ইত্যাদি ফোটানোর দাগ বা ফুটো",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prick – সূচ, কাঁটা ইত্যাদি ফোটানোর দাগ বা ফুটো । Sew – সেলাই করা ।"
+  },
+  {
+    "key": "pride",
+    "word": "Pride",
+    "bengaliMeaning": "অহঙ্কার; গৌরব",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pride – অহঙ্কার; গৌরব । | Shame – লজ্জা; শরম ।"
+  },
+  {
+    "key": "prima facie",
+    "word": "Prima facie",
+    "bengaliMeaning": "প্রথম দর্শনে বা আপাত দৃষ্টিতে",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "At first view / sight",
+      "Obvious",
+      "Self- evident"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "'Prima facie' = At first view / sight = Obvious = Self- evident – প্রথম দর্শনে বা আপাত দৃষ্টিতে ।"
+  },
+  {
+    "key": "primitive",
+    "word": "Primitive",
+    "bengaliMeaning": "পুরানো।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Primeval"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Primitive = Primeval – পুরানো। Anticipated – বুঝতে পারা; পূর্ব হতেই আন্দাজ করা।"
+  },
+  {
+    "key": "primitive dance",
+    "word": "Primitive dance",
+    "bengaliMeaning": "আদি নৃত্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Melee = Brawl – ঝগড়া; বিবাদ; দ্বন্দ্ব । Primitive dance – আদি নৃত্য ।"
+  },
+  {
+    "key": "primp",
+    "word": "Primp",
+    "bengaliMeaning": "গোছালো",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Primp – গোছালো । Dishevele = Clumsy = Rumple = Tousle – অগোছালো, এলোমেলো, বিশৃঙ্খল অবস্থা ।"
+  },
+  {
+    "key": "privilege",
+    "word": "Privilege",
+    "bengaliMeaning": "সুবিধা",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Special"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Franchise – বিশেষ সুবিধা প্রদান । Privilege = Special – সুবিধা ।"
+  },
+  {
+    "key": "prodigal",
+    "word": "Prodigal",
+    "bengaliMeaning": "বেহিসাবীভাবে ব্যয় করা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Extravagant",
+      "Spendthrift"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prodigal – বেহিসাবীভাবে ব্যয় করা। Thrifty = Parsimonious – বুঝে শুনে ব্যয় করা, কৃপণ।"
+  },
+  {
+    "key": "profession",
+    "word": "Profession",
+    "bengaliMeaning": "কাজ/ চাকরি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Profession – কাজ/ চাকরি । Training – প্রশিক্ষণ ।"
+  },
+  {
+    "key": "profile",
+    "word": "Profile",
+    "bengaliMeaning": "সংক্ষিপ্ত বৃত্তান্ত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Affluent – ধনী । Profile – সংক্ষিপ্ত বৃত্তান্ত ।"
+  },
+  {
+    "key": "profound",
+    "word": "Profound",
+    "bengaliMeaning": "গভীর।",
+    "englishNote": "(in several sense)",
+    "synonymsFromBook": [
+      "Deep"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Superficial = Shallow, Cursory – ভাসাভাসা, অগভীর। Profound = Deep (in several sense)– গভীর।"
+  },
+  {
+    "key": "profundity",
+    "word": "Profundity",
+    "bengaliMeaning": "অত্যন্ত গভীরতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Skill – দক্ষতা । Virtuosity – অত্যন্ত দক্ষ । Insight – দূরদৃষ্টি । Profundity – অত্যন্ত গভীরতা ।"
+  },
+  {
+    "key": "profusion",
+    "word": "Profusion",
+    "bengaliMeaning": "প্রচুর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Lavish Scale – যা আছে তার থেকেও ব্যয়বহুল । Profusion – প্রচুর ।"
+  },
+  {
+    "key": "prognosis",
+    "word": "Prognosis",
+    "bengaliMeaning": "রোগের সম্ভাব্য গতিধারা সমন্ধে পূর্বাভাস",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prognosis – রোগের সম্ভাব্য গতিধারা সমন্ধে পূর্বাভাস ।"
+  },
+  {
+    "key": "progressively",
+    "word": "Progressively",
+    "bengaliMeaning": "ক্রমবর্ধমান",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Progressively – ক্রমবর্ধমান । Excessively – অতিরিক্তভাবে ।"
+  },
+  {
+    "key": "prohibit",
+    "word": "Prohibit",
+    "bengaliMeaning": "বাধা দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prohibit – বাধা দেয়া । Facilitate – সহযোগিতা করা ।"
+  },
+  {
+    "key": "proliferate",
+    "word": "Proliferate",
+    "bengaliMeaning": "প্রচুর সংখ্যায় স্বীয় বংশবৃদ্ধি করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Expand – বিস্তৃত করা ।Volume – পরিমাণ; আয়তন। Proliferate – প্রচুর সংখ্যায় স্বীয় বংশবৃদ্ধি করা।"
+  },
+  {
+    "key": "proliferation",
+    "word": "Proliferation",
+    "bengaliMeaning": "দ্রুত বিস্তার বা বৃদ্ধি।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Proliferation – দ্রুত বিস্তার বা বৃদ্ধি। Increase – বৃদ্ধি।"
+  },
+  {
+    "key": "prolific",
+    "word": "Prolific",
+    "bengaliMeaning": "ফলদায়ক/ উৎপাদনশীল",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prolific – ফলদায়ক/ উৎপাদনশীল । Fertile – উর্বর । Plenty – প্রচুর ।"
+  },
+  {
+    "key": "propeller",
+    "word": "Propeller",
+    "bengaliMeaning": "আর Propeller এর সাহায্যে Aero plane চলে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Sail এর সাহায্যে Ship চলে আর Propeller এর সাহায্যে Aero plane চলে ।"
+  },
+  {
+    "key": "propensity",
+    "word": "Propensity",
+    "bengaliMeaning": "প্রবণতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Plausible = Credible = Probable = Conceivable = সম্ভাব্য বা বিশ্বাসযোগ্য । Propensity = প্রবণতা ।"
+  },
+  {
+    "key": "proper",
+    "word": "Proper",
+    "bengaliMeaning": "যথাযথ, সঠিক",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Suitable"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Proper = Suitable – যথাযথ, সঠিক । Swift – দ্রুত ।"
+  },
+  {
+    "key": "propose",
+    "word": "Propose",
+    "bengaliMeaning": "প্রস্তাব করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Propose – প্রস্তাব করা । | Stipulate – জোর দিয়ে বলা ।"
+  },
+  {
+    "key": "pros and cons",
+    "word": "Pros and Cons",
+    "bengaliMeaning": "সুবিধা ও অসুবিধা",
+    "englishNote": "= Advantage & Disadvantage.",
+    "synonymsFromBook": [
+      "Advantage & Disadvantage"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "idiom",
+    "sampleRaw": "Pros and Cons – সুবিধা ও অসুবিধা = Advantage & Disadvantage."
+  },
+  {
+    "key": "prosperity",
+    "word": "Prosperity",
+    "bengaliMeaning": "উন্নতি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Prosperity – উন্নতি । Alienation – বিচ্ছিন্নতা ।"
+  },
+  {
+    "key": "protract",
+    "word": "Protract",
+    "bengaliMeaning": "দীর্ঘকাল স্থায়ী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Protract – দীর্ঘকাল স্থায়ী । Abbreviate – সংক্ষিপ্ত করা ।"
+  },
+  {
+    "key": "provide",
+    "word": "Provide",
+    "bengaliMeaning": "যথাযথ প্রস্তুতি গ্রহণ করা; ভরণপোষণ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Disavow – অস্বীকার করা । | Provide – যথাযথ প্রস্তুতি গ্রহণ করা; ভরণপোষণ করা ।"
+  },
+  {
+    "key": "provincial",
+    "word": "Provincial",
+    "bengaliMeaning": "আঞ্চলিক / প্রাদেশিক।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Provincial – আঞ্চলিক / প্রাদেশিক।"
+  },
+  {
+    "key": "provoked",
+    "word": "Provoked",
+    "bengaliMeaning": "উত্তেজিত করা হয়েছে এমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Irascible – একরোখা । Provoked – উত্তেজিত করা হয়েছে এমন । Gullible – বিশ্বাস প্রবণ ।"
+  },
+  {
+    "key": "proximate",
+    "word": "Proximate",
+    "bengaliMeaning": "নিকটতম",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Proximate – নিকটতম । Distant – দূরবর্তী ।"
+  },
+  {
+    "key": "prudence",
+    "word": "Prudence",
+    "bengaliMeaning": "বিজ্ঞতা; দূরদর্শিতা; বিচক্ষণতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Retreat – প্রত্যাহার করা; ফিরে যাওয়া; পিছিয়ে আসা । Prudence – বিজ্ঞতা; দূরদর্শিতা; বিচক্ষণতা ।"
+  },
+  {
+    "key": "prudent",
+    "word": "Prudent",
+    "bengaliMeaning": "বিজ্ঞ; সতর্ক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prudent – বিজ্ঞ; সতর্ক । Mounting – ক্রমবর্ধমান ।"
+  },
+  {
+    "key": "prune",
+    "word": "Prune",
+    "bengaliMeaning": "কাটা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prune – কাটা। Hedge – ছোট গাছের ঝোপ। Trim – ছাঁটা/কাটা।"
+  },
+  {
+    "key": "pseudonym",
+    "word": "Pseudonym",
+    "bengaliMeaning": "ছদ্মনাম",
+    "englishNote": "A name adopted by an author in his writings",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Pseudonym – ছদ্মনাম ।"
+  },
+  {
+    "key": "psychiatrist",
+    "word": "Psychiatrist",
+    "bengaliMeaning": "Psychiatrist এর কাজ হলো Maladjustment দূর করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Doctor এর কাজ হলো Disease দূর করা । Psychiatrist এর কাজ হলো Maladjustment দূর করা ।"
+  },
+  {
+    "key": "pull somebody up",
+    "word": "Pull somebody up",
+    "bengaliMeaning": "কেউ যে ভুল করেছে তা তাকে বলা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Pull somebody up – কেউ যে ভুল করেছে তা তাকে বলা ।"
+  },
+  {
+    "key": "pull through",
+    "word": "Pull through",
+    "bengaliMeaning": "মারাত্মক অসুস্থতা (যেখানে মৃত্যুর সম্ভাবনা থাকে) থেকে পুনরায় সুস্থ হয়ে উঠা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Pull through – মারাত্মক অসুস্থতা (যেখানে মৃত্যুর সম্ভাবনা থাকে) থেকে পুনরায় সুস্থ হয়ে উঠা ।"
+  },
+  {
+    "key": "punctilious",
+    "word": "Punctilious",
+    "bengaliMeaning": "সামান্য কোনো বিষয়ে খুঁতখুঁতে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Punctilious – সামান্য কোনো বিষয়ে খুঁতখুঁতে ।"
+  },
+  {
+    "key": "punish",
+    "word": "Punish",
+    "bengaliMeaning": "শাস্তি দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Discipline – শৃঙ্খলা বা নিয়মানুবর্তিতা । Punish – শাস্তি দেয়া ।"
+  },
+  {
+    "key": "purposely",
+    "word": "Purposely",
+    "bengaliMeaning": "উদ্দেশ্যপূর্ণভাবে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Inadvertently – অসতর্কভাবে । Purposely – উদ্দেশ্যপূর্ণভাবে ।"
+  },
+  {
+    "key": "pusillanimous",
+    "word": "Pusillanimous",
+    "bengaliMeaning": "ভীরু।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pusillanimous – ভীরু। Venturesome = Plucky = Spunky = Valorous – সাহসী।"
+  },
+  {
+    "key": "put immense pressure",
+    "word": "Put immense pressure",
+    "bengaliMeaning": "যথেষ্ট চাপ দেওয়া, জোর করে কোনকিছু করানো",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Put immense pressure যথেষ্ট চাপ দেওয়া, জোর করে কোনকিছু করানো ।"
+  },
+  {
+    "key": "put light/firm/ downward pressure",
+    "word": "Put light/firm/ downward pressure",
+    "bengaliMeaning": "কম/ বেশি/ নিচের দিকে চাপ প্রয়োগ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Put light/firm/ downward pressure – কম/ বেশি/ নিচের দিকে চাপ প্রয়োগ করা ।"
+  },
+  {
+    "key": "put off",
+    "word": "Put off",
+    "bengaliMeaning": "জুতা/ পোশাক খুলে ফেলা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Put off – জুতা/ পোশাক খুলে ফেলা । Put on – পরিধান করা ।"
+  },
+  {
+    "key": "put on",
+    "word": "Put on",
+    "bengaliMeaning": "পরিধান করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Put off – জুতা/ পোশাক খুলে ফেলা । Put on – পরিধান করা ।"
+  },
+  {
+    "key": "put up a plan",
+    "word": "Put up a plan",
+    "bengaliMeaning": "কোন পরিকল্পনা নিয়ে আসা বা প্রস্তাব করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Put up a plan – কোন পরিকল্পনা নিয়ে আসা বা প্রস্তাব করা । Devise – পরিকল্পনা করা"
+  },
+  {
+    "key": "put up with",
+    "word": "Put up with",
+    "bengaliMeaning": "সহ্য করা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Endure",
+      "Tolerate"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "phrasal_verb",
+    "sampleRaw": "Put up with – সহ্য করা।"
+  },
+  {
+    "key": "qualify",
+    "word": "Qualify",
+    "bengaliMeaning": "নিয়ন্ত্রিত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Qualify – নিয়ন্ত্রিত করা Simplify – সহজতর করা Exemplify – উদাহরণস্বরূপ হওয়া ।"
+  },
+  {
+    "key": "queue",
+    "word": "Queue",
+    "bengaliMeaning": "লাইন।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Cereal – শস্যদানা। Grain – শস্যকণা। Queue – লাইন।"
+  },
+  {
+    "key": "quickness",
+    "word": "Quickness",
+    "bengaliMeaning": "দ্রুতগতিসম্পন্ন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Concealed – গোপন; লুকায়িত । | Quickness – দ্রুতগতিসম্পন্ন ।"
+  },
+  {
+    "key": "quiescent",
+    "word": "Quiescent",
+    "bengaliMeaning": "শান্ত বা সক্রিয় নয় এমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Quiescent – শান্ত বা সক্রিয় নয় এমন । Active – সক্রিয় ।"
+  },
+  {
+    "key": "quiet",
+    "word": "Quiet",
+    "bengaliMeaning": "শান্ত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Turbulence – তালমাতাল, অশান্ত । Quiet – শান্ত ।"
+  },
+  {
+    "key": "quit",
+    "word": "Quit",
+    "bengaliMeaning": "হাল ছেড়ে দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pluck – সফল হতে প্রবল ইচ্ছা এবং সাহস । | Quit – হাল ছেড়ে দেয়া ।"
+  },
+  {
+    "key": "quota",
+    "word": "Quota",
+    "bengaliMeaning": "নির্দিষ্ট",
+    "englishNote": "Limited number",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Quota = নির্দিষ্ট = Limited number."
+  },
+  {
+    "key": "quotidian",
+    "word": "Quotidian",
+    "bengaliMeaning": "দৈনন্দিন; প্রাত্যহিক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Quotidian – দৈনন্দিন; প্রাত্যহিক । | Extraordinary – অসাধারণ; সাধারণ নয় এমন বিশিষ্ট ।"
+  },
+  {
+    "key": "raconteur",
+    "word": "Raconteur",
+    "bengaliMeaning": "হাসিখুশি; আমুদে; গল্পকথক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Raconteur – হাসিখুশি; আমুদে; গল্পকথক ।"
+  },
+  {
+    "key": "racquet / tennis",
+    "word": "Racquet / Tennis",
+    "bengaliMeaning": "Racquet দিয়ে খেলা হয় Tennis",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "analogy_note",
+    "sampleRaw": "Racquet দিয়ে খেলা হয় Tennis আর Bat দিয়ে খেলা হয় Cricket."
+  },
+  {
+    "key": "racquet : tennis",
+    "word": "Racquet : Tennis",
+    "bengaliMeaning": "Racquet দিয়ে Tennis খেলা হয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "analogy",
+    "sampleRaw": "Racquet দিয়ে Tennis খেলা হয় । আর Bat দিয়ে Cricket খেলা হয় ।"
+  },
+  {
+    "key": "radiant",
+    "word": "Radiant",
+    "bengaliMeaning": "উজ্জ্বল।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Luminous"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Radiant = Luminous – উজ্জ্বল। Complacency – আত্মতৃপ্তি। Serenity – শান্ত অবস্থা ।"
+  },
+  {
+    "key": "raise",
+    "word": "Raise",
+    "bengaliMeaning": "বাড়ানো; তোলা; উত্থাপন করা; গড়ে তোলা; লালন-পালন করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Raise – বাড়ানো; তোলা; উত্থাপন করা; গড়ে তোলা; লালন-পালন করা ।"
+  },
+  {
+    "key": "ranch",
+    "word": "Ranch",
+    "bengaliMeaning": "ঘোড়াশাল; চারণভূমি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Ranch – ঘোড়াশাল; চারণভূমি । Apiary – মৌচাক ।"
+  },
+  {
+    "key": "rank and file",
+    "word": "Rank and file",
+    "bengaliMeaning": "সাধারণ স্তরের জনগণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Rank and file – সাধারণ স্তরের জনগণ ।"
+  },
+  {
+    "key": "rapport",
+    "word": "Rapport",
+    "bengaliMeaning": "সম্পর্ক, বন্ধন বা চুক্তি।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Relationship"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Rapport = Relationship – সম্পর্ক, বন্ধন বা চুক্তি।"
+  },
+  {
+    "key": "rarity",
+    "word": "Rarity",
+    "bengaliMeaning": "বিরল; বিরলতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Frequency – পুনঃপুন সংঘটন; ঘন-ঘন । | Rarity – বিরল; বিরলতা ।"
+  },
+  {
+    "key": "rational",
+    "word": "Rational",
+    "bengaliMeaning": "মূলদ/যুক্তিসঙ্গত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Rational – মূলদ/যুক্তিসঙ্গত । Resolute – অটল । Irresponsible – দায়িত্বহীন ।"
+  },
+  {
+    "key": "ravages",
+    "word": "Ravages",
+    "bengaliMeaning": "ধ্বংস বা নষ্ট করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ravages – ধ্বংস বা নষ্ট করা । Towered high – মাথা উঁচু করে দাড়ানো ।"
+  },
+  {
+    "key": "raven",
+    "word": "Raven",
+    "bengaliMeaning": "সাহসী",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Brave"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Raven = Brave – সাহসী ।"
+  },
+  {
+    "key": "raze",
+    "word": "Raze",
+    "bengaliMeaning": "ধূলিস্মাৎ হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Raze – ধূলিস্মাৎ হওয়া । Riots – হাঙ্গামা ।"
+  },
+  {
+    "key": "reach",
+    "word": "Reach",
+    "bengaliMeaning": "কোন স্থানে পৌঁছা বা কারো সাথে যোগাযোগ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Reach – কোন স্থানে পৌঁছা বা কারো সাথে যোগাযোগ করা ।"
+  },
+  {
+    "key": "realised",
+    "word": "Realised",
+    "bengaliMeaning": "অনুধাবন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Realised – অনুধাবন ।"
+  },
+  {
+    "key": "rebuke",
+    "word": "Rebuke",
+    "bengaliMeaning": "তিরস্কার করা, নিন্দা করা",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Slam",
+      "Condemn"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Applaud = Praise – প্রশংসা করা । Rebuke = Slam = Condemn – তিরস্কার করা, নিন্দা করা ।"
+  },
+  {
+    "key": "recalcitrant",
+    "word": "Recalcitrant",
+    "bengaliMeaning": "নিয়ন্ত্রণ করা যায় না, অবাধ্য, একগুঁয়ে, জেদি",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Stubborn",
+      "Obstinate",
+      "Intractable"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Recalcitrant = Stubborn = Obstinate = Intractable – নিয়ন্ত্রণ করা যায় না, অবাধ্য, একগুঁয়ে, জেদি ।"
+  },
+  {
+    "key": "recapitulate",
+    "word": "Recapitulate",
+    "bengaliMeaning": "মূল প্রসঙ্গগুলি পুনর্ব্যক্ত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Encumber – পথরোধ করা, ব্যাহত করা । Recapitulate – মূল প্রসঙ্গগুলি পুনর্ব্যক্ত করা । Synopsis – সারাংশ ।"
+  },
+  {
+    "key": "recent",
+    "word": "Recent",
+    "bengaliMeaning": "সাম্প্রতিক; ইদানীন্তন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Aver – দৃঢ় কণ্ঠে স্বীকার করা / নিশ্চয়তা সহকারে বলা । | Recent – সাম্প্রতিক; ইদানীন্তন ।"
+  },
+  {
+    "key": "recession",
+    "word": "Recession",
+    "bengaliMeaning": "পশ্চাৎগমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Stagnation – স্থির বা নিশ্চল । Recession – পশ্চাৎগমন । Inflation – মুদ্রাস্ফীতি ।"
+  },
+  {
+    "key": "reciprocate",
+    "word": "Reciprocate",
+    "bengaliMeaning": "পারস্পরিক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Reciprocate – পারস্পরিক । Aggression – আগ্রাসন/রাগ ।"
+  },
+  {
+    "key": "reckless",
+    "word": "Reckless",
+    "bengaliMeaning": "বেপরোয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Reckless – বেপরোয়া । Uncontrolled – অনিয়ন্ত্রিত, বেপরোয়া ।"
+  },
+  {
+    "key": "reclusive",
+    "word": "Reclusive",
+    "bengaliMeaning": "সন্ন্যাসী, একাকী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Reclusive – সন্ন্যাসী, একাকী । Gregarious – মিশুক ।"
+  },
+  {
+    "key": "recognition",
+    "word": "recognition",
+    "bengaliMeaning": "স্বীকৃতি স্বরূপ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "recognition – স্বীকৃতি স্বরূপ ।"
+  },
+  {
+    "key": "recording",
+    "word": "Recording",
+    "bengaliMeaning": "লিপিবদ্ধকরণ।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Recording – লিপিবদ্ধকরণ।"
+  },
+  {
+    "key": "recording : listen",
+    "word": "Recording : Listen",
+    "bengaliMeaning": "Recording করার পর Listen করতে হবে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "analogy",
+    "sampleRaw": "Recording করার পর Listen করতে হবে । আর Photograph করার পর View করতে হবে ।"
+  },
+  {
+    "key": "rectify",
+    "word": "Rectify",
+    "bengaliMeaning": "শুদ্ধ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Simplify – সরল । Magnify – বিবর্ধিত করা । Rectify – শুদ্ধ করা ।"
+  },
+  {
+    "key": "recuperative",
+    "word": "Recuperative",
+    "bengaliMeaning": "কোনো ক্ষতির পর পূর্বের অবস্থায় ফেরত আসে এমন।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Recuperative – কোনো ক্ষতির পর পূর্বের অবস্থায় ফেরত আসে এমন।"
+  },
+  {
+    "key": "red-tapism",
+    "word": "Red-tapism",
+    "bengaliMeaning": "লাল ফিতার দৌরাত্ম",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Nepotism – আত্মীয়করণ । Red-tapism – লাল ফিতার দৌরাত্ম ।"
+  },
+  {
+    "key": "redemption",
+    "word": "Redemption",
+    "bengaliMeaning": "মুক্তি; পরিণাম; দায়মোচন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Amnesty – সাধারণ ক্ষমা । Pardon – ক্ষমা । Redemption – মুক্তি; পরিণাম; দায়মোচন ।"
+  },
+  {
+    "key": "redoubtable",
+    "word": "Redoubtable",
+    "bengaliMeaning": "দুর্দান্ত; জাঁদরেল।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Exemplary – অনুসরণীয়। Imitation – নকল। Redoubtable – দুর্দান্ত; জাঁদরেল। Regard – শ্রদ্ধা, বিবেচনা।"
+  },
+  {
+    "key": "reduce",
+    "word": "Reduce",
+    "bengaliMeaning": "কমানো",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Magnify – বর্ধিত করা । Reduce – কমানো ।"
+  },
+  {
+    "key": "redundant",
+    "word": "Redundant",
+    "bengaliMeaning": "অপ্রয়োজনীয়",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Unnecessary"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Redundant = Unnecessary – অপ্রয়োজনীয় ।"
+  },
+  {
+    "key": "reemerge",
+    "word": "Reemerge",
+    "bengaliMeaning": "পুনরায় প্রকাশিত/ আবির্ভূত হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Reemerge – পুনরায় প্রকাশিত/ আবির্ভূত হওয়া । | Extend – প্রসারিত করা বা হওয়া ।"
+  },
+  {
+    "key": "refinery",
+    "word": "Refinery",
+    "bengaliMeaning": "পরিশোধনাগার",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Refinery – পরিশোধনাগার । Mine – খনি ।"
+  },
+  {
+    "key": "reflect",
+    "word": "Reflect",
+    "bengaliMeaning": "প্রতিফলন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Worry – উদ্বিগ্ন । Reflect – প্রতিফলন ।"
+  },
+  {
+    "key": "refrain",
+    "word": "Refrain",
+    "bengaliMeaning": "বিরত থাকা; নিরস্ত হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Refrain – বিরত থাকা; নিরস্ত হওয়া । | Impose – চাপিয়ে দেওয়া ।"
+  },
+  {
+    "key": "refuse",
+    "word": "Refuse",
+    "bengaliMeaning": "অস্বীকার করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Consent – রাজি হওয়া, সম্মতি, অনুমতি । Refuse – অস্বীকার করা ।"
+  },
+  {
+    "key": "refute",
+    "word": "Refute",
+    "bengaliMeaning": "অস্বীকার করা, খণ্ডন করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Refute – অস্বীকার করা, খণ্ডন করা । Disprove – খণ্ডন করা, অপ্রমাণ ।"
+  },
+  {
+    "key": "regard",
+    "word": "Regard",
+    "bengaliMeaning": "শ্রদ্ধা, বিবেচনা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Exemplary – অনুসরণীয়। Imitation – নকল। Redoubtable – দুর্দান্ত; জাঁদরেল। Regard – শ্রদ্ধা, বিবেচনা।"
+  },
+  {
+    "key": "reimburse",
+    "word": "Reimburse",
+    "bengaliMeaning": "অর্থ ফেরত দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Reimburse – অর্থ ফেরত দেয়া । Revamp – ছোট খাট পরিবর্তনের মাধ্যমে কোন কিছুর উন্নতি সাধন ।"
+  },
+  {
+    "key": "rein",
+    "word": "Rein",
+    "bengaliMeaning": "লাগাম, নিয়ন্ত্রণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Rein – লাগাম, নিয়ন্ত্রণ । Fling – সজোরে নিক্ষেপ করা, ছুঁড়ে মারা ।"
+  },
+  {
+    "key": "reinstate",
+    "word": "Reinstate",
+    "bengaliMeaning": "পুনর্বহাল করা বা হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Indict – অভিযুক্ত করা/ নির্দেশ করা । Reinstate – পুনর্বহাল করা বা হওয়া ।"
+  },
+  {
+    "key": "reject",
+    "word": "Reject",
+    "bengaliMeaning": "বর্জন করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Accept – গ্রহণ করা । Reject – বর্জন করা । Straight – সরলরেখা । Curved – বক্ররেখা ।"
+  },
+  {
+    "key": "relax",
+    "word": "Relax",
+    "bengaliMeaning": "শান্ত, স্থির, সাবলীল থাকা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Panic – ভয় পাওয়া। Relax – শান্ত, স্থির, সাবলীল থাকা।"
+  },
+  {
+    "key": "reliable",
+    "word": "Reliable",
+    "bengaliMeaning": "নির্ভরযোগ্য",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Dependable"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Reliable = Dependable – নির্ভরযোগ্য ।"
+  },
+  {
+    "key": "relics",
+    "word": "Relics",
+    "bengaliMeaning": "পুরাতাত্ত্বিক নিদর্শন, পবিত্র স্মৃতিচিহ্ন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Debris – ধ্বংসাবশেষ । Relics – পুরাতাত্ত্বিক নিদর্শন, পবিত্র স্মৃতিচিহ্ন ।"
+  },
+  {
+    "key": "relinquish",
+    "word": "Relinquish",
+    "bengaliMeaning": "ত্যাগ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Relinquish – ত্যাগ করা । | Yield – ত্যাগ করা ।"
+  },
+  {
+    "key": "rely on",
+    "word": "Rely on",
+    "bengaliMeaning": "নির্ভর করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrasal_verb",
+    "sampleRaw": "Countenance – সম্মতি দেয়া। Rely on – নির্ভর করা।"
+  },
+  {
+    "key": "remedy",
+    "word": "Remedy",
+    "bengaliMeaning": "প্রতিকার",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Remedy – প্রতিকার ।"
+  },
+  {
+    "key": "remittance",
+    "word": "Remittance",
+    "bengaliMeaning": "অর্থ প্রেরণ; প্রেরিত অর্থ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Remittance – অর্থ প্রেরণ; প্রেরিত অর্থ । | Devoid of – বঞ্চিত; বিহীন বা বর্জিত ।"
+  },
+  {
+    "key": "remnants",
+    "word": "Remnants",
+    "bengaliMeaning": "ধ্বংসাবশেষ, অবশিষ্টাংশ বা ছিটে ফোঁটা",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Small pieces"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Remnants = Small pieces – ধ্বংসাবশেষ, অবশিষ্টাংশ বা ছিটে ফোঁটা ।"
+  },
+  {
+    "key": "remorse",
+    "word": "Remorse",
+    "bengaliMeaning": "অনুতাপ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Remorse- অনুতাপ করা । Rescind- বাতিল করা । Repress – দমন করা ।"
+  },
+  {
+    "key": "remote",
+    "word": "Remote",
+    "bengaliMeaning": "দূরবর্তী",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Distant"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Remote = Distant – দূরবর্তী ।"
+  },
+  {
+    "key": "renal failure",
+    "word": "Renal failure",
+    "bengaliMeaning": "",
+    "englishNote": "Kidney failure",
+    "synonymsFromBook": [
+      "Kidney failure"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Renal failure = Kidney failure. Severe – মারাত্মক ।"
+  },
+  {
+    "key": "renounce",
+    "word": "Renounce",
+    "bengaliMeaning": "(কোন দাবি) ছেড়ে দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Renounce – (কোন দাবি) ছেড়ে দেয়া । | Pledge – অঙ্গীকার ।"
+  },
+  {
+    "key": "repeal",
+    "word": "Repeal",
+    "bengaliMeaning": "বাতিল করা",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Quash",
+      "Rescind",
+      "Annul"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Validate = আইনগত বৈধতা দান করা । Repeal = Quash = Rescind = Annul = বাতিল করা ।"
+  },
+  {
+    "key": "repel",
+    "word": "Repel",
+    "bengaliMeaning": "তাড়িয়ে দেওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Repel – তাড়িয়ে দেওয়া । | Attract – আকর্ষণ করা ।"
+  },
+  {
+    "key": "repent of",
+    "word": "Repent of",
+    "bengaliMeaning": "অনুশোচনা করা বা হওয়া; অনুতপ্ত হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Repent of – অনুশোচনা করা বা হওয়া; অনুতপ্ত হওয়া ।"
+  },
+  {
+    "key": "repercussion",
+    "word": "Repercussion",
+    "bengaliMeaning": "প্রতিক্রিয়া; পাল্টা বিতাড়ন; পুনরায় ছুড়ে মারা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Repercussion – প্রতিক্রিয়া; পাল্টা বিতাড়ন; পুনরায় ছুড়ে মারা। Aftermath – পরিণাম; ফলাফল।"
+  },
+  {
+    "key": "replicate",
+    "word": "Replicate",
+    "bengaliMeaning": "হুবহু Copy করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Replicate – হুবহু Copy করা।"
+  },
+  {
+    "key": "repress",
+    "word": "Repress",
+    "bengaliMeaning": "দমন করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Remorse- অনুতাপ করা । Rescind- বাতিল করা । Repress – দমন করা ।"
+  },
+  {
+    "key": "reprimand",
+    "word": "Reprimand",
+    "bengaliMeaning": "তিরস্কার করা",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Rebuke"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Reprimand = Rebuke – তিরস্কার করা ।"
+  },
+  {
+    "key": "reproach",
+    "word": "Reproach",
+    "bengaliMeaning": "তিরস্কার করা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Chide",
+      "Rebuke",
+      "Scold"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Commend – প্রশংসা করা। Reproach = Chide = Rebuke = Scold – তিরস্কার করা।"
+  },
+  {
+    "key": "reptile",
+    "word": "Reptile",
+    "bengaliMeaning": "সরীসৃপ জাতীয় প্রাণী । যেসব প্রাণী সূর্যালোকের তাপ নিয়ে শরীরকে গরম রাখে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Reptile – সরীসৃপ জাতীয় প্রাণী । যেসব প্রাণী সূর্যালোকের তাপ নিয়ে শরীরকে গরম রাখে । Leopard – চিতাবাঘ ।"
+  },
+  {
+    "key": "repudiate",
+    "word": "Repudiate",
+    "bengaliMeaning": "রদ করা; বাতিল করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Repudiate – রদ করা; বাতিল করা । Pertain – ধরে থাকা ।"
+  },
+  {
+    "key": "repulsion",
+    "word": "Repulsion",
+    "bengaliMeaning": "বিতৃষ্ণাজনক; দূরে সরে যাওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Repulsion – বিতৃষ্ণাজনক; দূরে সরে যাওয়া । Elongation – কোনো কিছু দীর্ঘায়িত করা ।"
+  },
+  {
+    "key": "rescind",
+    "word": "Rescind",
+    "bengaliMeaning": "বাতিল করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Remorse- অনুতাপ করা । Rescind- বাতিল করা । Repress – দমন করা ।"
+  },
+  {
+    "key": "rescue",
+    "word": "Rescue",
+    "bengaliMeaning": "বিপদ থেকে উদ্ধার করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Shrine – তীর্থ । Pilgrim – তীর্থযাত্রী । Rescue – বিপদ থেকে উদ্ধার করা । Contestant – প্রতিদ্বন্দ্বী ।"
+  },
+  {
+    "key": "resemble",
+    "word": "Resemble",
+    "bengaliMeaning": "দেখতে একই রকম মনে হওয়া; মিলসম্পন্ন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Resemble – দেখতে একই রকম মনে হওয়া; মিলসম্পন্ন ।"
+  },
+  {
+    "key": "resilient",
+    "word": "Resilient",
+    "bengaliMeaning": "আগের অবস্থায় ফিরে আসার ক্ষমতা, স্থিতিস্থাপক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Resilient = আগের অবস্থায় ফিরে আসার ক্ষমতা, স্থিতিস্থাপক । Inflexible = অনমনীয়, সুদৃঢ়, অটল ।"
+  },
+  {
+    "key": "resist",
+    "word": "Resist",
+    "bengaliMeaning": "প্রতিরোধ করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Yield – আত্মসমর্পণ করা। Resist – প্রতিরোধ করা।"
+  },
+  {
+    "key": "resistance",
+    "word": "Resistance",
+    "bengaliMeaning": "প্রতিরোধক্ষমতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Resistance – প্রতিরোধক্ষমতা । | Adverse – প্রতিকূল; বিরুদ্ধে ।"
+  },
+  {
+    "key": "resolute",
+    "word": "Resolute",
+    "bengaliMeaning": "অটল",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Rational – মূলদ/যুক্তিসঙ্গত । Resolute – অটল । Irresponsible – দায়িত্বহীন ।"
+  },
+  {
+    "key": "resolution",
+    "word": "Resolution",
+    "bengaliMeaning": "দৃঢ় প্রতিজ্ঞা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Adverse – প্রতিকূল । Resolution – দৃঢ় প্রতিজ্ঞা । Catastrophic – অপ্রীতিকর পরিস্থিতি ।"
+  },
+  {
+    "key": "resolve",
+    "word": "Resolve",
+    "bengaliMeaning": "স্থিরসংকল্প, দৃঢ় প্রতিজ্ঞ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Resolve – স্থিরসংকল্প, দৃঢ় প্রতিজ্ঞ ।"
+  },
+  {
+    "key": "restless",
+    "word": "Restless",
+    "bengaliMeaning": "অস্থির, চঞ্চল",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Restless – অস্থির, চঞ্চল । Calm – স্থির; শান্ত ।"
+  },
+  {
+    "key": "restore",
+    "word": "Restore",
+    "bengaliMeaning": "পুনরায় আগের অবস্থায় ফেরত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Divulge – প্রকাশ করা । Restore – পুনরায় আগের অবস্থায় ফেরত । Evaluate by oneself – নিজের দ্বারা পরিচালিত"
+  },
+  {
+    "key": "restrained",
+    "word": "Restrained",
+    "bengaliMeaning": "শিকল পড়ানো; সংযত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Instigated – প্ররোচনা দেয়া । Restrained – শিকল পড়ানো; সংযত ।"
+  },
+  {
+    "key": "restricted",
+    "word": "Restricted",
+    "bengaliMeaning": "সংকীর্ণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Panoramic – দৃশ্যময় । Restricted – সংকীর্ণ ।"
+  },
+  {
+    "key": "retail",
+    "word": "Retail",
+    "bengaliMeaning": "খুচরা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Wholesale – পাইকারী । Retail – খুচরা ।"
+  },
+  {
+    "key": "retard",
+    "word": "Retard",
+    "bengaliMeaning": "বাধা দেয়া, বিলম্বিত করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Delay – কালক্ষেপন করা। Retard – বাধা দেয়া, বিলম্বিত করা। Hold up – আটকানো; বিলম্বিত করা।"
+  },
+  {
+    "key": "retreat",
+    "word": "Retreat",
+    "bengaliMeaning": "ফিরে যাওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Retrieve"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Retreat = Retrieve – ফিরে যাওয়া । Dislodge – বাসস্থান থেকে উৎখাত করা ।"
+  },
+  {
+    "key": "retrieve",
+    "word": "Retrieve",
+    "bengaliMeaning": "ক্ষতিপূরণ করা / পুনরুদ্ধার করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Oblivious – বিস্মৃতিপরায়ন । Intent – অভিপ্রায় । Retrieve – ক্ষতিপূরণ করা / পুনরুদ্ধার করা ।"
+  },
+  {
+    "key": "revamp",
+    "word": "Revamp",
+    "bengaliMeaning": "ছোট খাট পরিবর্তনের মাধ্যমে কোন কিছুর উন্নতি সাধন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Reimburse – অর্থ ফেরত দেয়া । Revamp – ছোট খাট পরিবর্তনের মাধ্যমে কোন কিছুর উন্নতি সাধন ।"
+  },
+  {
+    "key": "reveal",
+    "word": "Reveal",
+    "bengaliMeaning": "প্রকাশ হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Expose – সংস্পর্শে আসা । Reveal – প্রকাশ হওয়া ।"
+  },
+  {
+    "key": "revealed",
+    "word": "Revealed",
+    "bengaliMeaning": "উদ্ঘাটিত, প্রকাশিত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Revealed = উদ্ঘাটিত, প্রকাশিত । Concealed – গোপনীয়"
+  },
+  {
+    "key": "revealing",
+    "word": "Revealing",
+    "bengaliMeaning": "রহস্যভেদ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Revealing – রহস্যভেদ ।"
+  },
+  {
+    "key": "revenge",
+    "word": "Revenge",
+    "bengaliMeaning": "প্রতিশোধ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mercenary – ভাড়াটে শ্রমিক যে টাকার জন্য খাটে । Vindictive – প্রতিশোধপরায়ণ । Revenge – প্রতিশোধ ।"
+  },
+  {
+    "key": "revere",
+    "word": "Revere",
+    "bengaliMeaning": "সম্মান দেখানো",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Revere – সম্মান দেখানো ।"
+  },
+  {
+    "key": "reverse",
+    "word": "Reverse",
+    "bengaliMeaning": "পরস্পরবিরোধী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Obverse – উল্টা মুখ; প্রতিপক্ষ । | Reverse – পরস্পরবিরোধী ।"
+  },
+  {
+    "key": "revolutionary",
+    "word": "Revolutionary",
+    "bengaliMeaning": "বৈপ্লবিক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Revolutionary – বৈপ্লবিক"
+  },
+  {
+    "key": "reward",
+    "word": "Reward",
+    "bengaliMeaning": "পুরস্কার",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Nemesis – শাস্তি; অন্যায়ের প্রতিশোধ । Reward – পুরস্কার ।"
+  },
+  {
+    "key": "rhetoric",
+    "word": "Rhetoric",
+    "bengaliMeaning": "অলংকারবহুল ভাষা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Rhetoric – অলংকারবহুল ভাষা । Fundamental – মৌলিক, আসল ।"
+  },
+  {
+    "key": "ridiculous",
+    "word": "Ridiculous",
+    "bengaliMeaning": "হাস্যকর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ridiculous – হাস্যকর । | Precinct – প্রাঙ্গণ; পরিসর ।"
+  }
+]

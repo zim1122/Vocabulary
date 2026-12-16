@@ -1,0 +1,2018 @@
+[
+  {
+    "key": "medal",
+    "word": "Medal",
+    "bengaliMeaning": "পদক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Medal – পদক । Meddle – হস্তক্ষেপ করা ।"
+  },
+  {
+    "key": "meddle",
+    "word": "Meddle",
+    "bengaliMeaning": "হস্তক্ষেপ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Medal – পদক । Meddle – হস্তক্ষেপ করা ।"
+  },
+  {
+    "key": "mediator",
+    "word": "Mediator",
+    "bengaliMeaning": "",
+    "englishNote": "A settler of disputes",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Mediator – A settler of disputes"
+  },
+  {
+    "key": "meditation",
+    "word": "Meditation",
+    "bengaliMeaning": "ধ্যান",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Turbulence – অশান্ত । Tranquility – শান্ত । Immunity – টীকা, প্রতিরোধক । Meditation – ধ্যান ।"
+  },
+  {
+    "key": "melancholy",
+    "word": "Melancholy",
+    "bengaliMeaning": "দুঃখ",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Depressed"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Melancholy – দুঃখ । Depressed – হতাশ ।"
+  },
+  {
+    "key": "melee",
+    "word": "Melee",
+    "bengaliMeaning": "ঝগড়া; বিবাদ; দ্বন্দ্ব",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Brawl"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Melee = Brawl – ঝগড়া; বিবাদ; দ্বন্দ্ব । Primitive dance – আদি নৃত্য ।"
+  },
+  {
+    "key": "memento",
+    "word": "Memento",
+    "bengaliMeaning": "স্মৃতিস্মারক",
+    "englishNote": "A thing kept in the memory of a person",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Memento – স্মৃতিস্মারক ।"
+  },
+  {
+    "key": "menace",
+    "word": "Menace",
+    "bengaliMeaning": "ভীতি প্রদর্শন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Menace – ভীতি প্রদর্শন । Non-Eco-Friendly – পরিবেশ বান্ধব নয় ।"
+  },
+  {
+    "key": "mentor",
+    "word": "Mentor",
+    "bengaliMeaning": "শিক্ষক",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Guide"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Mentor = Guide – শিক্ষক ।"
+  },
+  {
+    "key": "menu",
+    "word": "Menu",
+    "bengaliMeaning": "Restaurant এ থাকে Menu (খাবারের তালিকা)",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Restaurant এ থাকে Menu (খাবারের তালিকা) । আর Libary তে থাকে Catalogue (বইয়ের তালিকা) ।"
+  },
+  {
+    "key": "mercenary",
+    "word": "Mercenary",
+    "bengaliMeaning": "ভাড়াটে শ্রমিক যে টাকার জন্য খাটে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mercenary – ভাড়াটে শ্রমিক যে টাকার জন্য খাটে । Vindictive – প্রতিশোধপরায়ণ । Revenge – প্রতিশোধ ।"
+  },
+  {
+    "key": "merciless",
+    "word": "Merciless",
+    "bengaliMeaning": "নিষ্ঠুর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Coward – কাপুরুষ । Merciless – নিষ্ঠুর ।"
+  },
+  {
+    "key": "mercy",
+    "word": "Mercy",
+    "bengaliMeaning": "দয়ামায়া।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Vindictive – হিংসার বশবর্তী হয়ে কিছু করা। Mercy – দয়ামায়া। Skeptical – সন্দেহবাদী।"
+  },
+  {
+    "key": "merger",
+    "word": "Merger",
+    "bengaliMeaning": "দুই বা ততোধিক প্রতিষ্ঠান / ব্যবসা একত্রিত হয়ে এক প্রতিষ্ঠানে পরিণত হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Merger – দুই বা ততোধিক প্রতিষ্ঠান / ব্যবসা একত্রিত হয়ে এক প্রতিষ্ঠানে পরিণত হওয়া ।"
+  },
+  {
+    "key": "merit",
+    "word": "Merit",
+    "bengaliMeaning": "যোগ্য মেধা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Console – সান্ত্বনা দেওয়া । Merit – যোগ্য মেধা ।"
+  },
+  {
+    "key": "meticulous",
+    "word": "Meticulous",
+    "bengaliMeaning": "খুঁতখুঁতে, খুঁটিনাটি ব্যাপারে অতি যত্নশীল",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Meticulous – খুঁতখুঁতে, খুঁটিনাটি ব্যাপারে অতি যত্নশীল । Colossal – বিশাল ।"
+  },
+  {
+    "key": "migratory birds",
+    "word": "Migratory Birds",
+    "bengaliMeaning": "অতিথি পাখি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Migratory Birds – অতিথি পাখি । Nomad – যাযাবর ।"
+  },
+  {
+    "key": "mild",
+    "word": "Mild",
+    "bengaliMeaning": "শান্ত, কোমল",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mild – শান্ত, কোমল । Untamed – বন্য, অশান্ত ।"
+  },
+  {
+    "key": "mildness",
+    "word": "Mildness",
+    "bengaliMeaning": "মৃদুতা; লঘুতা; কোমলতা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Severity – কঠোরতা, তীব্রতা। Mildness – মৃদুতা; লঘুতা; কোমলতা।"
+  },
+  {
+    "key": "mine",
+    "word": "Mine",
+    "bengaliMeaning": "খনি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Refinery – পরিশোধনাগার । Mine – খনি ।"
+  },
+  {
+    "key": "minor",
+    "word": "Minor",
+    "bengaliMeaning": "সামান্য",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Small"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Minor = Small – সামান্য ।"
+  },
+  {
+    "key": "misappropriation",
+    "word": "Misappropriation",
+    "bengaliMeaning": "অন্যের Money অবৈধ আত্মসাৎ করাকে Misappropriation বলে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "definition",
+    "sampleRaw": "অন্যের Money অবৈধ আত্মসাৎ করাকে Misappropriation বলে । আর অন্যের Writing নিজের বলে চালানোকে Plagiarism বলে ।"
+  },
+  {
+    "key": "mischievous",
+    "word": "Mischievous",
+    "bengaliMeaning": "ক্ষতিকর; অনিষ্টকর।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Boor – বোধহীন। Mischievous – ক্ষতিকর; অনিষ্টকর। Imp – দুষ্ট; শয়তান।"
+  },
+  {
+    "key": "misconstrue",
+    "word": "Misconstrue",
+    "bengaliMeaning": "ভুল বোঝা (Misunderstand) বা ভুলভাবে ব্যাখ্যা করা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Misunderstand"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Misconstrue – ভুল বোঝা (Misunderstand) বা ভুলভাবে ব্যাখ্যা করা।"
+  },
+  {
+    "key": "miserable",
+    "word": "Miserable",
+    "bengaliMeaning": "দুর্দশাগ্রস্থ, শোচনীয়।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Discontented – অতৃপ্ত, অসন্তুষ্ট। Miserable – দুর্দশাগ্রস্থ, শোচনীয়।"
+  },
+  {
+    "key": "miserly",
+    "word": "Miserly",
+    "bengaliMeaning": "কৃপণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Miserly – কৃপণ । Magnanimous – অনাদের প্রতি দয়ালু ।"
+  },
+  {
+    "key": "misogynist",
+    "word": "Misogynist",
+    "bengaliMeaning": "নারী বিদ্বেষী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Misologist – শিক্ষা ও জ্ঞান অর্জনে অনিচ্ছুক ব্যক্তি । | Misogynist – নারী বিদ্বেষী ।"
+  },
+  {
+    "key": "misologist",
+    "word": "Misologist",
+    "bengaliMeaning": "শিক্ষা ও জ্ঞান অর্জনে অনিচ্ছুক ব্যক্তি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Misologist – শিক্ষা ও জ্ঞান অর্জনে অনিচ্ছুক ব্যক্তি । | Misogynist – নারী বিদ্বেষী ।"
+  },
+  {
+    "key": "mist",
+    "word": "Mist",
+    "bengaliMeaning": "ভূপৃষ্ঠের উপর বা নিকটবর্তী হালকা জলীয় বাষ্প",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mist – ভূপৃষ্ঠের উপর বা নিকটবর্তী হালকা জলীয় বাষ্প । | Mournful – শোকার্ত; শোকসন্তপ্ত ।"
+  },
+  {
+    "key": "mobile",
+    "word": "Mobile",
+    "bengaliMeaning": "গতিশীল, চলমান।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mobile – গতিশীল, চলমান।"
+  },
+  {
+    "key": "modest",
+    "word": "Modest",
+    "bengaliMeaning": "মাঝারি, বিনয়ী, নম্র",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Grandiose – সুবিশাল/ জমকালো/ সাড়ম্বর । Modest – মাঝারি, বিনয়ী, নম্র ।"
+  },
+  {
+    "key": "moist",
+    "word": "Moist",
+    "bengaliMeaning": "ভিজা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Moist – ভিজা । | Dry – শুষ্ক; নীরস ।"
+  },
+  {
+    "key": "moisture",
+    "word": "Moisture",
+    "bengaliMeaning": "আর্দ্রতা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Vary – ভিন্ন; পরিবর্তন করা। Moisture – আর্দ্রতা। Adapt – মানিয়ে নেয়া।"
+  },
+  {
+    "key": "momentous",
+    "word": "Momentous",
+    "bengaliMeaning": "ঐতিহাসিক; গুরুত্বপূর্ণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Transient – অস্থায়ী; ক্ষণস্থায়ী । Ephemeral – ক্ষণস্থায়ী । Momentous – ঐতিহাসিক; গুরুত্বপূর্ণ ।"
+  },
+  {
+    "key": "monopoly",
+    "word": "Monopoly",
+    "bengaliMeaning": "একাধিপত্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Monopoly – একাধিপত্য । Demolish – চূর্ণ করা ।"
+  },
+  {
+    "key": "monotonous",
+    "word": "Monotonous",
+    "bengaliMeaning": "একঘেয়ে, বিরক্তিকর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Monotonous – একঘেয়ে, বিরক্তিকর । Interesting – আনন্দদায়ক ।"
+  },
+  {
+    "key": "moral",
+    "word": "Moral",
+    "bengaliMeaning": "নৈতিকতা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Craft – দক্ষতা। Moral – নৈতিকতা।"
+  },
+  {
+    "key": "morose",
+    "word": "Morose",
+    "bengaliMeaning": "গোমড়া; খিটখিটে; কটুস্ব-ভাব",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ostentation – লোক দেখানো; জাঁকালো; প্রদর্শন । | Morose – গোমড়া; খিটখিটে; কটুস্ব-ভাব ।"
+  },
+  {
+    "key": "morphine",
+    "word": "Morphine",
+    "bengaliMeaning": "আফিমের নেশা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Morphine – আফিমের নেশা । Sedate – শান্ত করা । Liquor – নেশা, (তরল) মদ । Intoxicate – উত্তেজিত করা ।"
+  },
+  {
+    "key": "mortalities",
+    "word": "Mortalities",
+    "bengaliMeaning": "নির্দিষ্ট সময়ে মৃত্যুর সংখ্যা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mortalities – নির্দিষ্ট সময়ে মৃত্যুর সংখ্যা । Casualties – মারাত্মক দুর্ঘটনায় মৃত বা আহত ব্যক্তি ।"
+  },
+  {
+    "key": "mortality",
+    "word": "Mortality",
+    "bengaliMeaning": "মৃত্যুর সংখ্যা",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Casualty"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Mortality = Casualty – মৃত্যুর সংখ্যা ।"
+  },
+  {
+    "key": "mosaic",
+    "word": "Mosaic",
+    "bengaliMeaning": "Tiles-এর শিল্পকর্ম",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Bouquet – ফুলের তোড়া । Mosaic – Tiles-এর শিল্পকর্ম ।"
+  },
+  {
+    "key": "mountebank",
+    "word": "Mountebank",
+    "bengaliMeaning": "যে ব্যক্তি চটকদার কথা বলে মানুষকে ঠকাবার চেষ্টা করে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mountebank – যে ব্যক্তি চটকদার কথা বলে মানুষকে ঠকাবার চেষ্টা করে"
+  },
+  {
+    "key": "mounting",
+    "word": "Mounting",
+    "bengaliMeaning": "ক্রমবর্ধমান",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prudent – বিজ্ঞ; সতর্ক । Mounting – ক্রমবর্ধমান ।"
+  },
+  {
+    "key": "mournful",
+    "word": "Mournful",
+    "bengaliMeaning": "শোকার্ত; শোকসন্তপ্ত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mist – ভূপৃষ্ঠের উপর বা নিকটবর্তী হালকা জলীয় বাষ্প । | Mournful – শোকার্ত; শোকসন্তপ্ত ।"
+  },
+  {
+    "key": "muddled",
+    "word": "Muddled",
+    "bengaliMeaning": "বিহ্বলতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Blurred – ঝাপসা । Confused – বিভ্রান্ত করা । Muddled – বিহ্বলতা । Scam – কেলেঙ্কারী ।"
+  },
+  {
+    "key": "muddy",
+    "word": "Muddy",
+    "bengaliMeaning": "অস্পষ্ট",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Benevolent = Kind - দয়ালু । Muddy – অস্পষ্ট ।"
+  },
+  {
+    "key": "multifarious",
+    "word": "Multifarious",
+    "bengaliMeaning": "বহুবিধ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Multifarious – বহুবিধ । Deprive – বঞ্চিত করা বা হওয়া । Lacking – অনুপস্থিত ।"
+  },
+  {
+    "key": "multiple",
+    "word": "Multiple",
+    "bengaliMeaning": "বহুবিধ/বিবিধ।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Many"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Multiple = Many – বহুবিধ/বিবিধ।"
+  },
+  {
+    "key": "murky",
+    "word": "Murky",
+    "bengaliMeaning": "অন্ধকার; ঝাপসা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Murky – অন্ধকার; ঝাপসা।"
+  },
+  {
+    "key": "muster",
+    "word": "Muster",
+    "bengaliMeaning": "সমাবেশ, জড়ো করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Muster – সমাবেশ, জড়ো করা । Convene – সমবেত হবার জন্য আহবান করা, জড়ো করা ।"
+  },
+  {
+    "key": "mute",
+    "word": "Mute",
+    "bengaliMeaning": "কম কথা বলা, চুপ থাকা ।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Underlying – মৌলিক। Insist – জোর দেয়া, জিদ ধরা। Mute – কম কথা বলা, চুপ থাকা ।"
+  },
+  {
+    "key": "mutter",
+    "word": "Mutter",
+    "bengaliMeaning": "বিড়বিড় করে বলা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mutter – বিড়বিড় করে বলা । | Indistinct – অস্ফুট; অস্পষ্ট ।"
+  },
+  {
+    "key": "mutual",
+    "word": "Mutual",
+    "bengaliMeaning": "পারস্পরিক সম্পর্ক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mutual – পারস্পরিক সম্পর্ক । Symbiotic – দুই বা ততোধিক ব্যক্তি বা বস্তুর মধ্যে নিবিড় সম্পর্ক থাকা ।"
+  },
+  {
+    "key": "myopic",
+    "word": "Myopic",
+    "bengaliMeaning": "সংকীর্ণমনা; ক্ষীণদৃষ্টি সম্পন্ন।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Myopic – সংকীর্ণমনা; ক্ষীণদৃষ্টি সম্পন্ন। Short-sighted – অদূরদৃষ্টি সম্পন্ন।"
+  },
+  {
+    "key": "mystic",
+    "word": "Mystic",
+    "bengaliMeaning": "যে প্রার্থনার মাধ্যমে আল্লাহর সান্নিধ্য লাভের চেষ্টা করে তাকে Mystic বলে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "definition",
+    "sampleRaw": "যে প্রার্থনার মাধ্যমে আল্লাহর সান্নিধ্য লাভের চেষ্টা করে তাকে Mystic বলে ।"
+  },
+  {
+    "key": "mystical",
+    "word": "Mystical",
+    "bengaliMeaning": "দুর্বোধ্য; অস্পষ্ট; রহস্যময়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mystical – দুর্বোধ্য; অস্পষ্ট; রহস্যময় । Spiritually symbolic – আধ্যাত্মিক সংকেত ।"
+  },
+  {
+    "key": "mystique",
+    "word": "Mystique",
+    "bengaliMeaning": "স্পেশাল এবং অজানা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mystique – স্পেশাল এবং অজানা । Admirable – প্রশংসাযোগ্য ।"
+  },
+  {
+    "key": "nadir",
+    "word": "Nadir",
+    "bengaliMeaning": "সর্বনিম্ন বিন্দু",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Zenith – চূড়া । Nadir – সর্বনিম্ন বিন্দু ।"
+  },
+  {
+    "key": "naive",
+    "word": "Naive",
+    "bengaliMeaning": "অতিরিক্ত সহজ সরল এবং বিশ্বাসপ্রবণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Naive – অতিরিক্ত সহজ সরল এবং বিশ্বাসপ্রবণ । Sophisticated – জটিল এবং বৈষয়িক জ্ঞানসম্পন্ন ।"
+  },
+  {
+    "key": "namesake",
+    "word": "Namesake",
+    "bengaliMeaning": "ডাকনাম; মিতা; একনাম।",
+    "englishNote": "= A person with the same name as another",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Namesake = A person with the same name as another – ডাকনাম; মিতা; একনাম।"
+  },
+  {
+    "key": "narrow",
+    "word": "Narrow",
+    "bengaliMeaning": "অপ্রশস্ত, সংকীর্ণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Wide – প্রশস্ত । Narrow – অপ্রশস্ত, সংকীর্ণ ।"
+  },
+  {
+    "key": "narrow-minded",
+    "word": "Narrow-minded",
+    "bengaliMeaning": "সঙ্কীর্ণমনা; সঙ্কীর্ণচিত্ত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Narrow-minded – সঙ্কীর্ণমনা; সঙ্কীর্ণচিত্ত । | Informal – অনানুষ্ঠানিক ।"
+  },
+  {
+    "key": "nascent",
+    "word": "Nascent",
+    "bengaliMeaning": "তরুণ স্তর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Nascent – তরুণ স্তর । Vanishing – হারিয়ে যাওয়া, শেষ হওয়া ।"
+  },
+  {
+    "key": "nastiness",
+    "word": "Nastiness",
+    "bengaliMeaning": "ঘৃণা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Attitude – মনোভাব । Nastiness – ঘৃণা ।"
+  },
+  {
+    "key": "native",
+    "word": "Native",
+    "bengaliMeaning": "স্বদেশী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Native – স্বদেশী । Alien –বিদেশী ।"
+  },
+  {
+    "key": "navigate",
+    "word": "Navigate",
+    "bengaliMeaning": "নৌযাত্রা করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Navigate – নৌযাত্রা করা । Hazards – বিপদ ।"
+  },
+  {
+    "key": "neck",
+    "word": "Neck",
+    "bengaliMeaning": "বোতলের মুখ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Facade – দালানের সামনের অংশ । Veneer – মুখোশ । Neck – বোতলের মুখ ।"
+  },
+  {
+    "key": "needle",
+    "word": "Needle",
+    "bengaliMeaning": "সুঁই",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Needle – সুঁই । Knit – বোনা । Loom – সুতা । Weave – বোনা ।"
+  },
+  {
+    "key": "nemesis",
+    "word": "Nemesis",
+    "bengaliMeaning": "শাস্তি; অন্যায়ের প্রতিশোধ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Nemesis – শাস্তি; অন্যায়ের প্রতিশোধ । Reward – পুরস্কার ।"
+  },
+  {
+    "key": "nepotism",
+    "word": "Nepotism",
+    "bengaliMeaning": "আত্মীয়করণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Nepotism – আত্মীয়করণ । Red-tapism – লাল ফিতার দৌরাত্ম ।"
+  },
+  {
+    "key": "nimble",
+    "word": "Nimble",
+    "bengaliMeaning": "চটপটে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Nimble – চটপটে ।"
+  },
+  {
+    "key": "nip in the bud",
+    "word": "Nip in the bud",
+    "bengaliMeaning": "সূচনাতেই ধ্বংস করে দেয়া, অংকুরেই বিনষ্ট করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "idiom",
+    "sampleRaw": "Nip in the bud – সূচনাতেই ধ্বংস করে দেয়া, অংকুরেই বিনষ্ট করা।"
+  },
+  {
+    "key": "nod",
+    "word": "Nod",
+    "bengaliMeaning": "মাথা নেড়ে সম্মতি জানানো",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Deference – নতি স্বীকার । Nod – মাথা নেড়ে সম্মতি জানানো ।"
+  },
+  {
+    "key": "noisome",
+    "word": "Noisome",
+    "bengaliMeaning": "পীড়াদায়ক; কদর্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Fulsome – আন্তরিকতাহীন প্রশংসা । Noisome – পীড়াদায়ক; কদর্য ।"
+  },
+  {
+    "key": "nomad",
+    "word": "Nomad",
+    "bengaliMeaning": "যাযাবর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Migratory Birds – অতিথি পাখি । Nomad – যাযাবর ।"
+  },
+  {
+    "key": "non-eco-friendly",
+    "word": "Non-Eco-Friendly",
+    "bengaliMeaning": "পরিবেশ বান্ধব নয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Menace – ভীতি প্রদর্শন । Non-Eco-Friendly – পরিবেশ বান্ধব নয় ।"
+  },
+  {
+    "key": "nostrum",
+    "word": "Nostrum",
+    "bengaliMeaning": "রোগ Remedy'র প্রাচীন নিয়ম",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Alchemy – প্রাচীন Science. Nostrum – রোগ Remedy'র প্রাচীন নিয়ম ।"
+  },
+  {
+    "key": "not interested",
+    "word": "Not interested",
+    "bengaliMeaning": "আগ্রহী নয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Not interested – আগ্রহী নয় ।"
+  },
+  {
+    "key": "notable",
+    "word": "Notable",
+    "bengaliMeaning": "বিখ্যাত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Notable – বিখ্যাত । Notorious – কুখ্যাত । Philanthropic – জনসেবামূলক; লোকহিতকর ।"
+  },
+  {
+    "key": "noticeable",
+    "word": "Noticeable",
+    "bengaliMeaning": "দেখতে পাওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Oblivious – বিস্মৃতি । Noticeable – দেখতে পাওয়া ।"
+  },
+  {
+    "key": "notion",
+    "word": "Notion",
+    "bengaliMeaning": "ধারণা, মতামত",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Impression"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Notion = Impression – ধারণা, মতামত ।"
+  },
+  {
+    "key": "notorious",
+    "word": "Notorious",
+    "bengaliMeaning": "কুখ্যাত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Notable – বিখ্যাত । Notorious – কুখ্যাত । Philanthropic – জনসেবামূলক; লোকহিতকর ।"
+  },
+  {
+    "key": "novel",
+    "word": "Novel",
+    "bengaliMeaning": "আর Novel তৈরী করে Author.",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Symphony তৈরী করে Composer. আর Novel তৈরী করে Author."
+  },
+  {
+    "key": "novel : author",
+    "word": "Novel : Author",
+    "bengaliMeaning": "Novel হলো Author এর সৃষ্টিকর্ম",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "analogy",
+    "sampleRaw": "Symphony হলো Composer এর সৃষ্টিকর্ম আর Novel হলো Author এর সৃষ্টিকর্ম ।"
+  },
+  {
+    "key": "now and then",
+    "word": "Now and Then",
+    "bengaliMeaning": "মাঝে মাঝে",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Rarely"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Now and Then = Rarely – মাঝে মাঝে ।"
+  },
+  {
+    "key": "numb",
+    "word": "Numb",
+    "bengaliMeaning": "অবশ হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Numb – অবশ হওয়া । Insensible – অচেতন হওয়া ।"
+  },
+  {
+    "key": "numbness",
+    "word": "Numbness",
+    "bengaliMeaning": "অনুভবহীন অবস্থা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Drowsiness – তন্দ্রাছিন্নতা । Numbness – অনুভবহীন অবস্থা । Sedative – যা ব্যথার অনুভব দূর করে ।"
+  },
+  {
+    "key": "nutrition",
+    "word": "Nutrition",
+    "bengaliMeaning": "পুষ্টি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Nutrition – পুষ্টি । Malnutrition – অপুষ্টি ।"
+  },
+  {
+    "key": "obdurate",
+    "word": "Obdurate",
+    "bengaliMeaning": "একগুঁয়ে নিজের মতামতের ব্যাপারে অনড়।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Stubborn"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Obdurate – একগুঁয়ে নিজের মতামতের ব্যাপারে অনড়। Tough – কঠিন।"
+  },
+  {
+    "key": "obdurately",
+    "word": "Obdurately",
+    "bengaliMeaning": "একগুঁয়ে।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Stubbornly"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Obdurately = Stubbornly – একগুঁয়ে।"
+  },
+  {
+    "key": "obedient",
+    "word": "Obedient",
+    "bengaliMeaning": "বাধ্য।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Offending – বিরুদ্ধাচরণ। Obedient – বাধ্য।"
+  },
+  {
+    "key": "obey",
+    "word": "Obey",
+    "bengaliMeaning": "মান্য করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Doubted – সন্দেহ করা । Obey – মান্য করা ।"
+  },
+  {
+    "key": "obfuscate",
+    "word": "Obfuscate",
+    "bengaliMeaning": "ধাঁধার সৃষ্টি, Confuse করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ambiguous – দুই ধরনের অর্থ প্রকাশক, অস্পষ্ট । Lucid – সুস্পষ্ট । Obfuscate – ধাঁধার সৃষ্টি, Confuse করা ।"
+  },
+  {
+    "key": "obligatory",
+    "word": "Obligatory",
+    "bengaliMeaning": "আইন, বিধি অনুযায়ী বাধ্যতামূলক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Drone – ক্লান্তিকর বা একঘেয়েভাবে কথা বলা । | Obligatory – আইন, বিধি অনুযায়ী বাধ্যতামূলক ।"
+  },
+  {
+    "key": "obliged",
+    "word": "Obliged",
+    "bengaliMeaning": "বাধিত বা ঋণী হয়েছে এমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Exempt – রেহাই বা অব্যাহতি দেয়া । Obliged – বাধিত বা ঋণী হয়েছে এমন । Susceptible – স্পর্শকাতর ।"
+  },
+  {
+    "key": "obliquity",
+    "word": "Obliquity",
+    "bengaliMeaning": "বক্রতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Parallelism – সমান্তরাল; সাদৃশ্য । Divergence – অপসরণ, বিচ্যুতি, কেন্দ্রচ্যুতি । Obliquity – বক্রতা ।"
+  },
+  {
+    "key": "oblivious",
+    "word": "Oblivious",
+    "bengaliMeaning": "বিস্মৃতি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Oblivious – বিস্মৃতি । Noticeable – দেখতে পাওয়া ।"
+  },
+  {
+    "key": "obscure",
+    "word": "Obscure",
+    "bengaliMeaning": "বিখ্যাত নয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Famous – বিখ্যাত । Obscure – বিখ্যাত নয় ।"
+  },
+  {
+    "key": "obsequious",
+    "word": "Obsequious",
+    "bengaliMeaning": "মাত্রাতিরিক্ত শ্রদ্ধা প্রদর্শনকারী; দাস",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Obsequious – মাত্রাতিরিক্ত শ্রদ্ধা প্রদর্শনকারী; দাস । Subservient – দাসভাবাপন্ন ।"
+  },
+  {
+    "key": "obsession",
+    "word": "Obsession",
+    "bengaliMeaning": "আবিষ্টতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Obsession – আবিষ্টতা । | Fantasy – অলীক কল্পনা ।"
+  },
+  {
+    "key": "obsolescence",
+    "word": "Obsolescence",
+    "bengaliMeaning": "অপ্রচলিত, পুরানো",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Currency – প্রচলিত । Obsolescence – অপ্রচলিত, পুরানো ।"
+  },
+  {
+    "key": "obstacle",
+    "word": "Obstacle",
+    "bengaliMeaning": "বাধা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Obstacle – বাধা ।"
+  },
+  {
+    "key": "obstinate",
+    "word": "Obstinate",
+    "bengaliMeaning": "জেদী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abide by – কোন নিয়ম মেনে চলা । | Obstinate – জেদী ।"
+  },
+  {
+    "key": "obtuse",
+    "word": "Obtuse",
+    "bengaliMeaning": "ভোঁতা; বোকা; স্থূল",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Obtuse – ভোঁতা; বোকা; স্থূল । Blunt – ভোঁতা ।"
+  },
+  {
+    "key": "obverse",
+    "word": "Obverse",
+    "bengaliMeaning": "উল্টা মুখ; প্রতিপক্ষ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Obverse – উল্টা মুখ; প্রতিপক্ষ । | Reverse – পরস্পরবিরোধী ।"
+  },
+  {
+    "key": "obvious",
+    "word": "Obvious",
+    "bengaliMeaning": "অনস্বীকার্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Obvious = অনস্বীকার্য ।"
+  },
+  {
+    "key": "occurred",
+    "word": "Occurred",
+    "bengaliMeaning": "মনে হওয়া; দৃষ্ট হওয়া/ ঘটা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Erroneously – অশুদ্ধভাবে; ভ্রান্তভাবে । | Occurred – মনে হওয়া; দৃষ্ট হওয়া/ ঘটা ।"
+  },
+  {
+    "key": "odds and ends",
+    "word": "Odds and ends",
+    "bengaliMeaning": "ছোটখাট জিনিস",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Odds and ends – ছোটখাট জিনিস ।"
+  },
+  {
+    "key": "offending",
+    "word": "Offending",
+    "bengaliMeaning": "বিরুদ্ধাচরণ।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Offending – বিরুদ্ধাচরণ। Obedient – বাধ্য।"
+  },
+  {
+    "key": "offensive",
+    "word": "Offensive",
+    "bengaliMeaning": "কটু; অশোভন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Offensive – কটু; অশোভন । | Sober – আত্মনিয়ন্ত্রিত; সংযমী; মিতাচারী ।"
+  },
+  {
+    "key": "offered",
+    "word": "Offered",
+    "bengaliMeaning": "উপস্থাপন করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Offered – উপস্থাপন করা । Presented – পেশ /উপস্থাপন করা ।"
+  },
+  {
+    "key": "offhand",
+    "word": "Offhand",
+    "bengaliMeaning": "পূর্বচিন্তা বা পূর্বপ্রস্তুতি ছাড়া; তাৎক্ষণিক, অভদ্র",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Impromptu – পূর্বপ্রস্তুতি ছাড়া, তাৎক্ষণিক কৃত । Offhand – পূর্বচিন্তা বা পূর্বপ্রস্তুতি ছাড়া; তাৎক্ষণিক, অভদ্র । Premeditation – পূর্বপরিকল্পনা । Fortitude – বীরত্বপূর্ণ সহিষ্ণুতা ।"
+  },
+  {
+    "key": "officious",
+    "word": "Officious",
+    "bengaliMeaning": "দৃষ্টিকটুভাবে মনোযোগী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Attentive – মনোযোগী । Officious – দৃষ্টিকটুভাবে মনোযোগী । Interference – বাধা দেওয়া ।"
+  },
+  {
+    "key": "often",
+    "word": "Often",
+    "bengaliMeaning": "প্রায়ই",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Seldom – কদাচিৎ, কালেভদ্রে, মাঝে মাঝে । Often – প্রায়ই ।"
+  },
+  {
+    "key": "omission",
+    "word": "Omission",
+    "bengaliMeaning": "বর্জন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Ellipsis – বাক্যের গঠনের জন্য প্রয়োজনীয় শব্দ বর্জন । Omission – বর্জন ।"
+  },
+  {
+    "key": "omnivorous",
+    "word": "Omnivorous",
+    "bengaliMeaning": "সর্বভুক, যে সব খায়",
+    "englishNote": "One who eats everything",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Omnivorous = One who eats everything – সর্বভুক, যে সব খায়"
+  },
+  {
+    "key": "on purpose",
+    "word": "On purpose",
+    "bengaliMeaning": "ইচ্ছাকৃতভাবে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "On purpose – ইচ্ছাকৃতভাবে । | Learn by heart – মুখস্থ করে শেখা ।"
+  },
+  {
+    "key": "on the sly",
+    "word": "On the sly",
+    "bengaliMeaning": "গোপনে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "On the sly – গোপনে ।"
+  },
+  {
+    "key": "on the spur of the moment",
+    "word": "On the spur of the moment",
+    "bengaliMeaning": "পূর্ব প্রস্তুতিহীনভাবে / হঠাৎ করে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "On the spur of the moment – পূর্ব প্রস্তুতিহীনভাবে / হঠাৎ করে ।"
+  },
+  {
+    "key": "on their toes",
+    "word": "On their toes",
+    "bengaliMeaning": "সজাগ, সতর্ক হওয়া; কোন কিছু করতে পুরোপুরি প্রস্তুত হওয়া।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Alert"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "idiom",
+    "sampleRaw": "On their toes = Alert – সজাগ, সতর্ক হওয়া; কোন কিছু করতে পুরোপুরি প্রস্তুত হওয়া।"
+  },
+  {
+    "key": "oncology",
+    "word": "Oncology",
+    "bengaliMeaning": "টিউমার বিদ্যা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Oncology – টিউমার বিদ্যা । Chronology – পর্যায়ক্রমিক ঘটনা ।"
+  },
+  {
+    "key": "onerous",
+    "word": "Onerous",
+    "bengaliMeaning": "কষ্টকর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Onerous – কষ্টকর । Plain – সহজ ।"
+  },
+  {
+    "key": "onslaught",
+    "word": "Onslaught",
+    "bengaliMeaning": "প্রচণ্ড আক্রমণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Sign – প্রতীকী বস্তু বা ব্যক্তি । Onslaught – প্রচণ্ড আক্রমণ । Complacency – আত্মতুষ্টি বা পরিতৃপ্তি ।"
+  },
+  {
+    "key": "opacity",
+    "word": "Opacity",
+    "bengaliMeaning": "অস্বচ্ছ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Opacity – অস্বচ্ছ । Transparency – স্বচ্ছতা ।"
+  },
+  {
+    "key": "opaque",
+    "word": "Opaque",
+    "bengaliMeaning": "অস্বচ্ছ।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "obscure"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Opaque = obscure – অস্বচ্ছ।"
+  },
+  {
+    "key": "opportunist",
+    "word": "Opportunist",
+    "bengaliMeaning": "সুবিধাবাদী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Opportunist – সুবিধাবাদী । Man of principle – নীতিবান । Fatalist – ভাগ্যবাদী । Fledgling – নবীন ।"
+  },
+  {
+    "key": "optimist",
+    "word": "Optimist",
+    "bengaliMeaning": "আশাবাদী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Optimist – আশাবাদী । Pessimist – হতাশাবাদী ।"
+  },
+  {
+    "key": "orchestrate",
+    "word": "Orchestrate",
+    "bengaliMeaning": "অর্কেষ্ট্রার জন্য রচনা করা, বিন্যস্ত করা, সুর সংযোজন করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Orchestrate – অর্কেষ্ট্রার জন্য রচনা করা, বিন্যস্ত করা, সুর সংযোজন করা ।"
+  },
+  {
+    "key": "order",
+    "word": "Order",
+    "bengaliMeaning": "শৃঙ্খলা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Just – ন্যায়পরায়ণ । Arbitrary – একনায়কসুলভ; স্বেচ্ছাচারী । Order – শৃঙ্খলা । Chaos – বিশৃঙ্খলা ।"
+  },
+  {
+    "key": "ordinance",
+    "word": "Ordinance",
+    "bengaliMeaning": "জরুরী বিধি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ordinance – জরুরী বিধি । Ordnance – যুদ্ধাস্ত্র ।"
+  },
+  {
+    "key": "ordnance",
+    "word": "Ordnance",
+    "bengaliMeaning": "যুদ্ধাস্ত্র",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ordinance – জরুরী বিধি । Ordnance – যুদ্ধাস্ত্র ।"
+  },
+  {
+    "key": "ostentation",
+    "word": "Ostentation",
+    "bengaliMeaning": "জাঁকজমক; দম্ভ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ostentation – জাঁকজমক; দম্ভ ।"
+  },
+  {
+    "key": "ostentatious",
+    "word": "Ostentatious",
+    "bengaliMeaning": "লোক দেখাতে পছন্দ করে এমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ostentatious – লোক দেখাতে পছন্দ করে এমন ।"
+  },
+  {
+    "key": "ounce",
+    "word": "Ounce",
+    "bengaliMeaning": "হলো Weight মাপার একক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Degree হলো Temperature মাপার একক । Ounce হলো Weight মাপার একক ।"
+  },
+  {
+    "key": "out and out",
+    "word": "Out and out",
+    "bengaliMeaning": "সম্পূর্ণ; পুরোপুরি; পুরাদস্তুর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Out and out – সম্পূর্ণ; পুরোপুরি; পুরাদস্তুর ।"
+  },
+  {
+    "key": "out of hand",
+    "word": "Out of hand",
+    "bengaliMeaning": "নিয়ন্ত্রণের বাইরে, দেরি না করে অতিসত্বর, চিন্তা ভাবনা না করে : সরাসরি",
+    "englishNote": "= Directly.",
+    "synonymsFromBook": [
+      "Directly"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "idiom",
+    "sampleRaw": "Out of hand – নিয়ন্ত্রণের বাইরে, দেরি না করে অতিসত্বর, চিন্তা ভাবনা না করে : সরাসরি = Directly."
+  },
+  {
+    "key": "out of out",
+    "word": "Out of out",
+    "bengaliMeaning": "পুরোপুরি",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Thoroughly"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Tiny – ক্ষুদ্র, অল্প । Out of out = Thoroughly – পুরোপুরি ।"
+  },
+  {
+    "key": "out-of-date",
+    "word": "Out-of-date",
+    "bengaliMeaning": "পুরানো হয়ে যাওয়া।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "idiom",
+    "sampleRaw": "Outmoded – পুরানো হয়ে যাওয়া। Out-of-date – পুরানো হয়ে যাওয়া।"
+  },
+  {
+    "key": "outlay",
+    "word": "Outlay",
+    "bengaliMeaning": "ব্যয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Layout – কোন কিছুর সাজসজ্জা । Outlay – ব্যয় । Outlet – নির্গমন পথ ।"
+  },
+  {
+    "key": "outlet",
+    "word": "Outlet",
+    "bengaliMeaning": "নির্গমন পথ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Layout – কোন কিছুর সাজসজ্জা । Outlay – ব্যয় । Outlet – নির্গমন পথ ।"
+  },
+  {
+    "key": "outline",
+    "word": "Outline",
+    "bengaliMeaning": "আকার বা সীমানা চিহ্নিতকারী রেখা; রূপরেখা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Outline – আকার বা সীমানা চিহ্নিতকারী রেখা; রূপরেখা । Aristocratic – অভিজাত; আভিজাত্যপূর্ণ ।"
+  },
+  {
+    "key": "outmoded",
+    "word": "Outmoded",
+    "bengaliMeaning": "পুরানো হয়ে যাওয়া।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Outmoded – পুরানো হয়ে যাওয়া। Out-of-date – পুরানো হয়ে যাওয়া।"
+  },
+  {
+    "key": "outset",
+    "word": "Outset",
+    "bengaliMeaning": "শুরু।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Outset – শুরু। Termination – থামা; শেষ।"
+  },
+  {
+    "key": "outsourcing",
+    "word": "Outsourcing",
+    "bengaliMeaning": "কোন কিছু করার জন্য তৃতীয় পক্ষের সেবা নেওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Outsourcing – কোন কিছু করার জন্য তৃতীয় পক্ষের সেবা নেওয়া ।"
+  },
+  {
+    "key": "overlooks",
+    "word": "Overlooks",
+    "bengaliMeaning": "উপেক্ষা করা; দৃষ্টিতে না পড়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Overlooks – উপেক্ষা করা; দৃষ্টিতে না পড়া । Infuriate – উত্তেজিত করা"
+  },
+  {
+    "key": "overrule",
+    "word": "Overrule",
+    "bengaliMeaning": "অতিরিক্ত ক্ষমতা বলে বাতিল",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abdicate – বাতিল করা । Overrule – অতিরিক্ত ক্ষমতা বলে বাতিল ।"
+  },
+  {
+    "key": "overt",
+    "word": "Overt",
+    "bengaliMeaning": "প্রকাশ্য।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Overt – প্রকাশ্য। Isolated – একাকী।"
+  },
+  {
+    "key": "owe",
+    "word": "Owe",
+    "bengaliMeaning": "ঋণী থাকা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Gratitude – কৃতজ্ঞবোধ । Owe – ঋণী থাকা । Indebted = Grateful – কৃতজ্ঞ ।"
+  },
+  {
+    "key": "pacific",
+    "word": "Pacific",
+    "bengaliMeaning": "শান্তিপূর্ণ; শান্ত; শান্তিকামী বা শান্তিপ্রিয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pacific – শান্তিপূর্ণ; শান্ত; শান্তিকামী বা শান্তিপ্রিয় । | Tranquil – শান্ত; চুপচাপ ।"
+  },
+  {
+    "key": "pact",
+    "word": "Pact",
+    "bengaliMeaning": "চুক্তি।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Covenant",
+      "Tract"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pact = Covenant = Tract – চুক্তি। Treatise – গবেষণামূলক আলোচনা গ্রন্থ।"
+  },
+  {
+    "key": "paleontology",
+    "word": "Paleontology",
+    "bengaliMeaning": "আর Paleontology হলো Fossils বিষয়ক বিজ্ঞান",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Cardiology হলো Heart বিষয়ক বিজ্ঞান । আর Paleontology হলো Fossils বিষয়ক বিজ্ঞান ।"
+  },
+  {
+    "key": "panacea",
+    "word": "Panacea",
+    "bengaliMeaning": "যে ঔষধে সব রোগ ভাল হয়।",
+    "englishNote": "Remedy for all diseases",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Panacea – যে ঔষধে সব রোগ ভাল হয়।"
+  },
+  {
+    "key": "panic",
+    "word": "Panic",
+    "bengaliMeaning": "ভয় পাওয়া।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Panic – ভয় পাওয়া। Relax – শান্ত, স্থির, সাবলীল থাকা।"
+  },
+  {
+    "key": "panoramic",
+    "word": "Panoramic",
+    "bengaliMeaning": "দৃশ্যময়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Panoramic – দৃশ্যময় । Restricted – সংকীর্ণ ।"
+  },
+  {
+    "key": "parallelism",
+    "word": "Parallelism",
+    "bengaliMeaning": "সমান্তরাল; সাদৃশ্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Parallelism – সমান্তরাল; সাদৃশ্য । Divergence – অপসরণ, বিচ্যুতি, কেন্দ্রচ্যুতি । Obliquity – বক্রতা ।"
+  },
+  {
+    "key": "paranoia",
+    "word": "Paranoia",
+    "bengaliMeaning": "মস্তিষ্কবিকৃতি।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Enthusiasm – অতিরিক্ত আগ্রহ। Mania – উন্মাদনা। Suspicion – সন্দেহ বা সংশয়।Paranoia – মস্তিষ্কবিকৃতি।"
+  },
+  {
+    "key": "paraphrase",
+    "word": "Paraphrase",
+    "bengaliMeaning": "কোনো লেখাকে অন্যভাষায় প্রকাশ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Paraphrase – কোনো লেখাকে অন্যভাষায় প্রকাশ করা । Approximation – প্রায় সঠিক পরিমাণ ।"
+  },
+  {
+    "key": "pardon",
+    "word": "Pardon",
+    "bengaliMeaning": "ক্ষমা করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Pardon – ক্ষমা করা । Blame – দোষ দেয়া ।"
+  },
+  {
+    "key": "partake",
+    "word": "Partake",
+    "bengaliMeaning": "অংশগ্রহণ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Partake – অংশগ্রহণ করা । Undertake – শুরু করা । Intake – পানাহার; গ্রহণ ।"
+  },
+  {
+    "key": "parvenu",
+    "word": "Parvenu",
+    "bengaliMeaning": "হঠাৎ করে সম্পদ পাওয়া/ ক্ষমতা পাওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Parvenu – হঠাৎ করে সম্পদ পাওয়া/ ক্ষমতা পাওয়া । Maverick – প্রথাবিরোধী ।"
+  },
+  {
+    "key": "paucity",
+    "word": "Paucity",
+    "bengaliMeaning": "দুষ্প্রাপ্যতা",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Scarcity"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Paucity – দুষ্প্রাপ্যতা । Sufficiency – পর্যাপ্ততা ।"
+  },
+  {
+    "key": "pawn",
+    "word": "Pawn",
+    "bengaliMeaning": "(সোনাদানা বা মূল্যবান বস্তু) বন্ধক দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Hedge – (সীমানা নির্দেশক) বেড়া, টালবাহানা করা । Pawn – (সোনাদানা বা মূল্যবান বস্তু) বন্ধক দেয়া ।"
+  },
+  {
+    "key": "pay heed to",
+    "word": "Pay heed to",
+    "bengaliMeaning": "কোন বিষয়ে মানোযোগ দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Pay attention to"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Pay heed to = Pay attention to – কোন বিষয়ে মানোযোগ দেয়া ।"
+  },
+  {
+    "key": "pay off old scores",
+    "word": "Pay off old scores",
+    "bengaliMeaning": "প্রতিশোধ নেয়া।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "idiom",
+    "sampleRaw": "Pay off old scores – প্রতিশোধ নেয়া।"
+  },
+  {
+    "key": "payment",
+    "word": "Payment",
+    "bengaliMeaning": "পরিশোধ, প্রদান",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Default – ঋণ খেলাপি । Payment – পরিশোধ, প্রদান ।"
+  },
+  {
+    "key": "pedestrian",
+    "word": "Pedestrian",
+    "bengaliMeaning": "পথচারী, খুবই সাধারণ, নিরস",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pedestrian – পথচারী, খুবই সাধারণ, নিরস । Electrify – উত্তেজিত করা/আনন্দিত করা । Enthralling – বিমুগ্ধ ।"
+  },
+  {
+    "key": "pensive",
+    "word": "Pensive",
+    "bengaliMeaning": "চিন্তানিমগ্ন।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Terminate – শেষ করা। Pensive – চিন্তানিমগ্ন।"
+  },
+  {
+    "key": "perennial",
+    "word": "Perennial",
+    "bengaliMeaning": "দীর্ঘস্থায়ী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Perennial – দীর্ঘস্থায়ী । Lax – উদাসীন ।"
+  },
+  {
+    "key": "perishable",
+    "word": "Perishable",
+    "bengaliMeaning": "পাচনশীল, যা সহজে ধ্বংস হয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Perishable – পাচনশীল, যা সহজে ধ্বংস হয় । Temporary – ক্ষণস্থায়ী ।"
+  },
+  {
+    "key": "perjury",
+    "word": "Perjury",
+    "bengaliMeaning": "মিথ্যা হলফ, শপথ করে তা ভাঙ্গা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Perjury – মিথ্যা হলফ, শপথ করে তা ভাঙ্গা । Embezzlement – আত্মসাৎ ।"
+  },
+  {
+    "key": "permanent",
+    "word": "Permanent",
+    "bengaliMeaning": "চিরস্থায়ী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Permanent – চিরস্থায়ী । Evanescent – ক্ষণস্থায়ী ।"
+  },
+  {
+    "key": "perpetual",
+    "word": "Perpetual",
+    "bengaliMeaning": "অন্তহীন, বিরতিহীন",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Everlasting"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Perpetual = Everlasting – অন্তহীন, বিরতিহীন ।"
+  },
+  {
+    "key": "perplex",
+    "word": "Perplex",
+    "bengaliMeaning": "ধাঁধা",
+    "englishNote": "= Puzzle = Bewilder = Bemuse = Muddle.",
+    "synonymsFromBook": [
+      "Puzzle",
+      "Bewilder",
+      "Bemuse",
+      "Muddle"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Perplex – ধাঁধা = Puzzle = Bewilder = Bemuse = Muddle."
+  },
+  {
+    "key": "perplexe",
+    "word": "Perplexe",
+    "bengaliMeaning": "হতবুদ্ধি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Perplexe – হতবুদ্ধি । Confused – বিভ্রান্ত ।"
+  },
+  {
+    "key": "perplexing",
+    "word": "Perplexing",
+    "bengaliMeaning": "হতবুদ্ধিকর; জটিল; ঠকানো।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Perplexing – হতবুদ্ধিকর; জটিল; ঠকানো।"
+  },
+  {
+    "key": "persistence",
+    "word": "Persistence",
+    "bengaliMeaning": "অধ্যবসায়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Persistence – অধ্যবসায় । Intemperance – মাতলামী । Inconsistancy – অসঙ্গতি ।"
+  },
+  {
+    "key": "persistent",
+    "word": "Persistent",
+    "bengaliMeaning": "অনড় অবস্থান গ্রহণকারী বা নাছোড়বান্দা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Revealing – প্রকাশ করা, ব্যক্ত করা, রহস্য ভেদ । Persistent – অনড় অবস্থান গ্রহণকারী বা নাছোড়বান্দা ।"
+  },
+  {
+    "key": "perspicacity",
+    "word": "Perspicacity",
+    "bengaliMeaning": "প্রজ্ঞা, স্বচ্ছদৃষ্টিসম্পন্নতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Plenitude = Abundance – প্রাচুর্য । Indurate – টেকসই করা । Perspicacity – প্রজ্ঞা, স্বচ্ছদৃষ্টিসম্পন্নতা ।"
+  },
+  {
+    "key": "pertain",
+    "word": "Pertain",
+    "bengaliMeaning": "ধরে থাকা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Repudiate – রদ করা; বাতিল করা । Pertain – ধরে থাকা ।"
+  },
+  {
+    "key": "pertinent",
+    "word": "Pertinent",
+    "bengaliMeaning": "যথাযথ, সঙ্গত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Pertinent – যথাযথ, সঙ্গত ।"
+  },
+  {
+    "key": "pervade",
+    "word": "Pervade",
+    "bengaliMeaning": "পরিব্যাপ্ত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pervade – পরিব্যাপ্ত করা । Encompass – চতুর্দিকে ঘিরে ফেলা ।"
+  },
+  {
+    "key": "perverse",
+    "word": "Perverse",
+    "bengaliMeaning": "(ব্যক্তির ক্ষেত্রে) স্বেচ্ছায় বিপথগামী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Denunciation – অভিযোগজ্ঞাপন; অভিযুক্তকরণ । | Perverse – (ব্যক্তির ক্ষেত্রে) স্বেচ্ছায় বিপথগামী ।"
+  },
+  {
+    "key": "pessimist",
+    "word": "Pessimist",
+    "bengaliMeaning": "হতাশাবাদী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Optimist – আশাবাদী । Pessimist – হতাশাবাদী ।"
+  },
+  {
+    "key": "philanthropic",
+    "word": "Philanthropic",
+    "bengaliMeaning": "জনসেবামূলক; লোকহিতকর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Notable – বিখ্যাত । Notorious – কুখ্যাত । Philanthropic – জনসেবামূলক; লোকহিতকর ।"
+  },
+  {
+    "key": "philanthropist",
+    "word": "Philanthropist",
+    "bengaliMeaning": "আর Philanthropist এর বিপরীত হলো Selfish",
+    "englishNote": "One who love mankind",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "analogy",
+    "sampleRaw": "Coward এর বিপরীত হলো Brave. আর Philanthropist এর বিপরীত হলো Selfish."
+  },
+  {
+    "key": "philatelist",
+    "word": "Philatelist",
+    "bengaliMeaning": "ডাকটিকিট সংগ্রহকারী",
+    "englishNote": "One who collects postage stamps",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Philatelist = One who collects postage stamps – ডাকটিকিট সংগ্রহকারী ।"
+  },
+  {
+    "key": "philistine",
+    "word": "Philistine",
+    "bengaliMeaning": "যে ব্যক্তি সাহিত্য ও শিল্পকলা চর্চার বিষয়ে আগ্রহী নয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Philistine – যে ব্যক্তি সাহিত্য ও শিল্পকলা চর্চার বিষয়ে আগ্রহী নয় ।"
+  },
+  {
+    "key": "phobic",
+    "word": "Phobic",
+    "bengaliMeaning": "তীব্র অপছন্দ বা ভীতি প্রদর্শন করে এমন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Phobic – তীব্র অপছন্দ বা ভীতি প্রদর্শন করে এমন । | Fearful – খুঁতখুঁতে ।"
+  },
+  {
+    "key": "photograph : view",
+    "word": "Photograph : View",
+    "bengaliMeaning": "Photograph করার পর View করতে হবে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "analogy",
+    "sampleRaw": "Recording করার পর Listen করতে হবে । আর Photograph করার পর View করতে হবে ।"
+  },
+  {
+    "key": "pilgrim",
+    "word": "Pilgrim",
+    "bengaliMeaning": "তীর্থযাত্রী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Shrine – তীর্থ । Pilgrim – তীর্থযাত্রী । Rescue – বিপদ থেকে উদ্ধার করা । Contestant – প্রতিদ্বন্দ্বী ।"
+  },
+  {
+    "key": "pitfall",
+    "word": "Pitfall",
+    "bengaliMeaning": "সীমাবদ্ধতা, চোরা-গর্ত",
+    "englishNote": "= Hidden danger.",
+    "synonymsFromBook": [
+      "Hidden danger"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pitfall – সীমাবদ্ধতা, চোরা-গর্ত = Hidden danger. Shortcoming – ত্রুটি, সীমাবদ্ধতা"
+  },
+  {
+    "key": "pith",
+    "word": "Pith",
+    "bengaliMeaning": "কোন জিনিসের সবচেয়ে গুরুত্বপূর্ণ অংশ; সারাংশ।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Pith – কোন জিনিসের সবচেয়ে গুরুত্বপূর্ণ অংশ; সারাংশ। Superficial = Shallow – ভাসাভাসা।"
+  },
+  {
+    "key": "placid",
+    "word": "Placid",
+    "bengaliMeaning": "শান্ত; প্রসন্ন; সৌম্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Placid – শান্ত; প্রসন্ন; সৌম্য । Tacit – অনুক্ত; নীরব; মৌন ।"
+  },
+  {
+    "key": "plagiarism",
+    "word": "Plagiarism",
+    "bengaliMeaning": "আর অন্যের Writing নিজের বলে চালানোকে Plagiarism বলে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "definition",
+    "sampleRaw": "অন্যের Money অবৈধ আত্মসাৎ করাকে Misappropriation বলে । আর অন্যের Writing নিজের বলে চালানোকে Plagiarism বলে ।"
+  },
+  {
+    "key": "plain",
+    "word": "Plain",
+    "bengaliMeaning": "সহজ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Onerous – কষ্টকর । Plain – সহজ ।"
+  },
+  {
+    "key": "plaintiff",
+    "word": "Plaintiff",
+    "bengaliMeaning": "বাদী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Preponderance – ভারাদিক্য; বা সংখ্যায় অধিক এমন । Propensity – স্বাভাবিক প্রবণতা । Plaintiff – বাদী ।"
+  }
+]

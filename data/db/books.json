@@ -1,0 +1,53 @@
+[
+  {
+    "bookId": "book-1-bank-vocab-recent",
+    "title": "Bank Vocabulary",
+    "subtitle": "Question Word List",
+    "publisher": "Recent Publication",
+    "collectedFromUrl": "https://learninghomebd.blogspot.com/2018/07/combined-5-bank-exams-question-solution.html?m=1",
+    "footerSource": "আরও পিডিএফ বই ডাউনলোড করুন www.boimate.com",
+    "totalPdfPages": 59,
+    "totalPrintedPages": 115,
+    "totalChapters": 12,
+    "totalWords": 2478,
+    "totalUniqueHeadwords": 1963,
+    "totalQuestions": 370,
+    "isPrimaryUploadedBook": true,
+    "status": "verified_complete",
+    "pdfFilePath": "uploaded/media_1797162758035_1f62b958.pdf"
+  },
+  {
+    "bookId": "book-2-bank-vocab-recent",
+    "title": "Bank Vocabulary — Part 2: Questions & Solutions (Q.369–Q.1007)",
+    "subtitle": "Vocabulary Questions & Solutions (Printed pp. 64–181)",
+    "publisher": "Recent Publication",
+    "collectedFromUrl": "https://learninghomebd.blogspot.com/2018/07/combined-5-bank-exams-question-solution.html?m=1",
+    "footerSource": "আরও পিডিএফ বই ডাউনলোড করুন www.boimate.com",
+    "totalPdfPages": 59,
+    "totalPrintedPages": 118,
+    "totalChapters": 4,
+    "totalWords": 0,
+    "totalUniqueHeadwords": 0,
+    "totalQuestions": 637,
+    "isPrimaryUploadedBook": false,
+    "status": "verified_complete",
+    "pdfFilePath": "uploaded/media_1797269360685_b5b2e239.pdf"
+  },
+  {
+    "bookId": "book-3-bank-vocab-recent",
+    "title": "Bank Vocabulary — Part 3: Questions & Solutions (Q.1008–Q.1589)",
+    "subtitle": "Vocabulary Questions & Solutions (Printed pp. 182–299)",
+    "publisher": "Recent Publication",
+    "collectedFromUrl": "https://learninghomebd.blogspot.com/2018/07/combined-5-bank-exams-question-solution.html?m=1",
+    "footerSource": "আরও পিডিএফ বই ডাউনলোড করুন www.boimate.com",
+    "totalPdfPages": 59,
+    "totalPrintedPages": 118,
+    "totalChapters": 4,
+    "totalWords": 0,
+    "totalUniqueHeadwords": 0,
+    "totalQuestions": 579,
+    "isPrimaryUploadedBook": false,
+    "status": "verified_complete",
+    "pdfFilePath": "uploaded/media_1797300180515_ae33c685.pdf"
+  }
+]

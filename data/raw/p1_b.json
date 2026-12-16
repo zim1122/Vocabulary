@@ -1,0 +1,5507 @@
+{
+  "batch": "p1_b",
+  "pdfPages": [7, 8, 9, 10],
+  "sections": [
+    {
+      "sectionNumber": "1.33",
+      "originalHeading": "Rajshahi Krishi Unnoyon Bank (Officer) – 2011",
+      "normalizedExamName": "Rajshahi Krishi Unnayan Bank (RAKUB) - Officer (2011)",
+      "organization": "Rajshahi Krishi Unnayan Bank",
+      "position": "Officer",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "pdfPages": [7],
+      "bookPages": ["i-10"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Bankrupt – দেউলিয়া অর্থাৎ যে দেনা পরিশোধে সক্ষম নয় । Solvent – যে দেনা পরিশোধে সক্ষম ।",
+          "entries": [
+            {
+              "word": "Bankrupt",
+              "bengaliMeaning": "দেউলিয়া অর্থাৎ যে দেনা পরিশোধে সক্ষম নয়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Solvent",
+              "bengaliMeaning": "যে দেনা পরিশোধে সক্ষম",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Unwitting – অনিচ্ছাকৃত । Intentional – ইচ্ছাকৃত ।",
+          "entries": [
+            {
+              "word": "Unwitting",
+              "bengaliMeaning": "অনিচ্ছাকৃত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Intentional",
+              "bengaliMeaning": "ইচ্ছাকৃত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Zenith – চূড়া । Nadir – সর্বনিম্ন বিন্দু ।",
+          "entries": [
+            {
+              "word": "Zenith",
+              "bengaliMeaning": "চূড়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Nadir",
+              "bengaliMeaning": "সর্বনিম্ন বিন্দু",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Transient – ক্ষণস্থায়ী । Poignant – দুঃখ উদ্রেককারী, দ্রুত বোঝা যায় এমন । Arbitrary – স্বৈরাচারী ।",
+          "entries": [
+            {
+              "word": "Transient",
+              "bengaliMeaning": "ক্ষণস্থায়ী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Poignant",
+              "bengaliMeaning": "দুঃখ উদ্রেককারী, দ্রুত বোঝা যায় এমন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Arbitrary",
+              "bengaliMeaning": "স্বৈরাচারী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "May be affected – প্রভাবিত হতে পারে এমন ।",
+          "entries": [
+            {
+              "word": "May be affected",
+              "bengaliMeaning": "প্রভাবিত হতে পারে এমন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Instigated – প্ররোচনা দেয়া । Restrained – শিকল পড়ানো; সংযত ।",
+          "entries": [
+            {
+              "word": "Instigated",
+              "bengaliMeaning": "প্ররোচনা দেয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Restrained",
+              "bengaliMeaning": "শিকল পড়ানো; সংযত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Resemble – দেখতে একই রকম মনে হওয়া; মিলসম্পন্ন ।",
+          "entries": [
+            {
+              "word": "Resemble",
+              "bengaliMeaning": "দেখতে একই রকম মনে হওয়া; মিলসম্পন্ন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Reimburse – অর্থ ফেরত দেয়া । Revamp – ছোট খাট পরিবর্তনের মাধ্যমে কোন কিছুর উন্নতি সাধন ।",
+          "entries": [
+            {
+              "word": "Reimburse",
+              "bengaliMeaning": "অর্থ ফেরত দেয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Revamp",
+              "bengaliMeaning": "ছোট খাট পরিবর্তনের মাধ্যমে কোন কিছুর উন্নতি সাধন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Scandal, disgrace – কলংক । Esteem – শ্রদ্ধা; অত্যন্ত শ্রদ্ধা করা; উচ্চ ধারণা পোষণ করা ।",
+          "entries": [
+            {
+              "word": "Scandal",
+              "bengaliMeaning": "কলংক",
+              "englishNote": "",
+              "synonymsFromBook": ["disgrace"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Esteem",
+              "bengaliMeaning": "শ্রদ্ধা; অত্যন্ত শ্রদ্ধা করা; উচ্চ ধারণা পোষণ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Infinite – অসীম ।",
+          "entries": [
+            {
+              "word": "Infinite",
+              "bengaliMeaning": "অসীম",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 11,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Walk through wood – বনের ভিতর দিয়ে যাওয়া ।",
+          "entries": [
+            {
+              "word": "Walk through wood",
+              "bengaliMeaning": "বনের ভিতর দিয়ে যাওয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.34",
+      "originalHeading": "Karmasangsthan Bank (Data Entry Operator) – 2011",
+      "normalizedExamName": "Karmasangsthan Bank - Data Entry Operator (2011)",
+      "organization": "Karmasangsthan Bank",
+      "position": "Data Entry Operator",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "editorialNote": "Printed book contains 6 bullets under this section on p. i-10.",
+      "pdfPages": [7],
+      "bookPages": ["i-10"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Abolish – বাতিল করা, রহিত করা ।",
+          "entries": [
+            {
+              "word": "Abolish",
+              "bengaliMeaning": "বাতিল করা, রহিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Enlarge – বৃদ্ধি করা । Shrink – সংকুচিত করা ।",
+          "entries": [
+            {
+              "word": "Enlarge",
+              "bengaliMeaning": "বৃদ্ধি করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Shrink",
+              "bengaliMeaning": "সংকুচিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Bonafides – সৎ উদ্দেশ্য, আন্তরিকতা, বিশ্বস্ততা । Bonafide – প্রকৃত, খাঁটি, আন্তরিক ।",
+          "entries": [
+            {
+              "word": "Bonafides",
+              "bengaliMeaning": "সৎ উদ্দেশ্য, আন্তরিকতা, বিশ্বস্ততা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Bonafide",
+              "bengaliMeaning": "প্রকৃত, খাঁটি, আন্তরিক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Enduring – স্থায়ীত্ব সম্পন্ন । Fragile – ভঙ্গুর ।",
+          "entries": [
+            {
+              "word": "Enduring",
+              "bengaliMeaning": "স্থায়ীত্ব সম্পন্ন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Fragile",
+              "bengaliMeaning": "ভঙ্গুর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Prohibit – বাধা দেয়া । Facilitate – সহযোগিতা করা ।",
+          "entries": [
+            {
+              "word": "Prohibit",
+              "bengaliMeaning": "বাধা দেয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Facilitate",
+              "bengaliMeaning": "সহযোগিতা করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Verdict – কোন রায় দেয়া ।",
+          "entries": [
+            {
+              "word": "Verdict",
+              "bengaliMeaning": "কোন রায় দেয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.35",
+      "originalHeading": "Bangladesh Development Bank Ltd. Senior Officer (General) 2011",
+      "normalizedExamName": "Bangladesh Development Bank Ltd. (BDBL) - Senior Officer (General) (2011)",
+      "organization": "Bangladesh Development Bank Ltd.",
+      "position": "Senior Officer (General)",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "pdfPages": [7],
+      "bookPages": ["i-10"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Species = Group of animals, plants etc.",
+          "entries": [
+            {
+              "word": "Species",
+              "bengaliMeaning": "",
+              "englishNote": "Group of animals, plants etc.",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Orchestrate – অর্কেষ্ট্রার জন্য রচনা করা, বিন্যস্ত করা, সুর সংযোজন করা ।",
+          "entries": [
+            {
+              "word": "Orchestrate",
+              "bengaliMeaning": "অর্কেষ্ট্রার জন্য রচনা করা, বিন্যস্ত করা, সুর সংযোজন করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Precedence = Priority – পূর্ববর্তী । Tenure – কার্যকাল ।",
+          "entries": [
+            {
+              "word": "Precedence",
+              "bengaliMeaning": "পূর্ববর্তী",
+              "englishNote": "",
+              "synonymsFromBook": ["Priority"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Tenure",
+              "bengaliMeaning": "কার্যকাল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Protract – দীর্ঘকাল স্থায়ী । Abbreviate – সংক্ষিপ্ত করা ।",
+          "entries": [
+            {
+              "word": "Protract",
+              "bengaliMeaning": "দীর্ঘকাল স্থায়ী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Abbreviate",
+              "bengaliMeaning": "সংক্ষিপ্ত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Currency – প্রচলিত । Obsolescence – অপ্রচলিত, পুরানো ।",
+          "entries": [
+            {
+              "word": "Currency",
+              "bengaliMeaning": "প্রচলিত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Obsolescence",
+              "bengaliMeaning": "অপ্রচলিত, পুরানো",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Laissez Faire = Let alone – (প্রধানত বাণিজ্যিক ব্যাপারে) সরকারের হস্তক্ষেপ না করার নীতি ।",
+          "entries": [
+            {
+              "word": "Laissez Faire",
+              "bengaliMeaning": "(প্রধানত বাণিজ্যিক ব্যাপারে) সরকারের হস্তক্ষেপ না করার নীতি",
+              "englishNote": "",
+              "synonymsFromBook": ["Let alone"],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.36",
+      "originalHeading": "Investment Corporation of Bangladesh (ICB) Senior Officer – 2011",
+      "normalizedExamName": "Investment Corporation of Bangladesh (ICB) - Senior Officer (2011)",
+      "organization": "Investment Corporation of Bangladesh",
+      "position": "Senior Officer",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "pdfPages": [7],
+      "bookPages": ["i-10", "i-11"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Consent – রাজি হওয়া, সম্মতি, অনুমতি । Refuse – অস্বীকার করা ।",
+          "entries": [
+            {
+              "word": "Consent",
+              "bengaliMeaning": "রাজি হওয়া, সম্মতি, অনুমতি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Refuse",
+              "bengaliMeaning": "অস্বীকার করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Redundant = Unnecessary – অপ্রয়োজনীয় ।",
+          "entries": [
+            {
+              "word": "Redundant",
+              "bengaliMeaning": "অপ্রয়োজনীয়",
+              "englishNote": "",
+              "synonymsFromBook": ["Unnecessary"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Ecological – বাস্তুবিদ্যা সংক্রান্ত, পরিবেশ দূষণ সংক্রান্ত ।",
+          "entries": [
+            {
+              "word": "Ecological",
+              "bengaliMeaning": "বাস্তুবিদ্যা সংক্রান্ত, পরিবেশ দূষণ সংক্রান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 7,
+          "bookPage": "i-10",
+          "rawText": "Entrepreneur – উদ্যোক্তা । Scholar – জ্ঞানী ।",
+          "entries": [
+            {
+              "word": "Entrepreneur",
+              "bengaliMeaning": "উদ্যোক্তা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Scholar",
+              "bengaliMeaning": "জ্ঞানী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Eligible – উপযুক্ত । Suitable – যোগ্য । Unsuitable – অনুপযুক্ত, অযোগ্য ।",
+          "entries": [
+            {
+              "word": "Eligible",
+              "bengaliMeaning": "উপযুক্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Suitable",
+              "bengaliMeaning": "যোগ্য",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Unsuitable",
+              "bengaliMeaning": "অনুপযুক্ত, অযোগ্য",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Enclose – চতুর্দিকে বেড়া, দেয়াল ইত্যাদি দিয়ে ঘিরে ফেলা । Take out – বাহির করা, দূরীভূত করা ।",
+          "entries": [
+            {
+              "word": "Enclose",
+              "bengaliMeaning": "চতুর্দিকে বেড়া, দেয়াল ইত্যাদি দিয়ে ঘিরে ফেলা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Take out",
+              "bengaliMeaning": "বাহির করা, দূরীভূত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Remedy – প্রতিকার ।",
+          "entries": [
+            {
+              "word": "Remedy",
+              "bengaliMeaning": "প্রতিকার",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Mandatory = Compulsory – বাধ্যতামূলক ।",
+          "entries": [
+            {
+              "word": "Mandatory",
+              "bengaliMeaning": "বাধ্যতামূলক",
+              "englishNote": "",
+              "synonymsFromBook": ["Compulsory"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.37",
+      "originalHeading": "Bangladesh House Building Finance Corporation (BHBFC) Officer – 2011",
+      "normalizedExamName": "Bangladesh House Building Finance Corporation (BHBFC) - Officer (2011)",
+      "organization": "Bangladesh House Building Finance Corporation",
+      "position": "Officer",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "pdfPages": [7],
+      "bookPages": ["i-11"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Opacity – অস্বচ্ছ । Transparency – স্বচ্ছতা ।",
+          "entries": [
+            {
+              "word": "Opacity",
+              "bengaliMeaning": "অস্বচ্ছ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Transparency",
+              "bengaliMeaning": "স্বচ্ছতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Adulterate – ভেজাল মেশানো । Dilute – ঘনত্ব কমে যাওয়া । Concentration – ঘন হয়ে যাওয়া ।",
+          "entries": [
+            {
+              "word": "Adulterate",
+              "bengaliMeaning": "ভেজাল মেশানো",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Dilute",
+              "bengaliMeaning": "ঘনত্ব কমে যাওয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Concentration",
+              "bengaliMeaning": "ঘন হয়ে যাওয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Creek – ছোট নদী ।",
+          "entries": [
+            {
+              "word": "Creek",
+              "bengaliMeaning": "ছোট নদী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Fill the bill = To satisfy all requirements – সব শর্ত পূরণ করা ।",
+          "entries": [
+            {
+              "word": "Fill the bill",
+              "bengaliMeaning": "সব শর্ত পূরণ করা",
+              "englishNote": "To satisfy all requirements",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Appraise – মূল্য পরিমাপ করা । Allayed – প্রশমিত করা ।",
+          "entries": [
+            {
+              "word": "Appraise",
+              "bengaliMeaning": "মূল্য পরিমাপ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Allayed",
+              "bengaliMeaning": "প্রশমিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.38",
+      "originalHeading": "Mutual Trust Bank Ltd. (MT) – 2011",
+      "normalizedExamName": "Mutual Trust Bank Ltd. (MTB) - Management Trainee (MT) (2011)",
+      "organization": "Mutual Trust Bank Ltd.",
+      "position": "Management Trainee (MT)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "editorialNote": "Printed book contains 10 bullets under this section on p. i-11. Bullet 1 prints 'অনাদের' (likely misprint for 'অন্যদের').",
+      "pdfPages": [7],
+      "bookPages": ["i-11"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Miserly – কৃপণ । Magnanimous – অনাদের প্রতি দয়ালু ।",
+          "entries": [
+            {
+              "word": "Miserly",
+              "bengaliMeaning": "কৃপণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Magnanimous",
+              "bengaliMeaning": "অনাদের প্রতি দয়ালু",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "In spite of – সত্ত্বেও । Spite – ঘৃণা, ঝগড়া ।",
+          "entries": [
+            {
+              "word": "In spite of",
+              "bengaliMeaning": "সত্ত্বেও",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            },
+            {
+              "word": "Spite",
+              "bengaliMeaning": "ঘৃণা, ঝগড়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Abdicate – বাতিল করা । Overrule – অতিরিক্ত ক্ষমতা বলে বাতিল ।",
+          "entries": [
+            {
+              "word": "Abdicate",
+              "bengaliMeaning": "বাতিল করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Overrule",
+              "bengaliMeaning": "অতিরিক্ত ক্ষমতা বলে বাতিল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Attitude – মনোভাব । Nastiness – ঘৃণা ।",
+          "entries": [
+            {
+              "word": "Attitude",
+              "bengaliMeaning": "মনোভাব",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Nastiness",
+              "bengaliMeaning": "ঘৃণা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Trivial – তুচ্ছ । Despite – সত্ত্বেও ।",
+          "entries": [
+            {
+              "word": "Trivial",
+              "bengaliMeaning": "তুচ্ছ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Despite",
+              "bengaliMeaning": "সত্ত্বেও",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Shrine – তীর্থ । Pilgrim – তীর্থযাত্রী । Rescue – বিপদ থেকে উদ্ধার করা । Contestant – প্রতিদ্বন্দ্বী ।",
+          "entries": [
+            {
+              "word": "Shrine",
+              "bengaliMeaning": "তীর্থ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Pilgrim",
+              "bengaliMeaning": "তীর্থযাত্রী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Rescue",
+              "bengaliMeaning": "বিপদ থেকে উদ্ধার করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Contestant",
+              "bengaliMeaning": "প্রতিদ্বন্দ্বী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Cygnet – হাঁসের বাচ্চা । Seal – বন্ধ করা ।",
+          "entries": [
+            {
+              "word": "Cygnet",
+              "bengaliMeaning": "হাঁসের বাচ্চা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Seal",
+              "bengaliMeaning": "বন্ধ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Wire – তার । Fluid – তরল ।",
+          "entries": [
+            {
+              "word": "Wire",
+              "bengaliMeaning": "তার",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Fluid",
+              "bengaliMeaning": "তরল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Butcher – কসাই ।",
+          "entries": [
+            {
+              "word": "Butcher",
+              "bengaliMeaning": "কসাই",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Loyalty – বশ্যতা । Estate – সম্পদ ।",
+          "entries": [
+            {
+              "word": "Loyalty",
+              "bengaliMeaning": "বশ্যতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Estate",
+              "bengaliMeaning": "সম্পদ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.39",
+      "originalHeading": "Bangladesh Bank (Officer) – 2011",
+      "normalizedExamName": "Bangladesh Bank - Officer (2011)",
+      "organization": "Bangladesh Bank",
+      "position": "Officer",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "pdfPages": [7],
+      "bookPages": ["i-11"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Mild – শান্ত, কোমল । Untamed – বন্য, অশান্ত ।",
+          "entries": [
+            {
+              "word": "Mild",
+              "bengaliMeaning": "শান্ত, কোমল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Untamed",
+              "bengaliMeaning": "বন্য, অশান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Disobedient = Unruly – অবাধ্য ।",
+          "entries": [
+            {
+              "word": "Disobedient",
+              "bengaliMeaning": "অবাধ্য",
+              "englishNote": "",
+              "synonymsFromBook": ["Unruly"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Adverse – প্রতিকূল । Hostile – প্রতিকূল, বিরোধী ।",
+          "entries": [
+            {
+              "word": "Adverse",
+              "bengaliMeaning": "প্রতিকূল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Hostile",
+              "bengaliMeaning": "প্রতিকূল, বিরোধী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "In deep water – বিপদে থাকা ।",
+          "entries": [
+            {
+              "word": "In deep water",
+              "bengaliMeaning": "বিপদে থাকা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Wide – প্রশস্ত । Narrow – অপ্রশস্ত, সংকীর্ণ ।",
+          "entries": [
+            {
+              "word": "Wide",
+              "bengaliMeaning": "প্রশস্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Narrow",
+              "bengaliMeaning": "অপ্রশস্ত, সংকীর্ণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Flexible – নমনীয় । Tough = Rigid – শক্ত ।",
+          "entries": [
+            {
+              "word": "Flexible",
+              "bengaliMeaning": "নমনীয়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Tough",
+              "bengaliMeaning": "শক্ত",
+              "englishNote": "",
+              "synonymsFromBook": ["Rigid"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.40",
+      "originalHeading": "AB Bank Ltd. (MTO) – 2011",
+      "normalizedExamName": "AB Bank Ltd. - Management Trainee Officer (MTO) (2011)",
+      "organization": "AB Bank Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "pdfPages": [7, 8],
+      "bookPages": ["i-11", "i-12"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Sedative – ঘুমের ঔষধ । Drowsiness – তন্দ্রাচ্ছন্নতা ।",
+          "entries": [
+            {
+              "word": "Sedative",
+              "bengaliMeaning": "ঘুমের ঔষধ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Drowsiness",
+              "bengaliMeaning": "তন্দ্রাচ্ছন্নতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 7,
+          "bookPage": "i-11",
+          "rawText": "Curiosity – কৌতূহল । Wanderlust – ভ্রমণপিপাসু ।",
+          "entries": [
+            {
+              "word": "Curiosity",
+              "bengaliMeaning": "কৌতূহল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Wanderlust",
+              "bengaliMeaning": "ভ্রমণপিপাসু",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Antidote – টীকা । Tonic – শক্তিবর্ধক । Lethargy – ক্লান্তি ।",
+          "entries": [
+            {
+              "word": "Antidote",
+              "bengaliMeaning": "টীকা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Tonic",
+              "bengaliMeaning": "শক্তিবর্ধক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Lethargy",
+              "bengaliMeaning": "ক্লান্তি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Diffuse – ছড়ানো ছিটানো । Imply – ভাবে বুঝানো । Concentrate – একত্রিত হওয়া । Contend – ঝগড়া ।",
+          "entries": [
+            {
+              "word": "Diffuse",
+              "bengaliMeaning": "ছড়ানো ছিটানো",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Imply",
+              "bengaliMeaning": "ভাবে বুঝানো",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Concentrate",
+              "bengaliMeaning": "একত্রিত হওয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Contend",
+              "bengaliMeaning": "ঝগড়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Multifarious – বহুবিধ । Deprive – বঞ্চিত করা বা হওয়া । Lacking – অনুপস্থিত ।",
+          "entries": [
+            {
+              "word": "Multifarious",
+              "bengaliMeaning": "বহুবিধ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Deprive",
+              "bengaliMeaning": "বঞ্চিত করা বা হওয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Lacking",
+              "bengaliMeaning": "অনুপস্থিত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Divulge – প্রকাশ করা । Restore – পুনরায় আগের অবস্থায় ফেরত । Evaluate by oneself – নিজের দ্বারা পরিচালিত",
+          "entries": [
+            {
+              "word": "Divulge",
+              "bengaliMeaning": "প্রকাশ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Restore",
+              "bengaliMeaning": "পুনরায় আগের অবস্থায় ফেরত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Evaluate by oneself",
+              "bengaliMeaning": "নিজের দ্বারা পরিচালিত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Prodigal = Extravagant = Spendthrift – অতিরিক্ত খরচে, অমিতব্যয়ী ।",
+          "entries": [
+            {
+              "word": "Prodigal",
+              "bengaliMeaning": "অতিরিক্ত খরচে, অমিতব্যয়ী",
+              "englishNote": "",
+              "synonymsFromBook": ["Extravagant", "Spendthrift"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Adept = Skillful = Proficient = Expert = Practiced – দক্ষ, প্রশিক্ষিত ।",
+          "entries": [
+            {
+              "word": "Adept",
+              "bengaliMeaning": "দক্ষ, প্রশিক্ষিত",
+              "englishNote": "",
+              "synonymsFromBook": ["Skillful", "Proficient", "Expert", "Practiced"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Stagnation – স্থির বা নিশ্চল । Recession – পশ্চাৎগমন । Inflation – মুদ্রাস্ফীতি ।",
+          "entries": [
+            {
+              "word": "Stagnation",
+              "bengaliMeaning": "স্থির বা নিশ্চল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Recession",
+              "bengaliMeaning": "পশ্চাৎগমন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Inflation",
+              "bengaliMeaning": "মুদ্রাস্ফীতি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.41",
+      "originalHeading": "Al-Arafah Islami Bank Ltd. (MTO) – 2011",
+      "normalizedExamName": "Al-Arafah Islami Bank Ltd. - Management Trainee Officer (MTO) (2011)",
+      "organization": "Al-Arafah Islami Bank Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "pdfPages": [8],
+      "bookPages": ["i-12"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Prolific – ফলদায়ক/ উৎপাদনশীল । Fertile – উর্বর । Plenty – প্রচুর ।",
+          "entries": [
+            {
+              "word": "Prolific",
+              "bengaliMeaning": "ফলদায়ক/ উৎপাদনশীল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Fertile",
+              "bengaliMeaning": "উর্বর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Plenty",
+              "bengaliMeaning": "প্রচুর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Elicit – প্রকাশ করা । Divulge – প্রকাশ করা ।",
+          "entries": [
+            {
+              "word": "Elicit",
+              "bengaliMeaning": "প্রকাশ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Divulge",
+              "bengaliMeaning": "প্রকাশ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Mystique – স্পেশাল এবং অজানা । Admirable – প্রশংসাযোগ্য ।",
+          "entries": [
+            {
+              "word": "Mystique",
+              "bengaliMeaning": "স্পেশাল এবং অজানা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Admirable",
+              "bengaliMeaning": "প্রশংসাযোগ্য",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Nemesis – শাস্তি; অন্যায়ের প্রতিশোধ । Reward – পুরস্কার ।",
+          "entries": [
+            {
+              "word": "Nemesis",
+              "bengaliMeaning": "শাস্তি; অন্যায়ের প্রতিশোধ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Reward",
+              "bengaliMeaning": "পুরস্কার",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Rein – লাগাম, নিয়ন্ত্রণ । Fling – সজোরে নিক্ষেপ করা, ছুঁড়ে মারা ।",
+          "entries": [
+            {
+              "word": "Rein",
+              "bengaliMeaning": "লাগাম, নিয়ন্ত্রণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Fling",
+              "bengaliMeaning": "সজোরে নিক্ষেপ করা, ছুঁড়ে মারা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Nepotism – আত্মীয়করণ । Red-tapism – লাল ফিতার দৌরাত্ম ।",
+          "entries": [
+            {
+              "word": "Nepotism",
+              "bengaliMeaning": "আত্মীয়করণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Red-tapism",
+              "bengaliMeaning": "লাল ফিতার দৌরাত্ম",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Sinecure – এমন পদ যার কাজ নেই কিন্তু অনেক বেতন ও উচ্চ মর্যাদা আছে । Honorary – সম্মানসূচক ।",
+          "entries": [
+            {
+              "word": "Sinecure",
+              "bengaliMeaning": "এমন পদ যার কাজ নেই কিন্তু অনেক বেতন ও উচ্চ মর্যাদা আছে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Honorary",
+              "bengaliMeaning": "সম্মানসূচক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Platitude – গতানুগতিক, মামুলি কথা । Epigram – সংক্ষিপ্ত বুদ্ধিদীপ্ত কৌতুক ।",
+          "entries": [
+            {
+              "word": "Platitude",
+              "bengaliMeaning": "গতানুগতিক, মামুলি কথা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Epigram",
+              "bengaliMeaning": "সংক্ষিপ্ত বুদ্ধিদীপ্ত কৌতুক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Malcontent = A person who is always dissatisfied – যে সবসময় অসন্তুষ্ট থাকে ।",
+          "entries": [
+            {
+              "word": "Malcontent",
+              "bengaliMeaning": "যে সবসময় অসন্তুষ্ট থাকে",
+              "englishNote": "A person who is always dissatisfied",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Parvenu – হঠাৎ করে সম্পদ পাওয়া/ ক্ষমতা পাওয়া । Maverick – প্রথাবিরোধী ।",
+          "entries": [
+            {
+              "word": "Parvenu",
+              "bengaliMeaning": "হঠাৎ করে সম্পদ পাওয়া/ ক্ষমতা পাওয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Maverick",
+              "bengaliMeaning": "প্রথাবিরোধী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.42",
+      "originalHeading": "United Commercial Bank Ltd. (Officer) – 2011",
+      "normalizedExamName": "United Commercial Bank Ltd. (UCB) - Officer (2011)",
+      "organization": "United Commercial Bank Ltd.",
+      "position": "Officer",
+      "year": 2011,
+      "bankType": "private_bank",
+      "editorialNote": "Bullet 3 prints 'তন্দ্রাছিন্নতা' (misprint for 'তন্দ্রাচ্ছন্নতা'); bullet 5 prints 'উপসানা' (misprint for 'উপাসনা').",
+      "pdfPages": [8],
+      "bookPages": ["i-12"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Color হলো Spectrum এর একটা অংশ । Tone হলো Scale এর একটা অংশ ।",
+          "entries": [
+            {
+              "word": "Color : Spectrum",
+              "bengaliMeaning": "Color হলো Spectrum এর একটা অংশ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            },
+            {
+              "word": "Tone : Scale",
+              "bengaliMeaning": "Tone হলো Scale এর একটা অংশ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Headlong – মাথামোটা, চিন্তাভাবনা না করে কিছু করা । Forethought – পরিকল্পনা মাফিক অগ্রসর হওয়া ।",
+          "entries": [
+            {
+              "word": "Headlong",
+              "bengaliMeaning": "মাথামোটা, চিন্তাভাবনা না করে কিছু করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Forethought",
+              "bengaliMeaning": "পরিকল্পনা মাফিক অগ্রসর হওয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Drowsiness – তন্দ্রাছিন্নতা । Numbness – অনুভবহীন অবস্থা । Sedative – যা ব্যথার অনুভব দূর করে ।",
+          "entries": [
+            {
+              "word": "Drowsiness",
+              "bengaliMeaning": "তন্দ্রাছিন্নতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Numbness",
+              "bengaliMeaning": "অনুভবহীন অবস্থা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Sedative",
+              "bengaliMeaning": "যা ব্যথার অনুভব দূর করে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Lawyer – আইনজীবী । Courtroom – আদালত কক্ষ ।",
+          "entries": [
+            {
+              "word": "Lawyer",
+              "bengaliMeaning": "আইনজীবী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Courtroom",
+              "bengaliMeaning": "আদালত কক্ষ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Worship – প্রকাশ করা হয়; পূজা করা; উপসানা করা । Sacrifice – উৎসর্গ ।",
+          "entries": [
+            {
+              "word": "Worship",
+              "bengaliMeaning": "প্রকাশ করা হয়; পূজা করা; উপসানা করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Sacrifice",
+              "bengaliMeaning": "উৎসর্গ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.43",
+      "originalHeading": "Bank Asia Ltd. (MTO) – 2011",
+      "normalizedExamName": "Bank Asia Ltd. - Management Trainee Officer (MTO) (2011)",
+      "organization": "Bank Asia Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "pdfPages": [8],
+      "bookPages": ["i-12"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Elevating – উপরে উঠা । Rigorous – কঠোর । Widespread – চারিদিকে ছড়ানো ।",
+          "entries": [
+            {
+              "word": "Elevating",
+              "bengaliMeaning": "উপরে উঠা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Rigorous",
+              "bengaliMeaning": "কঠোর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Widespread",
+              "bengaliMeaning": "চারিদিকে ছড়ানো",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Overlooks – উপেক্ষা করা; দৃষ্টিতে না পড়া । Infuriate – উত্তেজিত করা",
+          "entries": [
+            {
+              "word": "Overlooks",
+              "bengaliMeaning": "উপেক্ষা করা; দৃষ্টিতে না পড়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Infuriate",
+              "bengaliMeaning": "উত্তেজিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Author তার লেখাকে Copyright এর মাধ্যমে Inventor আবিস্কারকে Patent এর মাধ্যমে নকল হতে রক্ষা করে ।",
+          "entries": [
+            {
+              "word": "Author : Copyright",
+              "bengaliMeaning": "Author তার লেখাকে Copyright এর মাধ্যমে নকল হতে রক্ষা করে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            },
+            {
+              "word": "Inventor : Patent",
+              "bengaliMeaning": "Inventor আবিস্কারকে Patent এর মাধ্যমে নকল হতে রক্ষা করে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.44",
+      "originalHeading": "City Bank Ltd. (PO) – 2011",
+      "normalizedExamName": "City Bank Ltd. - Probationary Officer (PO) (2011)",
+      "organization": "City Bank Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "pdfPages": [8],
+      "bookPages": ["i-12", "i-13"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Migratory Birds – অতিথি পাখি । Nomad – যাযাবর ।",
+          "entries": [
+            {
+              "word": "Migratory Birds",
+              "bengaliMeaning": "অতিথি পাখি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            },
+            {
+              "word": "Nomad",
+              "bengaliMeaning": "যাযাবর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "A Dark Horse – অপরিচিত ব্যক্তি যার সামর্থ্য সম্পর্কে অন্যদের কাছে যথাযথ তথ্য নেই ।",
+          "entries": [
+            {
+              "word": "A Dark Horse",
+              "bengaliMeaning": "অপরিচিত ব্যক্তি যার সামর্থ্য সম্পর্কে অন্যদের কাছে যথাযথ তথ্য নেই",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 8,
+          "bookPage": "i-12",
+          "rawText": "Deals in – ব্যবসা করা ।",
+          "entries": [
+            {
+              "word": "Deals in",
+              "bengaliMeaning": "ব্যবসা করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Look into – তদন্ত করা ।",
+          "entries": [
+            {
+              "word": "Look into",
+              "bengaliMeaning": "তদন্ত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Put up with – সহ্য করা ।",
+          "entries": [
+            {
+              "word": "Put up with",
+              "bengaliMeaning": "সহ্য করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.45",
+      "originalHeading": "Dhaka Bank Ltd. (MTO) – 2011",
+      "normalizedExamName": "Dhaka Bank Ltd. - Management Trainee Officer (MTO) (2011)",
+      "organization": "Dhaka Bank Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "pdfPages": [8],
+      "bookPages": ["i-13"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Affluent – ধনী । Profile – সংক্ষিপ্ত বৃত্তান্ত ।",
+          "entries": [
+            {
+              "word": "Affluent",
+              "bengaliMeaning": "ধনী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Profile",
+              "bengaliMeaning": "সংক্ষিপ্ত বৃত্তান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Inhibited – বাধাগ্রস্থ ।",
+          "entries": [
+            {
+              "word": "Inhibited",
+              "bengaliMeaning": "বাধাগ্রস্থ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Lives by – পেশা, জীবনযাত্রা চালানো ।",
+          "entries": [
+            {
+              "word": "Lives by",
+              "bengaliMeaning": "পেশা, জীবনযাত্রা চালানো",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Vicariously – অন্যের বর্ণনা, লেখা বা কথা শুনে পরোক্ষভাবে কোন কিছু অনুভব করা ।",
+          "entries": [
+            {
+              "word": "Vicariously",
+              "bengaliMeaning": "অন্যের বর্ণনা, লেখা বা কথা শুনে পরোক্ষভাবে কোন কিছু অনুভব করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "On the spur of the moment – পূর্ব প্রস্তুতিহীনভাবে / হঠাৎ করে ।",
+          "entries": [
+            {
+              "word": "On the spur of the moment",
+              "bengaliMeaning": "পূর্ব প্রস্তুতিহীনভাবে / হঠাৎ করে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Wick – মোমবাতি; লণ্ঠন; প্রদীপ প্রভৃতি সলিতা; সলতে ।",
+          "entries": [
+            {
+              "word": "Wick",
+              "bengaliMeaning": "মোমবাতি; লণ্ঠন; প্রদীপ প্রভৃতি সলিতা; সলতে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Sculptor – ভাস্কর– যে ভাস্কর্য তৈরী করে ।",
+          "entries": [
+            {
+              "word": "Sculptor",
+              "bengaliMeaning": "ভাস্কর– যে ভাস্কর্য তৈরী করে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Emigrant – অভিবাসী ।",
+          "entries": [
+            {
+              "word": "Emigrant",
+              "bengaliMeaning": "অভিবাসী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Bonsai – বনসাই হলো বড় বড় গাছের ছোট সংস্করণ যা ঘরের সৌন্দর্যবর্ধনে রাখা হয় ।",
+          "entries": [
+            {
+              "word": "Bonsai",
+              "bengaliMeaning": "বনসাই হলো বড় বড় গাছের ছোট সংস্করণ যা ঘরের সৌন্দর্যবর্ধনে রাখা হয়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Transient = Something that lasts only for a while – ক্ষণস্থায়ী ।",
+          "entries": [
+            {
+              "word": "Transient",
+              "bengaliMeaning": "ক্ষণস্থায়ী",
+              "englishNote": "Something that lasts only for a while",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.46",
+      "originalHeading": "NCC Bank Ltd. (MTO) – 2011",
+      "normalizedExamName": "NCC Bank Ltd. - Management Trainee Officer (MTO) (2011)",
+      "organization": "NCC Bank Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "pdfPages": [8],
+      "bookPages": ["i-13"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Eccentric = Strangest – অদ্ভুত, বিদঘুটে ।",
+          "entries": [
+            {
+              "word": "Eccentric",
+              "bengaliMeaning": "অদ্ভুত, বিদঘুটে",
+              "englishNote": "",
+              "synonymsFromBook": ["Strangest"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Explicit = Clear – প্রত্যক্ষ, সরাসরি, সুস্পষ্ট ।",
+          "entries": [
+            {
+              "word": "Explicit",
+              "bengaliMeaning": "প্রত্যক্ষ, সরাসরি, সুস্পষ্ট",
+              "englishNote": "",
+              "synonymsFromBook": ["Clear"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Reliable = Dependable – নির্ভরযোগ্য ।",
+          "entries": [
+            {
+              "word": "Reliable",
+              "bengaliMeaning": "নির্ভরযোগ্য",
+              "englishNote": "",
+              "synonymsFromBook": ["Dependable"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Work at home = Chores – বাসাবাড়ির ছোট খাটো কাজ ।",
+          "entries": [
+            {
+              "word": "Work at home",
+              "bengaliMeaning": "বাসাবাড়ির ছোট খাটো কাজ",
+              "englishNote": "",
+              "synonymsFromBook": ["Chores"],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Copy = Emulate – অনুসরণ করা ।",
+          "entries": [
+            {
+              "word": "Copy",
+              "bengaliMeaning": "অনুসরণ করা",
+              "englishNote": "",
+              "synonymsFromBook": ["Emulate"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.47",
+      "originalHeading": "Islami Bank Bangladesh Ltd. (PO) – 2011",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. (IBBL) - Probationary Officer (PO) (2011)",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "editorialNote": "Printed book contains 15 bullets under this section on p. i-13. Bullet 15 prints 'Inconsistancy' (misprint for 'Inconsistency').",
+      "pdfPages": [8],
+      "bookPages": ["i-13"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Categorized – ভাগ করা; শ্রেণী করা । Aggressive – আক্রমণাত্মক । Shy – লাজুক । Distracted – দূরে থাকা ।",
+          "entries": [
+            {
+              "word": "Categorized",
+              "bengaliMeaning": "ভাগ করা; শ্রেণী করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Aggressive",
+              "bengaliMeaning": "আক্রমণাত্মক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Shy",
+              "bengaliMeaning": "লাজুক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Distracted",
+              "bengaliMeaning": "দূরে থাকা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Dichotomy – পার্থক্য, ভেদাভেদ । Congruity – একাত্মতা । Generosity – বদান্যতা ।",
+          "entries": [
+            {
+              "word": "Dichotomy",
+              "bengaliMeaning": "পার্থক্য, ভেদাভেদ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Congruity",
+              "bengaliMeaning": "একাত্মতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Generosity",
+              "bengaliMeaning": "বদান্যতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Communication – যোগাযোগ ।",
+          "entries": [
+            {
+              "word": "Communication",
+              "bengaliMeaning": "যোগাযোগ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Intolerant – অসহিষ্ণু ।",
+          "entries": [
+            {
+              "word": "Intolerant",
+              "bengaliMeaning": "অসহিষ্ণু",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Confirmed = Inveterate – বদ্ধমূল । Callow – অপরিণত; অনভিজ্ঞ ।",
+          "entries": [
+            {
+              "word": "Confirmed",
+              "bengaliMeaning": "বদ্ধমূল",
+              "englishNote": "",
+              "synonymsFromBook": ["Inveterate"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Callow",
+              "bengaliMeaning": "অপরিণত; অনভিজ্ঞ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Zoology – প্রাণীবিদ্যা । Botany – উদ্ভিদবিদ্যা ।",
+          "entries": [
+            {
+              "word": "Zoology",
+              "bengaliMeaning": "প্রাণীবিদ্যা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Botany",
+              "bengaliMeaning": "উদ্ভিদবিদ্যা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Saw – করাত । Scissors – কাঁচি ।",
+          "entries": [
+            {
+              "word": "Saw",
+              "bengaliMeaning": "করাত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Scissors",
+              "bengaliMeaning": "কাঁচি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Lurk – ওত পাতা । Abscond – পলায়ন ।",
+          "entries": [
+            {
+              "word": "Lurk",
+              "bengaliMeaning": "ওত পাতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Abscond",
+              "bengaliMeaning": "পলায়ন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Needle – সুঁই । Knit – বোনা । Loom – সুতা । Weave – বোনা ।",
+          "entries": [
+            {
+              "word": "Needle",
+              "bengaliMeaning": "সুঁই",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Knit",
+              "bengaliMeaning": "বোনা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Loom",
+              "bengaliMeaning": "সুতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Weave",
+              "bengaliMeaning": "বোনা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Cast aspersion on – নিন্দা করা । Tout – প্রশংসা, দালালি করা । Aspersion – অযৌক্তিক মন্তব্য, তিরস্কার করা ।",
+          "entries": [
+            {
+              "word": "Cast aspersion on",
+              "bengaliMeaning": "নিন্দা করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            },
+            {
+              "word": "Tout",
+              "bengaliMeaning": "প্রশংসা, দালালি করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Aspersion",
+              "bengaliMeaning": "অযৌক্তিক মন্তব্য, তিরস্কার করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 11,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Quota = নির্দিষ্ট = Limited number.",
+          "entries": [
+            {
+              "word": "Quota",
+              "bengaliMeaning": "নির্দিষ্ট",
+              "englishNote": "Limited number",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 12,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Turbulence – অশান্ত । Tranquility – শান্ত । Immunity – টীকা, প্রতিরোধক । Meditation – ধ্যান ।",
+          "entries": [
+            {
+              "word": "Turbulence",
+              "bengaliMeaning": "অশান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Tranquility",
+              "bengaliMeaning": "শান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Immunity",
+              "bengaliMeaning": "টীকা, প্রতিরোধক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Meditation",
+              "bengaliMeaning": "ধ্যান",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 13,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Opportunist – সুবিধাবাদী । Man of principle – নীতিবান । Fatalist – ভাগ্যবাদী । Fledgling – নবীন ।",
+          "entries": [
+            {
+              "word": "Opportunist",
+              "bengaliMeaning": "সুবিধাবাদী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Man of principle",
+              "bengaliMeaning": "নীতিবান",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            },
+            {
+              "word": "Fatalist",
+              "bengaliMeaning": "ভাগ্যবাদী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Fledgling",
+              "bengaliMeaning": "নবীন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 14,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Ambiguous – দুই ধরনের অর্থ প্রকাশক, অস্পষ্ট । Lucid – সুস্পষ্ট । Obfuscate – ধাঁধার সৃষ্টি, Confuse করা ।",
+          "entries": [
+            {
+              "word": "Ambiguous",
+              "bengaliMeaning": "দুই ধরনের অর্থ প্রকাশক, অস্পষ্ট",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Lucid",
+              "bengaliMeaning": "সুস্পষ্ট",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Obfuscate",
+              "bengaliMeaning": "ধাঁধার সৃষ্টি, Confuse করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 15,
+          "pdfPage": 8,
+          "bookPage": "i-13",
+          "rawText": "Persistence – অধ্যবসায় । Intemperance – মাতলামী । Inconsistancy – অসঙ্গতি ।",
+          "entries": [
+            {
+              "word": "Persistence",
+              "bengaliMeaning": "অধ্যবসায়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Intemperance",
+              "bengaliMeaning": "মাতলামী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Inconsistancy",
+              "bengaliMeaning": "অসঙ্গতি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.48",
+      "originalHeading": "United Commercial Bank Ltd. (MTO) – 2011",
+      "normalizedExamName": "United Commercial Bank Ltd. (UCB) - Management Trainee Officer (MTO) (2011)",
+      "organization": "United Commercial Bank Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "pdfPages": [9],
+      "bookPages": ["i-14"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Eloquent = সুন্দর করে কথা বলা, সুবক্তা । Inarticulate = অস্পষ্টভাবে কথা বলা ।",
+          "entries": [
+            {
+              "word": "Eloquent",
+              "bengaliMeaning": "সুন্দর করে কথা বলা, সুবক্তা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Inarticulate",
+              "bengaliMeaning": "অস্পষ্টভাবে কথা বলা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Resilient = আগের অবস্থায় ফিরে আসার ক্ষমতা, স্থিতিস্থাপক । Inflexible = অনমনীয়, সুদৃঢ়, অটল ।",
+          "entries": [
+            {
+              "word": "Resilient",
+              "bengaliMeaning": "আগের অবস্থায় ফিরে আসার ক্ষমতা, স্থিতিস্থাপক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Inflexible",
+              "bengaliMeaning": "অনমনীয়, সুদৃঢ়, অটল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Euphoria – অত্যন্ত আনন্দিত হওয়া । Gloom – বিষাদময় ।",
+          "entries": [
+            {
+              "word": "Euphoria",
+              "bengaliMeaning": "অত্যন্ত আনন্দিত হওয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Gloom",
+              "bengaliMeaning": "বিষাদময়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Empathy – অন্যের আবেগ অনুভূতির সাথে একাত্ম হওয়ার ক্ষমতা ।",
+          "entries": [
+            {
+              "word": "Empathy",
+              "bengaliMeaning": "অন্যের আবেগ অনুভূতির সাথে একাত্ম হওয়ার ক্ষমতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Indigent – অভাবী, গরীব । Affluent – অত্যন্ত ধনী ।",
+          "entries": [
+            {
+              "word": "Indigent",
+              "bengaliMeaning": "অভাবী, গরীব",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Affluent",
+              "bengaliMeaning": "অত্যন্ত ধনী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.49",
+      "originalHeading": "Islami Bank Bangladesh Ltd. AO (G-3) – 2011",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. (IBBL) - Assistant Officer (G-3) (2011)",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "AO (G-3)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "pdfPages": [9],
+      "bookPages": ["i-14"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Alchemy – প্রাচীন Science. Nostrum – রোগ Remedy'র প্রাচীন নিয়ম ।",
+          "entries": [
+            {
+              "word": "Alchemy",
+              "bengaliMeaning": "প্রাচীন Science",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Nostrum",
+              "bengaliMeaning": "রোগ Remedy'র প্রাচীন নিয়ম",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Census – Population এর গণনা । Inventory – Merchandise এর গণনা ।",
+          "entries": [
+            {
+              "word": "Census",
+              "bengaliMeaning": "Population এর গণনা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Inventory",
+              "bengaliMeaning": "Merchandise এর গণনা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Persistence – অধ্যবসায় । Inconsistency – অসঙ্গতি ।",
+          "entries": [
+            {
+              "word": "Persistence",
+              "bengaliMeaning": "অধ্যবসায়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Inconsistency",
+              "bengaliMeaning": "অসঙ্গতি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Skepticism – সন্দেহবাদিতা । Conviction – দৃঢ় বিশ্বাস ।",
+          "entries": [
+            {
+              "word": "Skepticism",
+              "bengaliMeaning": "সন্দেহবাদিতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Conviction",
+              "bengaliMeaning": "দৃঢ় বিশ্বাস",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Apposite = Very appropriate – সঠিক, যথার্থ । Hostile – শত্রুতাপূর্ণ ।",
+          "entries": [
+            {
+              "word": "Apposite",
+              "bengaliMeaning": "সঠিক, যথার্থ",
+              "englishNote": "Very appropriate",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Hostile",
+              "bengaliMeaning": "শত্রুতাপূর্ণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Obsequious – মাত্রাতিরিক্ত শ্রদ্ধা প্রদর্শনকারী; দাস । Subservient – দাসভাবাপন্ন ।",
+          "entries": [
+            {
+              "word": "Obsequious",
+              "bengaliMeaning": "মাত্রাতিরিক্ত শ্রদ্ধা প্রদর্শনকারী; দাস",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Subservient",
+              "bengaliMeaning": "দাসভাবাপন্ন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "By and Large – মোট কথা; সামগ্রিকভাবে, Mostly.",
+          "entries": [
+            {
+              "word": "By and Large",
+              "bengaliMeaning": "মোট কথা; সামগ্রিকভাবে",
+              "englishNote": "",
+              "synonymsFromBook": ["Mostly"],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "White elephant – হাতি পোষা মানে অনেক দাম দিয়ে এমন জিনিস রাখা যা থেকে উপকার হয় না; অলাভজনক বিনিয়োগ ।",
+          "entries": [
+            {
+              "word": "White elephant",
+              "bengaliMeaning": "হাতি পোষা মানে অনেক দাম দিয়ে এমন জিনিস রাখা যা থেকে উপকার হয় না; অলাভজনক বিনিয়োগ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Heart and soul – মন থেকে চেষ্টা করা ।",
+          "entries": [
+            {
+              "word": "Heart and soul",
+              "bengaliMeaning": "মন থেকে চেষ্টা করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.50",
+      "originalHeading": "Bangladesh Bank. Officer (Cash) – 2011",
+      "normalizedExamName": "Bangladesh Bank - Officer (Cash) (2011)",
+      "organization": "Bangladesh Bank",
+      "position": "Officer (Cash)",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "pdfPages": [9],
+      "bookPages": ["i-14"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Glow – খুশিতে ঝলমল করা । Empty, Vacant – খালি ।",
+          "entries": [
+            {
+              "word": "Glow",
+              "bengaliMeaning": "খুশিতে ঝলমল করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Empty",
+              "bengaliMeaning": "খালি",
+              "englishNote": "",
+              "synonymsFromBook": ["Vacant"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Epic – মহাকাব্য (n).",
+          "entries": [
+            {
+              "word": "Epic",
+              "bengaliMeaning": "মহাকাব্য",
+              "englishNote": "(n)",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Serene – শান্ত ।",
+          "entries": [
+            {
+              "word": "Serene",
+              "bengaliMeaning": "শান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Melancholy – দুঃখ । Depressed – হতাশ ।",
+          "entries": [
+            {
+              "word": "Melancholy",
+              "bengaliMeaning": "দুঃখ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Depressed",
+              "bengaliMeaning": "হতাশ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Skepticism – সন্দেহবাদিতা । Plausibility – বিশ্বাসযোগ্যতা; সম্ভবপরতা ।",
+          "entries": [
+            {
+              "word": "Skepticism",
+              "bengaliMeaning": "সন্দেহবাদিতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Plausibility",
+              "bengaliMeaning": "বিশ্বাসযোগ্যতা; সম্ভবপরতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.51",
+      "originalHeading": "Uttara Bank Ltd. AO (Cash) – 2011",
+      "normalizedExamName": "Uttara Bank Ltd. - Assistant Officer (Cash) (2011)",
+      "organization": "Uttara Bank Ltd.",
+      "position": "AO (Cash)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "editorialNote": "Printed book contains 10 bullets under this section on p. i-14.",
+      "pdfPages": [9],
+      "bookPages": ["i-14"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Abstain – বিরত থাকা । With hold – স্থগিত রাখা, আটকে রাখা ।",
+          "entries": [
+            {
+              "word": "Abstain",
+              "bengaliMeaning": "বিরত থাকা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "With hold",
+              "bengaliMeaning": "স্থগিত রাখা, আটকে রাখা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Sublime – অত্যন্ত সৌন্দর্যমণ্ডিত । Majestic – রাজকীয়, মহিমান্বিত ।",
+          "entries": [
+            {
+              "word": "Sublime",
+              "bengaliMeaning": "অত্যন্ত সৌন্দর্যমণ্ডিত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Majestic",
+              "bengaliMeaning": "রাজকীয়, মহিমান্বিত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Zealot – অন্ধ সমর্থক । Supporter – কোন কিছুতে অতিরিক্ত সমর্থন করা, অতি গোঁড়া লোক ।",
+          "entries": [
+            {
+              "word": "Zealot",
+              "bengaliMeaning": "অন্ধ সমর্থক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Supporter",
+              "bengaliMeaning": "কোন কিছুতে অতিরিক্ত সমর্থন করা, অতি গোঁড়া লোক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Rigorous = Hard – কঠোর ।",
+          "entries": [
+            {
+              "word": "Rigorous",
+              "bengaliMeaning": "কঠোর",
+              "englishNote": "",
+              "synonymsFromBook": ["Hard"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Solicit – করজোড়ে / কাতরভাবে চাওয়া, অনুরোধ করা । Seek – খোঁজা ।",
+          "entries": [
+            {
+              "word": "Solicit",
+              "bengaliMeaning": "করজোড়ে / কাতরভাবে চাওয়া, অনুরোধ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Seek",
+              "bengaliMeaning": "খোঁজা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Volatile – পরিবর্তনশীল; চঞ্চল । Steady – অপরিবর্তনশীল ।",
+          "entries": [
+            {
+              "word": "Volatile",
+              "bengaliMeaning": "পরিবর্তনশীল; চঞ্চল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Steady",
+              "bengaliMeaning": "অপরিবর্তনশীল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Whimsical – খামখেয়ালীপূর্ণ । Grave – গুরুতর; গম্ভীর । Thought-provoking – চিন্তার উদ্রেককারী ।",
+          "entries": [
+            {
+              "word": "Whimsical",
+              "bengaliMeaning": "খামখেয়ালীপূর্ণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Grave",
+              "bengaliMeaning": "গুরুতর; গম্ভীর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Thought-provoking",
+              "bengaliMeaning": "চিন্তার উদ্রেককারী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Onerous – কষ্টকর । Plain – সহজ ।",
+          "entries": [
+            {
+              "word": "Onerous",
+              "bengaliMeaning": "কষ্টকর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Plain",
+              "bengaliMeaning": "সহজ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Comic – হাস্যকর / খুশির । Tragic – দুঃখের; করুণরসাত্মক; বিয়োগান্ত ।",
+          "entries": [
+            {
+              "word": "Comic",
+              "bengaliMeaning": "হাস্যকর / খুশির",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Tragic",
+              "bengaliMeaning": "দুঃখের; করুণরসাত্মক; বিয়োগান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "pdfPage": 9,
+          "bookPage": "i-14",
+          "rawText": "Nimble – চটপটে ।",
+          "entries": [
+            {
+              "word": "Nimble",
+              "bengaliMeaning": "চটপটে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.52",
+      "originalHeading": "Islami Bank Bangladesh Ltd. (PO) – 2011",
+      "normalizedExamName": "Islami Bank Bangladesh Ltd. (IBBL) - Probationary Officer (PO) (2011) [Set 2]",
+      "organization": "Islami Bank Bangladesh Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2011,
+      "bankType": "private_bank",
+      "editorialNote": "Bullet 6 prints 'Inconsistancy' (misprint for 'Inconsistency').",
+      "pdfPages": [9],
+      "bookPages": ["i-15"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Tout – প্রশংসা, দালালি করা । Cast aspersion on – নিন্দাকরা ।",
+          "entries": [
+            {
+              "word": "Tout",
+              "bengaliMeaning": "প্রশংসা, দালালি করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Cast aspersion on",
+              "bengaliMeaning": "নিন্দাকরা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Quota – নির্দিষ্ট = Limited number.",
+          "entries": [
+            {
+              "word": "Quota",
+              "bengaliMeaning": "নির্দিষ্ট",
+              "englishNote": "Limited number",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Turbulence – অশান্ত । Tranquility – শান্ত ।",
+          "entries": [
+            {
+              "word": "Turbulence",
+              "bengaliMeaning": "অশান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Tranquility",
+              "bengaliMeaning": "শান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Opportunist – সুবিধাবাদী । Man of principle – নীতিবান ।",
+          "entries": [
+            {
+              "word": "Opportunist",
+              "bengaliMeaning": "সুবিধাবাদী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Man of principle",
+              "bengaliMeaning": "নীতিবান",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Ambiguous – দুই ধরনের অর্থ প্রকাশক, অস্পষ্ট । Lucid – সুস্পষ্ট ।",
+          "entries": [
+            {
+              "word": "Ambiguous",
+              "bengaliMeaning": "দুই ধরনের অর্থ প্রকাশক, অস্পষ্ট",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Lucid",
+              "bengaliMeaning": "সুস্পষ্ট",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Persistence – অধ্যবসায় । Inconsistancy – সামঞ্জস্যহীনতা ।",
+          "entries": [
+            {
+              "word": "Persistence",
+              "bengaliMeaning": "অধ্যবসায়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Inconsistancy",
+              "bengaliMeaning": "সামঞ্জস্যহীনতা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.53",
+      "originalHeading": "Bangladesh Band (AD) – 2011",
+      "normalizedExamName": "Bangladesh Bank - Assistant Director (AD) (2011)",
+      "organization": "Bangladesh Bank",
+      "position": "Assistant Director (AD)",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "editorialNote": "Original heading prints 'Bangladesh Band' (misprint for 'Bangladesh Bank').",
+      "pdfPages": [9],
+      "bookPages": ["i-15"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Genesis = Beginning – শুরু ।",
+          "entries": [
+            {
+              "word": "Genesis",
+              "bengaliMeaning": "শুরু",
+              "englishNote": "",
+              "synonymsFromBook": ["Beginning"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Resist – প্রতিরোধ করা । Defend – প্রতিরোধ করা ।",
+          "entries": [
+            {
+              "word": "Resist",
+              "bengaliMeaning": "প্রতিরোধ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Defend",
+              "bengaliMeaning": "প্রতিরোধ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Refinery – পরিশোধনাগার । Mine – খনি ।",
+          "entries": [
+            {
+              "word": "Refinery",
+              "bengaliMeaning": "পরিশোধনাগার",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Mine",
+              "bengaliMeaning": "খনি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Gargantuan – খুব বড় । Tiny in Size – খুব ছোট ।",
+          "entries": [
+            {
+              "word": "Gargantuan",
+              "bengaliMeaning": "খুব বড়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Tiny in Size",
+              "bengaliMeaning": "খুব ছোট",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Vacillate – দ্বিধা করা । Determine – দৃঢ় সিদ্ধান্ত নেয়া; দৃঢ়সংকল্প করা ।",
+          "entries": [
+            {
+              "word": "Vacillate",
+              "bengaliMeaning": "দ্বিধা করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Determine",
+              "bengaliMeaning": "দৃঢ় সিদ্ধান্ত নেয়া; দৃঢ়সংকল্প করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Estimate of the value – কোন কিছুর মূল্য পরিমাপ করা । Appraisal – কোন কিছুর মূল্য পরিমাপ করা ।",
+          "entries": [
+            {
+              "word": "Estimate of the value",
+              "bengaliMeaning": "কোন কিছুর মূল্য পরিমাপ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            },
+            {
+              "word": "Appraisal",
+              "bengaliMeaning": "কোন কিছুর মূল্য পরিমাপ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.54",
+      "originalHeading": "Agrani Bank Ltd. (SO) – 2011",
+      "normalizedExamName": "Agrani Bank Ltd. - Senior Officer (SO) (2011)",
+      "organization": "Agrani Bank Ltd.",
+      "position": "Senior Officer (SO)",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "editorialNote": "Bullet 5 prints 'Apple of discard' (misprint for 'Apple of discord').",
+      "pdfPages": [9],
+      "bookPages": ["i-15"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Abate – কমানো, প্রশমিত করা । Soothe – প্রশমিত করা ।",
+          "entries": [
+            {
+              "word": "Abate",
+              "bengaliMeaning": "কমানো, প্রশমিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Soothe",
+              "bengaliMeaning": "প্রশমিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Frown – ভ্রুকুটি/তিরস্কার করা । Appreciate – প্রশংসা করা, মূল্য বৃদ্ধি করা ।",
+          "entries": [
+            {
+              "word": "Frown",
+              "bengaliMeaning": "ভ্রুকুটি/তিরস্কার করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Appreciate",
+              "bengaliMeaning": "প্রশংসা করা, মূল্য বৃদ্ধি করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Head and Ears – Complete = পুরোপুরি ।",
+          "entries": [
+            {
+              "word": "Head and Ears",
+              "bengaliMeaning": "পুরোপুরি",
+              "englishNote": "",
+              "synonymsFromBook": ["Complete"],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Eat into vitals – Interrupt = কোন কিছুর মাঝখানে বাধাগ্রস্থ করা; বিরক্ত করা; বিপাকে ফেলা ।",
+          "entries": [
+            {
+              "word": "Eat into vitals",
+              "bengaliMeaning": "কোন কিছুর মাঝখানে বাধাগ্রস্থ করা; বিরক্ত করা; বিপাকে ফেলা",
+              "englishNote": "",
+              "synonymsFromBook": ["Interrupt"],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Apple of discard – বিরোধের বস্তু / কারণ ।",
+          "entries": [
+            {
+              "word": "Apple of discard",
+              "bengaliMeaning": "বিরোধের বস্তু / কারণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Rank and file – সাধারণ স্তরের জনগণ ।",
+          "entries": [
+            {
+              "word": "Rank and file",
+              "bengaliMeaning": "সাধারণ স্তরের জনগণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.55",
+      "originalHeading": "Agrani Bank Ltd. (Officer) – 2011",
+      "normalizedExamName": "Agrani Bank Ltd. - Officer (2011)",
+      "organization": "Agrani Bank Ltd.",
+      "position": "Officer",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "pdfPages": [9],
+      "bookPages": ["i-15"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Odds and ends – ছোটখাট জিনিস ।",
+          "entries": [
+            {
+              "word": "Odds and ends",
+              "bengaliMeaning": "ছোটখাট জিনিস",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Dead and buried = To be ended completely = Complete stop – পুরোপুরি থেমে যাওয়া । Exhausted – নিঃশেষ হওয়া ।",
+          "entries": [
+            {
+              "word": "Dead and buried",
+              "bengaliMeaning": "পুরোপুরি থেমে যাওয়া",
+              "englishNote": "To be ended completely",
+              "synonymsFromBook": ["Complete stop"],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            },
+            {
+              "word": "Exhausted",
+              "bengaliMeaning": "নিঃশেষ হওয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "At bottom – প্রকৃতপক্ষে ।",
+          "entries": [
+            {
+              "word": "At bottom",
+              "bengaliMeaning": "প্রকৃতপক্ষে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Cut and dried – রুক্ষ ।",
+          "entries": [
+            {
+              "word": "Cut and dried",
+              "bengaliMeaning": "রুক্ষ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Above board = Frank – খোলাখুলি, অকপট ।",
+          "entries": [
+            {
+              "word": "Above board",
+              "bengaliMeaning": "খোলাখুলি, অকপট",
+              "englishNote": "",
+              "synonymsFromBook": ["Frank"],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.56",
+      "originalHeading": "Janata Bank Ltd. (AEO) – 2011",
+      "normalizedExamName": "Janata Bank Ltd. - Assistant Executive Officer (AEO) (2011)",
+      "organization": "Janata Bank Ltd.",
+      "position": "Assistant Executive Officer (AEO)",
+      "year": 2011,
+      "bankType": "govt_bank",
+      "pdfPages": [9, 10],
+      "bookPages": ["i-15", "i-16"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Diligent = Industrious – কঠোর পরিশ্রমী ।",
+          "entries": [
+            {
+              "word": "Diligent",
+              "bengaliMeaning": "কঠোর পরিশ্রমী",
+              "englishNote": "",
+              "synonymsFromBook": ["Industrious"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Inflated = Exorbitant – অত্যাধিক, অতিরঞ্জিত করা ।",
+          "entries": [
+            {
+              "word": "Inflated",
+              "bengaliMeaning": "অত্যাধিক, অতিরঞ্জিত করা",
+              "englishNote": "",
+              "synonymsFromBook": ["Exorbitant"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Ingenuous – অকপট, সরলচিত্ত ।",
+          "entries": [
+            {
+              "word": "Ingenuous",
+              "bengaliMeaning": "অকপট, সরলচিত্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 9,
+          "bookPage": "i-15",
+          "rawText": "Enhance = Improve – বৃদ্ধি করা, উন্নতি করা ।",
+          "entries": [
+            {
+              "word": "Enhance",
+              "bengaliMeaning": "বৃদ্ধি করা, উন্নতি করা",
+              "englishNote": "",
+              "synonymsFromBook": ["Improve"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Hypothetical = Assumed – অনুমান করা ।",
+          "entries": [
+            {
+              "word": "Hypothetical",
+              "bengaliMeaning": "অনুমান করা",
+              "englishNote": "",
+              "synonymsFromBook": ["Assumed"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Debacle – মহাবিপর্যয় ।",
+          "entries": [
+            {
+              "word": "Debacle",
+              "bengaliMeaning": "মহাবিপর্যয়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Bona-fide – খাঁটি । Spurious – জাল, ভেজাল ।",
+          "entries": [
+            {
+              "word": "Bona-fide",
+              "bengaliMeaning": "খাঁটি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Spurious",
+              "bengaliMeaning": "জাল, ভেজাল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Untenable – আক্রমণ অথবা সমালোচনা হতে রক্ষাযোগ্য নয় এমন ।",
+          "entries": [
+            {
+              "word": "Untenable",
+              "bengaliMeaning": "আক্রমণ অথবা সমালোচনা হতে রক্ষাযোগ্য নয় এমন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Expedite – অগ্রগতিতে সহায়তা করা, ত্বরান্বিত করা । Impede – বাধা দেয়া/ ব্যাহত করা ।",
+          "entries": [
+            {
+              "word": "Expedite",
+              "bengaliMeaning": "অগ্রগতিতে সহায়তা করা, ত্বরান্বিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Impede",
+              "bengaliMeaning": "বাধা দেয়া/ ব্যাহত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Lethargic – অলস, নিস্তেজ । Indifferent – উদাসীন ।",
+          "entries": [
+            {
+              "word": "Lethargic",
+              "bengaliMeaning": "অলস, নিস্তেজ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Indifferent",
+              "bengaliMeaning": "উদাসীন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 11,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Racquet দিয়ে Tennis খেলা হয় । আর Bat দিয়ে Cricket খেলা হয় ।",
+          "entries": [
+            {
+              "word": "Racquet : Tennis",
+              "bengaliMeaning": "Racquet দিয়ে Tennis খেলা হয়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            },
+            {
+              "word": "Bat : Cricket",
+              "bengaliMeaning": "Bat দিয়ে Cricket খেলা হয়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 12,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Square এর 3 Dimensional রূপ Cube. আর, Circle এর 3 Dimensional রূপ Sphere.",
+          "entries": [
+            {
+              "word": "Square : Cube",
+              "bengaliMeaning": "Square এর 3 Dimensional রূপ Cube",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            },
+            {
+              "word": "Circle : Sphere",
+              "bengaliMeaning": "Circle এর 3 Dimensional রূপ Sphere",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 13,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Clothes রাখা হয় Luggage এ আর Documents রাখা হয় Briefcase এ ।",
+          "entries": [
+            {
+              "word": "Clothes : Luggage",
+              "bengaliMeaning": "Clothes রাখা হয় Luggage এ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            },
+            {
+              "word": "Documents : Briefcase",
+              "bengaliMeaning": "Documents রাখা হয় Briefcase এ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 14,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Government এর আয়ের উৎস Tax আর Company এর আয়ের উৎস Profit.",
+          "entries": [
+            {
+              "word": "Government : Tax",
+              "bengaliMeaning": "Government এর আয়ের উৎস Tax",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            },
+            {
+              "word": "Company : Profit",
+              "bengaliMeaning": "Company এর আয়ের উৎস Profit",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 15,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Temperature এর একক Degree এবং weight এর একক Ounce.",
+          "entries": [
+            {
+              "word": "Temperature : Degree",
+              "bengaliMeaning": "Temperature এর একক Degree",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            },
+            {
+              "word": "weight : Ounce",
+              "bengaliMeaning": "weight এর একক Ounce",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.57",
+      "originalHeading": "Premier Bank Ltd. (MTO) – 2012",
+      "normalizedExamName": "Premier Bank Ltd. - Management Trainee Officer (MTO) (2012)",
+      "organization": "Premier Bank Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2012,
+      "bankType": "private_bank",
+      "editorialNote": "Printed book contains 15 bullets under this section on p. i-16.",
+      "pdfPages": [10],
+      "bookPages": ["i-16"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Accomplice = A person who helps you break the law – খারাপ কাজে সাহায্যকারী ।",
+          "entries": [
+            {
+              "word": "Accomplice",
+              "bengaliMeaning": "খারাপ কাজে সাহায্যকারী",
+              "englishNote": "A person who helps you break the law",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Terrorist হচ্ছে সেই যে Fear বা ত্রাসকে তার Weapon of power বা ক্ষমতার অস্ত্র হিসেবে ব্যবহার করে ।",
+          "entries": [
+            {
+              "word": "Terrorist",
+              "bengaliMeaning": "হচ্ছে সেই যে Fear বা ত্রাসকে তার Weapon of power বা ক্ষমতার অস্ত্র হিসেবে ব্যবহার করে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Amateur = One who plays a game for pleasure and not professionally – অপেশাদার; আনাড়ি ।",
+          "entries": [
+            {
+              "word": "Amateur",
+              "bengaliMeaning": "অপেশাদার; আনাড়ি",
+              "englishNote": "One who plays a game for pleasure and not professionally",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Geriatrics = Branch of medical science deals with problems of the old = বার্ধক্য সংক্রান্ত বিদ্যা ।",
+          "entries": [
+            {
+              "word": "Geriatrics",
+              "bengaliMeaning": "বার্ধক্য সংক্রান্ত বিদ্যা",
+              "englishNote": "Branch of medical science deals with problems of the old",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Agreement = Explicit undertaking to do something – লিখিত চুক্তি ।",
+          "entries": [
+            {
+              "word": "Agreement",
+              "bengaliMeaning": "লিখিত চুক্তি",
+              "englishNote": "Explicit undertaking to do something",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Magnanimous – দাতা; দানশীল । Eager – আগ্রহী ।",
+          "entries": [
+            {
+              "word": "Magnanimous",
+              "bengaliMeaning": "দাতা; দানশীল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Eager",
+              "bengaliMeaning": "আগ্রহী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Sufficient – পর্যাপ্ত ।",
+          "entries": [
+            {
+              "word": "Sufficient",
+              "bengaliMeaning": "পর্যাপ্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Prefer – পছন্দ করা । Afford – চালাতে সক্ষম ।",
+          "entries": [
+            {
+              "word": "Prefer",
+              "bengaliMeaning": "পছন্দ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Afford",
+              "bengaliMeaning": "চালাতে সক্ষম",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Forgive – ক্ষমা করা । Apologize – মাফ করা ।",
+          "entries": [
+            {
+              "word": "Forgive",
+              "bengaliMeaning": "ক্ষমা করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Apologize",
+              "bengaliMeaning": "মাফ করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Threatened – হুমকি; ধমক দেয়া । Turn down – বাতিল করা; প্রত্যাখ্যান করা",
+          "entries": [
+            {
+              "word": "Threatened",
+              "bengaliMeaning": "হুমকি; ধমক দেয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Turn down",
+              "bengaliMeaning": "বাতিল করা; প্রত্যাখ্যান করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 11,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Symphony হলো Composer এর সৃষ্টিকর্ম আর Novel হলো Author এর সৃষ্টিকর্ম ।",
+          "entries": [
+            {
+              "word": "Symphony : Composer",
+              "bengaliMeaning": "Symphony হলো Composer এর সৃষ্টিকর্ম",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            },
+            {
+              "word": "Novel : Author",
+              "bengaliMeaning": "Novel হলো Author এর সৃষ্টিকর্ম",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 12,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Segment – অংশ । Arc – বৃত্তচাপ ।",
+          "entries": [
+            {
+              "word": "Segment",
+              "bengaliMeaning": "অংশ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Arc",
+              "bengaliMeaning": "বৃত্তচাপ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 13,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Facade – দালানের সামনের অংশ । Veneer – মুখোশ । Neck – বোতলের মুখ ।",
+          "entries": [
+            {
+              "word": "Facade",
+              "bengaliMeaning": "দালানের সামনের অংশ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Veneer",
+              "bengaliMeaning": "মুখোশ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Neck",
+              "bengaliMeaning": "বোতলের মুখ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 14,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Recording করার পর Listen করতে হবে । আর Photograph করার পর View করতে হবে ।",
+          "entries": [
+            {
+              "word": "Recording : Listen",
+              "bengaliMeaning": "Recording করার পর Listen করতে হবে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            },
+            {
+              "word": "Photograph : View",
+              "bengaliMeaning": "Photograph করার পর View করতে হবে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "analogy"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 15,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Frisky = Playful – হাসি খুশি ।",
+          "entries": [
+            {
+              "word": "Frisky",
+              "bengaliMeaning": "হাসি খুশি",
+              "englishNote": "",
+              "synonymsFromBook": ["Playful"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.58",
+      "originalHeading": "Southeast Bank Ltd. (PO) – 2012",
+      "normalizedExamName": "Southeast Bank Ltd. - Probationary Officer (PO) (2012)",
+      "organization": "Southeast Bank Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2012,
+      "bankType": "private_bank",
+      "pdfPages": [10],
+      "bookPages": ["i-16"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Offered – উপস্থাপন করা । Presented – পেশ /উপস্থাপন করা ।",
+          "entries": [
+            {
+              "word": "Offered",
+              "bengaliMeaning": "উপস্থাপন করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Presented",
+              "bengaliMeaning": "পেশ /উপস্থাপন করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "In the nick of time এই Phrase টির অর্থ হলো সম্ভাব্য শেষ মুহূর্তে ।",
+          "entries": [
+            {
+              "word": "In the nick of time",
+              "bengaliMeaning": "সম্ভাব্য শেষ মুহূর্তে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Road block = Obstacle – বাধা ।",
+          "entries": [
+            {
+              "word": "Road block",
+              "bengaliMeaning": "বাধা",
+              "englishNote": "",
+              "synonymsFromBook": ["Obstacle"],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.59",
+      "originalHeading": "Standard Bank Ltd. (PO) – 2012",
+      "normalizedExamName": "Standard Bank Ltd. - Probationary Officer (PO) (2012)",
+      "organization": "Standard Bank Ltd.",
+      "position": "Probationary Officer (PO)",
+      "year": 2012,
+      "bankType": "private_bank",
+      "pdfPages": [10],
+      "bookPages": ["i-16", "i-17"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "By and large মানে মোটামুটিভাবে, প্রধানত আর এর কাছাকাছি অর্থ Mostly প্রধানত; বেশিরভাগ; সাধারণত ।",
+          "entries": [
+            {
+              "word": "By and large",
+              "bengaliMeaning": "মোটামুটিভাবে, প্রধানত; বেশিরভাগ; সাধারণত",
+              "englishNote": "",
+              "synonymsFromBook": ["Mostly"],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "In black and white = লিখিতভাবে = In writing.",
+          "entries": [
+            {
+              "word": "In black and white",
+              "bengaliMeaning": "লিখিতভাবে",
+              "englishNote": "In writing",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Take up – কোন বিশেষ কিছু শুরু করা ।",
+          "entries": [
+            {
+              "word": "Take up",
+              "bengaliMeaning": "কোন বিশেষ কিছু শুরু করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 10,
+          "bookPage": "i-16",
+          "rawText": "Assent to – কোন কিছুতে official বা formal অনুমোদন দেয়া; সম্মত হওয়া; সম্মতি দেয়া ।",
+          "entries": [
+            {
+              "word": "Assent to",
+              "bengaliMeaning": "কোন কিছুতে official বা formal অনুমোদন দেয়া; সম্মত হওয়া; সম্মতি দেয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Extrinsic – বাহ্যিক, বাহির হতে আসা; কোন কিছুর সাথে সম্পৃক্ত নয় এমন । Internal – অভ্যন্তরীণ ।",
+          "entries": [
+            {
+              "word": "Extrinsic",
+              "bengaliMeaning": "বাহ্যিক, বাহির হতে আসা; কোন কিছুর সাথে সম্পৃক্ত নয় এমন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Internal",
+              "bengaliMeaning": "অভ্যন্তরীণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Remote = Distant – দূরবর্তী ।",
+          "entries": [
+            {
+              "word": "Remote",
+              "bengaliMeaning": "দূরবর্তী",
+              "englishNote": "",
+              "synonymsFromBook": ["Distant"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.60",
+      "originalHeading": "Trust Bank Ltd. (AC) Officer – 2012",
+      "normalizedExamName": "Trust Bank Ltd. - (AC) Officer (2012)",
+      "organization": "Trust Bank Ltd.",
+      "position": "(AC) Officer",
+      "year": 2012,
+      "bankType": "private_bank",
+      "pdfPages": [10],
+      "bookPages": ["i-17"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Magnify – বর্ধিত করা । Reduce – কমানো ।",
+          "entries": [
+            {
+              "word": "Magnify",
+              "bengaliMeaning": "বর্ধিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Reduce",
+              "bengaliMeaning": "কমানো",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Deficit – ঘাটতি । Shortage – ঘাটতি ।",
+          "entries": [
+            {
+              "word": "Deficit",
+              "bengaliMeaning": "ঘাটতি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Shortage",
+              "bengaliMeaning": "ঘাটতি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Ensure – সুনিশ্চিত করা । Effect – ফলাফল নিশ্চিত করা ।",
+          "entries": [
+            {
+              "word": "Ensure",
+              "bengaliMeaning": "সুনিশ্চিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Effect",
+              "bengaliMeaning": "ফলাফল নিশ্চিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.61",
+      "originalHeading": "Trust Bank Ltd. Assistant Officer – 2012",
+      "normalizedExamName": "Trust Bank Ltd. - Assistant Officer (2012)",
+      "organization": "Trust Bank Ltd.",
+      "position": "Assistant Officer",
+      "year": 2012,
+      "bankType": "private_bank",
+      "pdfPages": [10],
+      "bookPages": ["i-17"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Demonstrates – প্রদর্শন করা । Straightforward – সরাসরি ।",
+          "entries": [
+            {
+              "word": "Demonstrates",
+              "bengaliMeaning": "প্রদর্শন করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Straightforward",
+              "bengaliMeaning": "সরাসরি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Lavish Scale – যা আছে তার থেকেও ব্যয়বহুল । Profusion – প্রচুর ।",
+          "entries": [
+            {
+              "word": "Lavish Scale",
+              "bengaliMeaning": "যা আছে তার থেকেও ব্যয়বহুল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            },
+            {
+              "word": "Profusion",
+              "bengaliMeaning": "প্রচুর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Harbor – নিরাপদ সমুদ্রের তীর । Dissuade – কোন কিছু না করতে উৎসাহিত করা ।",
+          "entries": [
+            {
+              "word": "Harbor",
+              "bengaliMeaning": "নিরাপদ সমুদ্রের তীর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Dissuade",
+              "bengaliMeaning": "কোন কিছু না করতে উৎসাহিত করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Malaise – অস্বস্তিকর অবস্থা । Portend – ভবিষ্যতে খারাপ কিছু হওয়ার আশঙ্কা ।",
+          "entries": [
+            {
+              "word": "Malaise",
+              "bengaliMeaning": "অস্বস্তিকর অবস্থা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Portend",
+              "bengaliMeaning": "ভবিষ্যতে খারাপ কিছু হওয়ার আশঙ্কা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Perennial – দীর্ঘস্থায়ী । Lax – উদাসীন ।",
+          "entries": [
+            {
+              "word": "Perennial",
+              "bengaliMeaning": "দীর্ঘস্থায়ী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Lax",
+              "bengaliMeaning": "উদাসীন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Sculptor – ভাস্কর = কাদামাটি ব্যবহার করে যিনি ভাস্কর্য তৈরী করেন ।",
+          "entries": [
+            {
+              "word": "Sculptor",
+              "bengaliMeaning": "ভাস্কর; কাদামাটি ব্যবহার করে যিনি ভাস্কর্য তৈরী করেন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Opaque – অস্বচ্ছ = যার মধ্য দিয়ে কিছুই দেখা যায় না ।",
+          "entries": [
+            {
+              "word": "Opaque",
+              "bengaliMeaning": "অস্বচ্ছ; যার মধ্য দিয়ে কিছুই দেখা যায় না",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 8,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Highbrow – (ব্যক্তি) শ্রেষ্ঠ বলে বিবেচিত রুচি ও স্পৃহার অধিকারী । Intellectual – বুদ্ধিজীবী ।",
+          "entries": [
+            {
+              "word": "Highbrow",
+              "bengaliMeaning": "(ব্যক্তি) শ্রেষ্ঠ বলে বিবেচিত রুচি ও স্পৃহার অধিকারী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Intellectual",
+              "bengaliMeaning": "বুদ্ধিজীবী",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 9,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Legislature – সরকার এর যে বিভাগ বা যারা আইন প্রণয়নের সাথে জড়িত ।",
+          "entries": [
+            {
+              "word": "Legislature",
+              "bengaliMeaning": "সরকার এর যে বিভাগ বা যারা আইন প্রণয়নের সাথে জড়িত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 10,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Wick – সলতে ।",
+          "entries": [
+            {
+              "word": "Wick",
+              "bengaliMeaning": "সলতে",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 11,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Recalcitrant = Stubborn = Obstinate = Intractable – নিয়ন্ত্রণ করা যায় না, অবাধ্য, একগুঁয়ে, জেদি ।",
+          "entries": [
+            {
+              "word": "Recalcitrant",
+              "bengaliMeaning": "নিয়ন্ত্রণ করা যায় না, অবাধ্য, একগুঁয়ে, জেদি",
+              "englishNote": "",
+              "synonymsFromBook": ["Stubborn", "Obstinate", "Intractable"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 12,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Hasten = Accelerate = Rush = Expedite – ত্বরান্বিত করা; তাড়াতাড়ি করা, গতি বৃদ্ধি করা, দ্রুততর হওয়া ।",
+          "entries": [
+            {
+              "word": "Hasten",
+              "bengaliMeaning": "ত্বরান্বিত করা; তাড়াতাড়ি করা, গতি বৃদ্ধি করা, দ্রুততর হওয়া",
+              "englishNote": "",
+              "synonymsFromBook": ["Accelerate", "Rush", "Expedite"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 13,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Verbose – শব্দবহুল ।",
+          "entries": [
+            {
+              "word": "Verbose",
+              "bengaliMeaning": "শব্দবহুল",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 14,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Corpulent – মোটা সোটা ।",
+          "entries": [
+            {
+              "word": "Corpulent",
+              "bengaliMeaning": "মোটা সোটা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 15,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Formalize – কোন কিছুকে অফিসিয়াল বানানো ।",
+          "entries": [
+            {
+              "word": "Formalize",
+              "bengaliMeaning": "কোন কিছুকে অফিসিয়াল বানানো",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.62",
+      "originalHeading": "Agrani Bank Ltd. Officer (Cash) – 2012",
+      "normalizedExamName": "Agrani Bank Ltd. - Officer (Cash) (2012)",
+      "organization": "Agrani Bank Ltd.",
+      "position": "Officer (Cash)",
+      "year": 2012,
+      "bankType": "govt_bank",
+      "editorialNote": "Bullet 6 prints 'Perplexe' (misprint for 'Perplex' / 'Perplexed').",
+      "pdfPages": [10],
+      "bookPages": ["i-17"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Make somebody do something – কাউকে কোন কিছু করতে বাধ্য করা ।",
+          "entries": [
+            {
+              "word": "Make somebody do something",
+              "bengaliMeaning": "কাউকে কোন কিছু করতে বাধ্য করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "phrase"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Comfort – আরাম । Discomfort – অস্বস্তি ।",
+          "entries": [
+            {
+              "word": "Comfort",
+              "bengaliMeaning": "আরাম",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Discomfort",
+              "bengaliMeaning": "অস্বস্তি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Unlimited – সীমিত নয় এমন । Few – স্বল্প সংখ্যক ।",
+          "entries": [
+            {
+              "word": "Unlimited",
+              "bengaliMeaning": "সীমিত নয় এমন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Few",
+              "bengaliMeaning": "স্বল্প সংখ্যক",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 4,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Famous – বিখ্যাত । Obscure – বিখ্যাত নয় ।",
+          "entries": [
+            {
+              "word": "Famous",
+              "bengaliMeaning": "বিখ্যাত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Obscure",
+              "bengaliMeaning": "বিখ্যাত নয়",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 5,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Urgency = Pressing – জরুরী ।",
+          "entries": [
+            {
+              "word": "Urgency",
+              "bengaliMeaning": "জরুরী",
+              "englishNote": "",
+              "synonymsFromBook": ["Pressing"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 6,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Perplexe – হতবুদ্ধি । Confused – বিভ্রান্ত ।",
+          "entries": [
+            {
+              "word": "Perplexe",
+              "bengaliMeaning": "হতবুদ্ধি",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Confused",
+              "bengaliMeaning": "বিভ্রান্ত",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 7,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Postulate – স্বতঃসিদ্ধ বলে ধরে নেয়া । Claim – দাবি করা ।",
+          "entries": [
+            {
+              "word": "Postulate",
+              "bengaliMeaning": "স্বতঃসিদ্ধ বলে ধরে নেয়া",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Claim",
+              "bengaliMeaning": "দাবি করা",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionNumber": "1.63",
+      "originalHeading": "Bangladesh Krishi Bank. Senior Officer – 2012",
+      "normalizedExamName": "Bangladesh Krishi Bank - Senior Officer (2012)",
+      "organization": "Bangladesh Krishi Bank",
+      "position": "Senior Officer",
+      "year": 2012,
+      "bankType": "govt_bank",
+      "pdfPages": [10],
+      "bookPages": ["i-17"],
+      "bullets": [
+        {
+          "bulletIndex": 1,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Naive – অতিরিক্ত সহজ সরল এবং বিশ্বাসপ্রবণ । Sophisticated – জটিল এবং বৈষয়িক জ্ঞানসম্পন্ন ।",
+          "entries": [
+            {
+              "word": "Naive",
+              "bengaliMeaning": "অতিরিক্ত সহজ সরল এবং বিশ্বাসপ্রবণ",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Sophisticated",
+              "bengaliMeaning": "জটিল এবং বৈষয়িক জ্ঞানসম্পন্ন",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 2,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Lenient = Kind – দয়া মায়া প্রবণ । Annoyed = Rude – বিরক্ত । Harsh – কঠোর ।",
+          "entries": [
+            {
+              "word": "Lenient",
+              "bengaliMeaning": "দয়া মায়া প্রবণ",
+              "englishNote": "",
+              "synonymsFromBook": ["Kind"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Annoyed",
+              "bengaliMeaning": "বিরক্ত",
+              "englishNote": "",
+              "synonymsFromBook": ["Rude"],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Harsh",
+              "bengaliMeaning": "কঠোর",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        },
+        {
+          "bulletIndex": 3,
+          "pdfPage": 10,
+          "bookPage": "i-17",
+          "rawText": "Clarity – সুস্পষ্ট । Confusion – অস্পষ্ট ।",
+          "entries": [
+            {
+              "word": "Clarity",
+              "bengaliMeaning": "সুস্পষ্ট",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            },
+            {
+              "word": "Confusion",
+              "bengaliMeaning": "অস্পষ্ট",
+              "englishNote": "",
+              "synonymsFromBook": [],
+              "antonymsFromBook": [],
+              "entryType": "word"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

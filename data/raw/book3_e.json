@@ -1,0 +1,2643 @@
+{
+  "batch": "book3_e",
+  "pdfPages": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50],
+  "trailingNote": "Q.1498 stem, options, and answer key ('ans. A') appear at the bottom of Book p. 281 (PDF p. 50R); its S: solution continues onto Book p. 282 (PDF p. 51L) in book3_f.",
+  "exams": [
+    {
+      "examIndex": "b3-e1",
+      "continuationOfExam": "Southeast Bank Ltd. Probationary Officer – 2016",
+      "originalHeading": "Southeast Bank Ltd. Probationary Officer – 2016 (cont.)",
+      "normalizedExamName": "Southeast Bank Ltd. Probationary Officer – 2016",
+      "organization": "Southeast Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bankType": "private_bank",
+      "pdfPages": [41],
+      "bookPages": ["262"],
+      "questions": [
+        {
+          "uniqueKey": "b3-q1401",
+          "originalNumber": "1401",
+          "pdfPage": 41,
+          "bookPage": "262",
+          "solutionPdfPage": 41,
+          "direction": "Synonym",
+          "questionText": "What is the Synonym for the word \"VIGOUR\"?",
+          "targetWord": "VIGOUR",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "Warmth" },
+            { "key": "b", "text": "Courage" },
+            { "key": "c", "text": "Boldness" },
+            { "key": "d", "text": "Strength" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Continues under the heading 'Southeast Bank Ltd. Probationary Officer – 2016' from Book p. 261 (PDF p. 40R).",
+          "solutionTable": [
+            { "word": "Vigour", "meaning": "শারীরিক বা মানসিক শক্তি; তেজ; বলিষ্ঠতা", "synonym": "" },
+            { "word": "Warmth", "meaning": "উষ্ণতা", "synonym": "" },
+            { "word": "Courage", "meaning": "সাহস; মনোবল", "synonym": "" },
+            { "word": "Boldness", "meaning": "সাহস", "synonym": "" },
+            { "word": "Strength", "meaning": "শক্তি; শক্তিমত্তা; তেজ", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1402",
+          "originalNumber": "1402",
+          "pdfPage": 41,
+          "bookPage": "262",
+          "solutionPdfPage": 41,
+          "direction": "Antonym",
+          "questionText": "The Antonym for 'ENORMOUS' is:",
+          "targetWord": "ENORMOUS",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "Soft" },
+            { "key": "b", "text": "Weak" },
+            { "key": "c", "text": "Tiny" },
+            { "key": "d", "text": "Average" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Enormous", "meaning": "প্রচুর; অসংখ্য", "synonym": "" },
+            { "word": "Enormously", "meaning": "প্রচুরভাবে", "synonym": "" },
+            { "word": "Enormousness", "meaning": "প্রাচুর্য", "synonym": "" },
+            { "word": "Tiny", "meaning": "ক্ষুদ্র", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1403",
+          "originalNumber": "1403",
+          "pdfPage": 41,
+          "bookPage": "262",
+          "solutionPdfPage": 41,
+          "direction": "Spelling",
+          "questionText": "Find the misspelt word:",
+          "targetWord": "Hiererchy",
+          "questionType": "spelling",
+          "options": [
+            { "key": "a", "text": "Accommodate" },
+            { "key": "b", "text": "Conscious" },
+            { "key": "c", "text": "Hiererchy" },
+            { "key": "d", "text": "Liaison" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Accommodate", "meaning": "থাকার জায়গা করে দেওয়া", "synonym": "" },
+            { "word": "Conscious", "meaning": "সচেতন; সজ্ঞান", "synonym": "" },
+            { "word": "Liaison", "meaning": "দুই পক্ষের সংযোগ বা যোগাযোগ", "synonym": "" },
+            { "word": "Hierarchy", "meaning": "নিম্ন থেকে উচ্চ পর্যায় পর্যন্ত ক্রমবিভক্ত সংগঠন", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1404",
+          "originalNumber": "1404",
+          "pdfPage": 41,
+          "bookPage": "262",
+          "solutionPdfPage": 41,
+          "direction": "",
+          "questionText": "PEN is to POET as NEEDLE is to",
+          "targetWord": "PEN : POET",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "THREAD" },
+            { "key": "b", "text": "BUTTON" },
+            { "key": "c", "text": "SEWING" },
+            { "key": "d", "text": "TAILOR" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Book S: explanation writes 'Tailor কাপড় কাটেন Needle (সুই) দিয়ে' (tailors sew with a needle rather than cut).",
+          "solutionTable": [
+            { "word": "Thread", "meaning": "সুতা", "synonym": "" },
+            { "word": "Button", "meaning": "বোতাম", "synonym": "" },
+            { "word": "Sewing", "meaning": "সেলাই", "synonym": "" },
+            { "word": "Tailor", "meaning": "দর্জি", "synonym": "" }
+          ],
+          "solutionExplanation": "Poet লেখেন Pen দিয়ে আর Tailor কাপড় কাটেন Needle (সুই) দিয়ে । তাই উত্তর হবে d)."
+        },
+        {
+          "uniqueKey": "b3-q1405",
+          "originalNumber": "1405",
+          "pdfPage": 41,
+          "bookPage": "262",
+          "solutionPdfPage": 41,
+          "direction": "Phrase",
+          "questionText": "The phrase 'Get the axe' means:",
+          "targetWord": "Get the axe",
+          "questionType": "idiom_phrase",
+          "options": [
+            { "key": "a", "text": "Buy an axe" },
+            { "key": "b", "text": "Attack someone" },
+            { "key": "c", "text": "cut off relationship" },
+            { "key": "d", "text": "lose the job" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Get the axe – চাকরী হতে বরখাস্ত হওয়া ।"
+        }
+      ]
+    },
+    {
+      "examIndex": "b3-e2",
+      "originalHeading": "Trust Bank Ltd. Management Trainee Officer – 2016",
+      "normalizedExamName": "Trust Bank Ltd. Management Trainee Officer (MTO) – 2016",
+      "organization": "Trust Bank Ltd.",
+      "position": "Management Trainee Officer (MTO)",
+      "year": 2016,
+      "bankType": "private_bank",
+      "pdfPages": [41, 42, 43],
+      "bookPages": ["263", "264", "265", "266", "267"],
+      "questions": [
+        {
+          "uniqueKey": "b3-q1406",
+          "originalNumber": "1406",
+          "pdfPage": 41,
+          "bookPage": "263",
+          "solutionPdfPage": 41,
+          "direction": "Fill in the Blank (Passage Based)\nDirections: In the following passage numbered blank spaces are given. For each blank space some words or phrases are given in the answer choices. You have to pick the most appropriate answer choice for each blank space.\n\nHow is life enhanced? A beautiful passage from Gurudev Tagore comes ___1406___ mind. At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory. He was reviled by those in power, ignored by the crowd, and he was crucified, yet through that he lives forever. The ___1412___ of that man brought the founders of this institution to our shores. They had an immediate evangelical motive. But their reach was farther than their aim. This is true of all good work. The present day communal and casteist confrontations call from a constant effort to ___1413___ attitudes of tolerance and restraint.",
+          "questionText": "A beautiful passage from Gurudev Tagore comes ___1406___ mind.",
+          "targetWord": "to",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "in" },
+            { "key": "b", "text": "to" },
+            { "key": "c", "text": "from" },
+            { "key": "d", "text": "on" },
+            { "key": "e", "text": "thus" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Passage prints 'essay,\" To teachers\"', omits closing quotation mark after 'glory.', and prints 'call from a constant effort' (instead of 'call for').",
+          "solutionTable": [
+            { "word": "Come in/into", "meaning": "কোন কিছুতে প্রবেশ করা", "synonym": "" },
+            { "word": "Come down", "meaning": "কমা", "synonym": "" },
+            { "word": "Come from", "meaning": "(কোনো স্থানে) জন্মগ্রহণ করা", "synonym": "" },
+            { "word": "Come on", "meaning": "কোন কিছুকে চ্যালেঞ্জ হিসেবে নেয়া", "synonym": "" },
+            { "word": "Come to mind", "meaning": "কারো মনে কিছু উদয় হওয়া; কোনো কিছু মনে আসা", "synonym": "" }
+          ],
+          "solutionExplanation": "Come to mind একটি Idiom যার অর্থ কারো মনে কিছু উদয় হওয়া; কোনো কিছু মনে আসা"
+        },
+        {
+          "uniqueKey": "b3-q1407",
+          "originalNumber": "1407",
+          "pdfPage": 41,
+          "bookPage": "263",
+          "solutionPdfPage": 41,
+          "direction": "Fill in the Blank (Passage Based)\nDirections: In the following passage numbered blank spaces are given. For each blank space some words or phrases are given in the answer choices. You have to pick the most appropriate answer choice for each blank space.\n\nHow is life enhanced? A beautiful passage from Gurudev Tagore comes ___1406___ mind. At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory. He was reviled by those in power, ignored by the crowd, and he was crucified, yet through that he lives forever. The ___1412___ of that man brought the founders of this institution to our shores. They had an immediate evangelical motive. But their reach was farther than their aim. This is true of all good work. The present day communal and casteist confrontations call from a constant effort to ___1413___ attitudes of tolerance and restraint.",
+          "questionText": "At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory.",
+          "targetWord": "through",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "by" },
+            { "key": "b", "text": "of" },
+            { "key": "c", "text": "through" },
+            { "key": "d", "text": "on" },
+            { "key": "e", "text": "therefore" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "No S: explanation printed in book for Q.1407.",
+          "solutionTable": [],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1408",
+          "originalNumber": "1408",
+          "pdfPage": 41,
+          "bookPage": "263",
+          "solutionPdfPage": 41,
+          "direction": "Fill in the Blank (Passage Based)\nDirections: In the following passage numbered blank spaces are given. For each blank space some words or phrases are given in the answer choices. You have to pick the most appropriate answer choice for each blank space.\n\nHow is life enhanced? A beautiful passage from Gurudev Tagore comes ___1406___ mind. At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory. He was reviled by those in power, ignored by the crowd, and he was crucified, yet through that he lives forever. The ___1412___ of that man brought the founders of this institution to our shores. They had an immediate evangelical motive. But their reach was farther than their aim. This is true of all good work. The present day communal and casteist confrontations call from a constant effort to ___1413___ attitudes of tolerance and restraint.",
+          "questionText": "At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory.",
+          "targetWord": "suffered",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "gone" },
+            { "key": "b", "text": "done" },
+            { "key": "c", "text": "indulged" },
+            { "key": "d", "text": "suffered" },
+            { "key": "e", "text": "of" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Indulge martyrdom অর্থ কোনো কিছুর জন্য শহীদ হওয়া বা শাহাদাতবরণ করা । আর Suffer অর্থ কোনো কিছু ভোগা; ক্ষতিগ্রস্থ হওয়া; শাস্তি/কষ্ট পাওয়া ।"
+        },
+        {
+          "uniqueKey": "b3-q1409",
+          "originalNumber": "1409",
+          "pdfPage": 41,
+          "bookPage": "263",
+          "solutionPdfPage": 41,
+          "direction": "Fill in the Blank (Passage Based)\nDirections: In the following passage numbered blank spaces are given. For each blank space some words or phrases are given in the answer choices. You have to pick the most appropriate answer choice for each blank space.\n\nHow is life enhanced? A beautiful passage from Gurudev Tagore comes ___1406___ mind. At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory. He was reviled by those in power, ignored by the crowd, and he was crucified, yet through that he lives forever. The ___1412___ of that man brought the founders of this institution to our shores. They had an immediate evangelical motive. But their reach was farther than their aim. This is true of all good work. The present day communal and casteist confrontations call from a constant effort to ___1413___ attitudes of tolerance and restraint.",
+          "questionText": "At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory.",
+          "targetWord": "from among",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "from" },
+            { "key": "b", "text": "among" },
+            { "key": "c", "text": "from among" },
+            { "key": "d", "text": "in" },
+            { "key": "e", "text": "on" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "মনে রাখবেন দুইয়ের বেশি সংখ্যক জিনিসের মধ্যে তুলনা করার জন্য Among বসে । আর Disciples from among fisher folk হবে, যার অর্থ মৎস্যজীবী সম্প্রদায়ের শিষ্যগণ ।"
+        },
+        {
+          "uniqueKey": "b3-q1410",
+          "originalNumber": "1410",
+          "pdfPage": 41,
+          "bookPage": "263",
+          "solutionPdfPage": 41,
+          "direction": "Fill in the Blank (Passage Based)\nDirections: In the following passage numbered blank spaces are given. For each blank space some words or phrases are given in the answer choices. You have to pick the most appropriate answer choice for each blank space.\n\nHow is life enhanced? A beautiful passage from Gurudev Tagore comes ___1406___ mind. At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory. He was reviled by those in power, ignored by the crowd, and he was crucified, yet through that he lives forever. The ___1412___ of that man brought the founders of this institution to our shores. They had an immediate evangelical motive. But their reach was farther than their aim. This is true of all good work. The present day communal and casteist confrontations call from a constant effort to ___1413___ attitudes of tolerance and restraint.",
+          "questionText": "At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory.",
+          "targetWord": "presented",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "showed" },
+            { "key": "b", "text": "presented" },
+            { "key": "c", "text": "exhibited" },
+            { "key": "d", "text": "demonstrated" },
+            { "key": "e", "text": "portrayed" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Portray a picture অর্থ প্রতিকৃতি অঙ্কন করা; ছবি আঁকা । আর এখানে Present অর্থ উপস্থাপন/পেশ করা ।"
+        },
+        {
+          "uniqueKey": "b3-q1411",
+          "originalNumber": "1411",
+          "pdfPage": 41,
+          "bookPage": "263",
+          "solutionPdfPage": 41,
+          "direction": "Fill in the Blank (Passage Based)\nDirections: In the following passage numbered blank spaces are given. For each blank space some words or phrases are given in the answer choices. You have to pick the most appropriate answer choice for each blank space.\n\nHow is life enhanced? A beautiful passage from Gurudev Tagore comes ___1406___ mind. At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory. He was reviled by those in power, ignored by the crowd, and he was crucified, yet through that he lives forever. The ___1412___ of that man brought the founders of this institution to our shores. They had an immediate evangelical motive. But their reach was farther than their aim. This is true of all good work. The present day communal and casteist confrontations call from a constant effort to ___1413___ attitudes of tolerance and restraint.",
+          "questionText": "At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory.",
+          "targetWord": "zenith",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "summit" },
+            { "key": "b", "text": "top" },
+            { "key": "c", "text": "zenith" },
+            { "key": "d", "text": "taper" },
+            { "key": "e", "text": "low" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Zenith at one's glory অর্থ কারো মর্যাদার সর্বোচ্চ স্তরে পৌঁছানো । তাই সঠিক উত্তর c) zenith."
+        },
+        {
+          "uniqueKey": "b3-q1412",
+          "originalNumber": "1412",
+          "pdfPage": 42,
+          "bookPage": "264",
+          "solutionPdfPage": 42,
+          "direction": "Fill in the Blank (Passage Based)\nDirections: In the following passage numbered blank spaces are given. For each blank space some words or phrases are given in the answer choices. You have to pick the most appropriate answer choice for each blank space.\n\nHow is life enhanced? A beautiful passage from Gurudev Tagore comes ___1406___ mind. At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory. He was reviled by those in power, ignored by the crowd, and he was crucified, yet through that he lives forever. The ___1412___ of that man brought the founders of this institution to our shores. They had an immediate evangelical motive. But their reach was farther than their aim. This is true of all good work. The present day communal and casteist confrontations call from a constant effort to ___1413___ attitudes of tolerance and restraint.",
+          "questionText": "The ___1412___ of that man brought the founders of this institution to our shores.",
+          "targetWord": "Inspiration",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "instigation" },
+            { "key": "b", "text": "excitement" },
+            { "key": "c", "text": "incitement" },
+            { "key": "d", "text": "masticate" },
+            { "key": "e", "text": "spot" }
+          ],
+          "originalBookAnswer": "Note",
+          "editorialNote": "Book prints 'ans. Note' verbatim and states in S: that the correct word 'Inspiration' is not present in options a–e.",
+          "solutionTable": [
+            { "word": "Instigation", "meaning": "প্ররোচনা", "synonym": "" },
+            { "word": "Excitement", "meaning": "উত্তেজনা", "synonym": "" },
+            { "word": "Incitement", "meaning": "খেপানো", "synonym": "" },
+            { "word": "Masticate", "meaning": "চিবানো", "synonym": "" }
+          ],
+          "solutionExplanation": "শূন্যস্থানে সঠিক উত্তর হবে Inspiration যা এই প্রশ্নের অপশনগুলোতে নেই ।"
+        },
+        {
+          "uniqueKey": "b3-q1413",
+          "originalNumber": "1413",
+          "pdfPage": 42,
+          "bookPage": "264",
+          "solutionPdfPage": 42,
+          "direction": "Fill in the Blank (Passage Based)\nDirections: In the following passage numbered blank spaces are given. For each blank space some words or phrases are given in the answer choices. You have to pick the most appropriate answer choice for each blank space.\n\nHow is life enhanced? A beautiful passage from Gurudev Tagore comes ___1406___ mind. At the end of his essay,\" To teachers\" he says: \"There will be a sunrise of truth and love ___1407___ people who have ___1408___ martyrdom for humanity, like the great personality who had only a handful of disciples ___1409___ the fisher folk and who, at the end of his career, seemingly ___1410___ a picture when Rome was at the ___1411___ of her glory. He was reviled by those in power, ignored by the crowd, and he was crucified, yet through that he lives forever. The ___1412___ of that man brought the founders of this institution to our shores. They had an immediate evangelical motive. But their reach was farther than their aim. This is true of all good work. The present day communal and casteist confrontations call from a constant effort to ___1413___ attitudes of tolerance and restraint.",
+          "questionText": "The present day communal and casteist confrontations call from a constant effort to ___1413___ attitudes of tolerance and restraint.",
+          "targetWord": "inculcate",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "inculcate" },
+            { "key": "b", "text": "calculate" },
+            { "key": "c", "text": "escalate" },
+            { "key": "d", "text": "masticate" },
+            { "key": "e", "text": "fast" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "S: explanation prints 'tolerence' (for 'tolerance').",
+          "solutionTable": [
+            { "word": "Inculcate", "meaning": "(ভাব, আদর্শ ইত্যাদি) হৃদয়ে নিবিষ্ট করা", "synonym": "" },
+            { "word": "Calculate", "meaning": "গণনা করা", "synonym": "" },
+            { "word": "Escalate", "meaning": "তীব্রতর হওয়া; ধাপে ধাপে বৃদ্ধি পাওয়া", "synonym": "" }
+          ],
+          "solutionExplanation": "Inculcate attitudes of tolerence & restraint অর্থ হৃদয়ে ধৈর্য ও সংযমের অভ্যাস ধারণ করা ।"
+        },
+        {
+          "uniqueKey": "b3-q1414",
+          "originalNumber": "1414",
+          "pdfPage": 42,
+          "bookPage": "265",
+          "solutionPdfPage": 42,
+          "direction": "Improves Quality of Writing (Passage Based)\nDirections: The passage below is accompanied by a number of questions. Read the passage carefully. After reading the passage, choose the answer choice to each question that most effectively improves the quality of writing in the passage or that makes the passage conform to the convention of standard written English. Many questions include a \"No Change\" option. Choose that option if you think the best choice is to leave the relevant portion of the passage as it is.\n\nএই ধরনের প্রশ্নে একটি Passage এ কিছু শব্দের নিচে দাগ দেওয়া থাকে। আপনাকে প্রথমে বের করতে হবে, দাগ দেওয়া অংশটুকু সঠিক কিনা। যদি সঠিক হয় তবে উত্তর হবে অপশন a) এর \"No Change\" option টি। আর যদি সঠিক না হয় তবে বাকি চারটি অপশন থেকে সঠিক উত্তরটি বের করবেন।\n\nAlexander's Empire of Culture\nAlexander the Great is a name known to all, but not all know the extent of Alexander's accomplishments. Now that the study of the \"classics\" (mainly Roman and Greek civilizations) has (1414) disappeared both from high-school and college curricula, Alexandar the Great's legend is not on the tongue of every school boy, though his accomplishments have not (1415) diminished for all that. Alexander was born in Pella, Macedonia, in 356 BCE. His father, King Philip II, a strong Military king (1416) in his own write, believed that his son was born part man and part god. Alexander came to cultivate the image himself, bolstered by his keen intellect and learning, quickened in part by his tutor, the great Greek philosopher Aristotle. Pella was at the time a backwater of Greek culture, and (1417) his arrival announced a new era of what historians would later call \"enlightened monarchy,\" (1418) even though that term is used much more to describe monarchies in the eighteenth century.",
+          "questionText": "Now that the study of the \"classics\" (mainly Roman and Greek civilizations) has (1414) disappeared both from high-school and college curricula, Alexandar the Great's legend is not on the tongue of every school boy, though his accomplishments have not (1415) diminished for all that.",
+          "targetWord": "disappeared both from",
+          "questionType": "sentence_correction",
+          "options": [
+            { "key": "a", "text": "No Change" },
+            { "key": "b", "text": "disappeared from both" },
+            { "key": "c", "text": "disappeared both" },
+            { "key": "d", "text": "from both disappeared" },
+            { "key": "e", "text": "each disappeared" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Passage and 9-row vocabulary table appear on Book p. 264 (PDF p. 42L); passage spells 'Alexandar' in sentence 2 and capitalizes 'Military'. S: prose writes 'অপশন d) বাদ' instead of 'অপশন a) বাদ'.",
+          "solutionTable": [
+            { "word": "Accomplishment", "meaning": "সুসম্পন্ন; সমাপ্তি", "synonym": "" },
+            { "word": "Extent", "meaning": "বিস্তৃত", "synonym": "" },
+            { "word": "Bolster", "meaning": "সাহায্য করা; কোলবালিশ", "synonym": "" },
+            { "word": "Curricula", "meaning": "পাঠ্যক্রম", "synonym": "" },
+            { "word": "Tongue", "meaning": "কণ্ঠ", "synonym": "" },
+            { "word": "Keen", "meaning": "তীক্ষ্ণ", "synonym": "" },
+            { "word": "Disappear", "meaning": "অদৃশ্য হওয়া", "synonym": "" },
+            { "word": "Diminish", "meaning": "কমে যাওয়া", "synonym": "" },
+            { "word": "Monarchy", "meaning": "রাজতন্ত্র", "synonym": "" }
+          ],
+          "solutionExplanation": "Disappeared both from এটি সঠিক নয়। এ কারণে অপশন d) বাদ। আসলে Disappear এর পরে from বসে। এ কারণে অপশন c) এবং e) না হয়ে সঠিক হবে b) disappeared from both."
+        },
+        {
+          "uniqueKey": "b3-q1415",
+          "originalNumber": "1415",
+          "pdfPage": 42,
+          "bookPage": "265",
+          "solutionPdfPage": 42,
+          "direction": "Improves Quality of Writing (Passage Based)\nDirections: The passage below is accompanied by a number of questions. Read the passage carefully. After reading the passage, choose the answer choice to each question that most effectively improves the quality of writing in the passage or that makes the passage conform to the convention of standard written English. Many questions include a \"No Change\" option. Choose that option if you think the best choice is to leave the relevant portion of the passage as it is.\n\nএই ধরনের প্রশ্নে একটি Passage এ কিছু শব্দের নিচে দাগ দেওয়া থাকে। আপনাকে প্রথমে বের করতে হবে, দাগ দেওয়া অংশটুকু সঠিক কিনা। যদি সঠিক হয় তবে উত্তর হবে অপশন a) এর \"No Change\" option টি। আর যদি সঠিক না হয় তবে বাকি চারটি অপশন থেকে সঠিক উত্তরটি বের করবেন।\n\nAlexander's Empire of Culture\nAlexander the Great is a name known to all, but not all know the extent of Alexander's accomplishments. Now that the study of the \"classics\" (mainly Roman and Greek civilizations) has (1414) disappeared both from high-school and college curricula, Alexandar the Great's legend is not on the tongue of every school boy, though his accomplishments have not (1415) diminished for all that. Alexander was born in Pella, Macedonia, in 356 BCE. His father, King Philip II, a strong Military king (1416) in his own write, believed that his son was born part man and part god. Alexander came to cultivate the image himself, bolstered by his keen intellect and learning, quickened in part by his tutor, the great Greek philosopher Aristotle. Pella was at the time a backwater of Greek culture, and (1417) his arrival announced a new era of what historians would later call \"enlightened monarchy,\" (1418) even though that term is used much more to describe monarchies in the eighteenth century.",
+          "questionText": "Now that the study of the \"classics\" (mainly Roman and Greek civilizations) has (1414) disappeared both from high-school and college curricula, Alexandar the Great's legend is not on the tongue of every school boy, though his accomplishments have not (1415) diminished for all that.",
+          "targetWord": "diminished",
+          "questionType": "sentence_correction",
+          "options": [
+            { "key": "a", "text": "No Change" },
+            { "key": "b", "text": "ameliorated" },
+            { "key": "c", "text": "go down" },
+            { "key": "d", "text": "subsided" },
+            { "key": "e", "text": "Superseded" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "S: explanation retains '53 নং প্রশ্নের' from the source test numbering (corresponding to Q.1415).",
+          "solutionTable": [],
+          "solutionExplanation": "অপশন b) এর Ameliorate অর্থ উন্নত করা; অপেক্ষাকৃত ভালো করা যা 53 নং প্রশ্নের সাথে সঙ্গতিপূর্ণ নয়। তাই এটি বাদ ।\nআর go down, subside কিংবা Diminish শব্দগুলো একই অর্থ প্রদান করে, তাই অপশন c) ও d) বাদ যাবে।\nSupersede অর্থ স্থান অধিকার করা; কোনো ব্যক্তি বা বস্তুর স্থলাভিষিক্ত করা। তাই অপশন e) ও বাদ যাবে।\nতাই দেখা যাচ্ছে 'Diminished' কে পরিবর্তন করার জন্য কোনো Grammatical reason নেই। তাই উত্তর হবে a)."
+        },
+        {
+          "uniqueKey": "b3-q1416",
+          "originalNumber": "1416",
+          "pdfPage": 42,
+          "bookPage": "265",
+          "solutionPdfPage": 42,
+          "direction": "Improves Quality of Writing (Passage Based)\nDirections: The passage below is accompanied by a number of questions. Read the passage carefully. After reading the passage, choose the answer choice to each question that most effectively improves the quality of writing in the passage or that makes the passage conform to the convention of standard written English. Many questions include a \"No Change\" option. Choose that option if you think the best choice is to leave the relevant portion of the passage as it is.\n\nএই ধরনের প্রশ্নে একটি Passage এ কিছু শব্দের নিচে দাগ দেওয়া থাকে। আপনাকে প্রথমে বের করতে হবে, দাগ দেওয়া অংশটুকু সঠিক কিনা। যদি সঠিক হয় তবে উত্তর হবে অপশন a) এর \"No Change\" option টি। আর যদি সঠিক না হয় তবে বাকি চারটি অপশন থেকে সঠিক উত্তরটি বের করবেন।\n\nAlexander's Empire of Culture\nAlexander the Great is a name known to all, but not all know the extent of Alexander's accomplishments. Now that the study of the \"classics\" (mainly Roman and Greek civilizations) has (1414) disappeared both from high-school and college curricula, Alexandar the Great's legend is not on the tongue of every school boy, though his accomplishments have not (1415) diminished for all that. Alexander was born in Pella, Macedonia, in 356 BCE. His father, King Philip II, a strong Military king (1416) in his own write, believed that his son was born part man and part god. Alexander came to cultivate the image himself, bolstered by his keen intellect and learning, quickened in part by his tutor, the great Greek philosopher Aristotle. Pella was at the time a backwater of Greek culture, and (1417) his arrival announced a new era of what historians would later call \"enlightened monarchy,\" (1418) even though that term is used much more to describe monarchies in the eighteenth century.",
+          "questionText": "His father, King Philip II, a strong Military king (1416) in his own write, believed that his son was born part man and part god.",
+          "targetWord": "in his own write",
+          "questionType": "sentence_correction",
+          "options": [
+            { "key": "a", "text": "No Change" },
+            { "key": "b", "text": "in his own right" },
+            { "key": "c", "text": "in his own rite" },
+            { "key": "d", "text": "by his own rite" },
+            { "key": "e", "text": "by his write" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "In one's own right অর্থ ব্যক্তিগত দাবিতে; নিজের মতে। উপরোক্ত Passage টিতে Alexander এর পিতার মতে তার ছেলে Alexander যেহেতু অর্ধেক মানুষ ও অর্ধেক ঈশ্বর হয়ে জন্মেছে, তাই এক্ষেত্রে সঠিক উত্তর হবে b).\nউল্লেখ্য অপশন c), d) ও e) তে শব্দগুলো Appropriate কোনো অর্থ প্রকাশ করে না। তবে জেনে রাখা ভালো Rite অর্থ কৃত্য; ধর্মীয় অনুষ্ঠান ।"
+        },
+        {
+          "uniqueKey": "b3-q1417",
+          "originalNumber": "1417",
+          "pdfPage": 42,
+          "bookPage": "265",
+          "solutionPdfPage": 42,
+          "direction": "Improves Quality of Writing (Passage Based)\nDirections: The passage below is accompanied by a number of questions. Read the passage carefully. After reading the passage, choose the answer choice to each question that most effectively improves the quality of writing in the passage or that makes the passage conform to the convention of standard written English. Many questions include a \"No Change\" option. Choose that option if you think the best choice is to leave the relevant portion of the passage as it is.\n\nএই ধরনের প্রশ্নে একটি Passage এ কিছু শব্দের নিচে দাগ দেওয়া থাকে। আপনাকে প্রথমে বের করতে হবে, দাগ দেওয়া অংশটুকু সঠিক কিনা। যদি সঠিক হয় তবে উত্তর হবে অপশন a) এর \"No Change\" option টি। আর যদি সঠিক না হয় তবে বাকি চারটি অপশন থেকে সঠিক উত্তরটি বের করবেন।\n\nAlexander's Empire of Culture\nAlexander the Great is a name known to all, but not all know the extent of Alexander's accomplishments. Now that the study of the \"classics\" (mainly Roman and Greek civilizations) has (1414) disappeared both from high-school and college curricula, Alexandar the Great's legend is not on the tongue of every school boy, though his accomplishments have not (1415) diminished for all that. Alexander was born in Pella, Macedonia, in 356 BCE. His father, King Philip II, a strong Military king (1416) in his own write, believed that his son was born part man and part god. Alexander came to cultivate the image himself, bolstered by his keen intellect and learning, quickened in part by his tutor, the great Greek philosopher Aristotle. Pella was at the time a backwater of Greek culture, and (1417) his arrival announced a new era of what historians would later call \"enlightened monarchy,\" (1418) even though that term is used much more to describe monarchies in the eighteenth century.",
+          "questionText": "Pella was at the time a backwater of Greek culture, and (1417) his arrival announced a new era of what historians would later call \"enlightened monarchy,\" (1418) even though that term is used much more to describe monarchies in the eighteenth century.",
+          "targetWord": "his",
+          "questionType": "sentence_correction",
+          "options": [
+            { "key": "a", "text": "No Change" },
+            { "key": "b", "text": "Aristotle's" },
+            { "key": "c", "text": "their" },
+            { "key": "d", "text": "the" },
+            { "key": "e", "text": "they" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "S: explanation retains '55 নং প্রশ্নের' from the source test numbering (corresponding to Q.1417).",
+          "solutionTable": [],
+          "solutionExplanation": "প্রশ্নটিতে জিজ্ঞাসা করা হয়েছে যে, 'His' বলতে কাকে বুঝানো হচ্ছে?\n55 নং প্রশ্নের আগে Sentence এ বলা হচ্ছে, Pella তে গ্রীক সভ্যতার ছোঁয়া লাগেনি কিন্তু তাঁর আগমন নতুন এক যুগের সূচনা করলো। এখানে তাঁর আগমন বলতে Alexander এর শিক্ষক Aristotle এর কথাই বুঝানো হচ্ছে যার কাছ থেকে Alexander অনেক কিছুই দ্রুত শিখতে পেরেছে। তাই সঠিক উত্তর হবে b)."
+        },
+        {
+          "uniqueKey": "b3-q1418",
+          "originalNumber": "1418",
+          "pdfPage": 42,
+          "bookPage": "265",
+          "solutionPdfPage": 42,
+          "direction": "Improves Quality of Writing (Passage Based)\nDirections: The passage below is accompanied by a number of questions. Read the passage carefully. After reading the passage, choose the answer choice to each question that most effectively improves the quality of writing in the passage or that makes the passage conform to the convention of standard written English. Many questions include a \"No Change\" option. Choose that option if you think the best choice is to leave the relevant portion of the passage as it is.\n\nএই ধরনের প্রশ্নে একটি Passage এ কিছু শব্দের নিচে দাগ দেওয়া থাকে। আপনাকে প্রথমে বের করতে হবে, দাগ দেওয়া অংশটুকু সঠিক কিনা। যদি সঠিক হয় তবে উত্তর হবে অপশন a) এর \"No Change\" option টি। আর যদি সঠিক না হয় তবে বাকি চারটি অপশন থেকে সঠিক উত্তরটি বের করবেন।\n\nAlexander's Empire of Culture\nAlexander the Great is a name known to all, but not all know the extent of Alexander's accomplishments. Now that the study of the \"classics\" (mainly Roman and Greek civilizations) has (1414) disappeared both from high-school and college curricula, Alexandar the Great's legend is not on the tongue of every school boy, though his accomplishments have not (1415) diminished for all that. Alexander was born in Pella, Macedonia, in 356 BCE. His father, King Philip II, a strong Military king (1416) in his own write, believed that his son was born part man and part god. Alexander came to cultivate the image himself, bolstered by his keen intellect and learning, quickened in part by his tutor, the great Greek philosopher Aristotle. Pella was at the time a backwater of Greek culture, and (1417) his arrival announced a new era of what historians would later call \"enlightened monarchy,\" (1418) even though that term is used much more to describe monarchies in the eighteenth century.",
+          "questionText": "Which of the following true statements would best conclude the paragraph by emphasizing the change that Alexander's rule brought to Macedonia?",
+          "targetWord": "underlining further that Philip's former militaristic state was entering a new age.",
+          "questionType": "sentence_correction",
+          "options": [
+            { "key": "a", "text": "No Change" },
+            { "key": "b", "text": "although those who suffered defeat at Alexander's hands might not have seen it that way." },
+            { "key": "c", "text": "suggesting a style for the reigns of both Julius Caesar and Napoleon Bonaparte." },
+            { "key": "d", "text": "underlining further that Philip's former militaristic state was entering a new age." },
+            { "key": "e", "text": "Alexander was truly philosophized by his teacher Aristotle." }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "প্রশ্নটিতে বলা হচ্ছে, Alexander এর শাসন Macedonia তে যে পরিবর্তন এনেছিল, তার উপর জোর দিলে নিচের কোন অপশনটি Passage এর সবচেয়ে ভালো উপসংহার টানতে পারে?\nপাঠক, অপশন d) খেয়াল করুন। শুধু এটাতেই বলা হচ্ছে যে, Alexander এর শাসন পরিবর্তন এনেছিল। অপশন a), b) ও c) তে Militaristic (সমরবাদী) বা Philip থেকে Alexander পর্যন্ত কোনো পরিবর্তনের কথা বলা হয়নি। একমাত্র অপশন d) ই এই পরিবর্তনের কথা উল্লেখ করেছে। তাই সঠিক উত্তর d)."
+        },
+        {
+          "uniqueKey": "b3-q1419",
+          "originalNumber": "1419",
+          "pdfPage": 43,
+          "bookPage": "266",
+          "solutionPdfPage": 43,
+          "direction": "Analogy",
+          "questionText": "MULTIPLY: DIVIDE::",
+          "targetWord": "MULTIPLY: DIVIDE",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Enumerate: count" },
+            { "key": "b", "text": "Speak: communicate" },
+            { "key": "c", "text": "Enter: leave" },
+            { "key": "d", "text": "Drive: ride" },
+            { "key": "e", "text": "Compute: estimate" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Multiply", "meaning": "গুণ করা; বৃদ্ধি করা বা হওয়া", "synonym": "" },
+            { "word": "Divide", "meaning": "ভাগ করা", "synonym": "" },
+            { "word": "Enumerate", "meaning": "গণনা করা", "synonym": "" },
+            { "word": "Count", "meaning": "গণনা করা", "synonym": "" },
+            { "word": "Speak", "meaning": "কথা বলা", "synonym": "" },
+            { "word": "Communicate", "meaning": "যোগাযোগ করা; জানানো", "synonym": "" },
+            { "word": "Enter", "meaning": "প্রবেশ করা", "synonym": "" },
+            { "word": "Leave", "meaning": "ত্যাগ করা; বিরত হওয়া", "synonym": "" },
+            { "word": "Compute", "meaning": "গণনা করা; হিসাব করা", "synonym": "" },
+            { "word": "Estimate", "meaning": "মূল্য পরিমাপ করা; প্রাক্কলন করা", "synonym": "" }
+          ],
+          "solutionExplanation": "Multiply এর বিপরীত হলো Divide. আর Enter এর বিপরীত হলো Leave."
+        },
+        {
+          "uniqueKey": "b3-q1420",
+          "originalNumber": "1420",
+          "pdfPage": 43,
+          "bookPage": "266",
+          "solutionPdfPage": 43,
+          "direction": "Analogy",
+          "questionText": "CURATOR: ART::",
+          "targetWord": "CURATOR: ART",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Functionary: administration" },
+            { "key": "b", "text": "Archivist: documents" },
+            { "key": "c", "text": "Referee: laws" },
+            { "key": "d", "text": "Physician: research" },
+            { "key": "e", "text": "Raconteur: stones" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Curator", "meaning": "অধ্যক্ষ; অভিভাবক; তত্ত্বাবধায়ক", "synonym": "" },
+            { "word": "Art", "meaning": "শিল্প; কলাকৌশল", "synonym": "" },
+            { "word": "Functionary", "meaning": "কার্যনির্বাহক; পদস্থিত", "synonym": "" },
+            { "word": "Administration", "meaning": "প্রশাসন", "synonym": "" },
+            { "word": "Archivist", "meaning": "সংরক্ষক", "synonym": "" },
+            { "word": "Document", "meaning": "দলিল; প্রমাণপত্র", "synonym": "" },
+            { "word": "Referee", "meaning": "বিচারক; রেফারি", "synonym": "" },
+            { "word": "Law", "meaning": "আইন; বিধান; বিধি; সূত্র", "synonym": "" },
+            { "word": "Physician", "meaning": "চিকিৎসক", "synonym": "" },
+            { "word": "Research", "meaning": "গবেষণা", "synonym": "" },
+            { "word": "Raconteur", "meaning": "গল্প-কথক", "synonym": "" },
+            { "word": "Stone", "meaning": "পাথর", "synonym": "" }
+          ],
+          "solutionExplanation": "Curator সংরক্ষণ করেন Art. আর Archivist সংরক্ষণ করেন Documents."
+        },
+        {
+          "uniqueKey": "b3-q1421",
+          "originalNumber": "1421",
+          "pdfPage": 43,
+          "bookPage": "266",
+          "solutionPdfPage": 43,
+          "direction": "Analogy",
+          "questionText": "ABACUS: CALCULATE::",
+          "targetWord": "ABACUS: CALCULATE",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Organ: worship" },
+            { "key": "b", "text": "Patent: invent" },
+            { "key": "c", "text": "Calipers: regulate" },
+            { "key": "d", "text": "Manuscript : edit" },
+            { "key": "e", "text": "Sextant: navigate" }
+          ],
+          "originalBookAnswer": "E",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Abacus", "meaning": "গণনা যন্ত্র", "synonym": "" },
+            { "word": "Calculate", "meaning": "গণনা করা", "synonym": "" },
+            { "word": "Organ", "meaning": "অঙ্গ; ইন্দ্রিয়", "synonym": "" },
+            { "word": "Worship", "meaning": "প্রার্থনা করা; পূজা করা", "synonym": "" },
+            { "word": "Patent", "meaning": "বিশেষ সুবিধা; বিশেষ অধিকার", "synonym": "" },
+            { "word": "Invent", "meaning": "আবিষ্কার করা", "synonym": "" },
+            { "word": "Calipers", "meaning": "ব্যাস মাপার যন্ত্র", "synonym": "" },
+            { "word": "Regulate", "meaning": "নিয়ন্ত্রণ করা; ঠিক করা; সংযম করা", "synonym": "" },
+            { "word": "Manuscript", "meaning": "পাণ্ডুলিপি", "synonym": "" },
+            { "word": "Edit", "meaning": "সম্পাদন করা; সংশোধন করা", "synonym": "" },
+            { "word": "Sextant", "meaning": "জাহাজ/ বিমানের অবস্থান নির্ণয়ের যন্ত্র", "synonym": "" },
+            { "word": "Navigate", "meaning": "নৌযাত্রা করা; বিমানযাত্রা করা", "synonym": "" }
+          ],
+          "solutionExplanation": "Abacus হলো Calculate করার যন্ত্র । আর Sextant হলো Navigate করার যন্ত্র ।"
+        },
+        {
+          "uniqueKey": "b3-q1422",
+          "originalNumber": "1422",
+          "pdfPage": 43,
+          "bookPage": "266",
+          "solutionPdfPage": 43,
+          "direction": "Analogy",
+          "questionText": "ESCAPE: CAPTURE::",
+          "targetWord": "ESCAPE: CAPTURE",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Warn: danger" },
+            { "key": "b", "text": "Immerse: dampness" },
+            { "key": "c", "text": "Feint: thrust" },
+            { "key": "d", "text": "Dodge: blow" },
+            { "key": "e", "text": "Invest: bankruptcy" }
+          ],
+          "originalBookAnswer": "E",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Escape", "meaning": "পালিয়ে যাওয়া, মুক্তি পাওয়া", "synonym": "" },
+            { "word": "Capture", "meaning": "বন্দী করা; কৌশলে ধরা", "synonym": "" },
+            { "word": "Immerse", "meaning": "ডোবানো; মগ্ন করা; অভিভূত করা", "synonym": "" },
+            { "word": "Dampness", "meaning": "স্যাঁতস্যাঁতে ভাব; জলীয়; ভেজা", "synonym": "" },
+            { "word": "Feint", "meaning": "ছলনা; কৃত্রিম আক্রমণ", "synonym": "" },
+            { "word": "Thrust", "meaning": "ঠেলা/ ধাক্কা দেয়া; খোঁচা দেয়া; হস্তক্ষেপ করা", "synonym": "" },
+            { "word": "Dodge", "meaning": "চাতুর্য; কৌশল", "synonym": "" },
+            { "word": "Blow", "meaning": "আঘাত; বাতাস প্রবাহিত করা", "synonym": "" },
+            { "word": "Invest", "meaning": "বিনিয়োগ করা", "synonym": "" },
+            { "word": "Bankruptcy", "meaning": "দেউলিয়া অবস্থা", "synonym": "" }
+          ],
+          "solutionExplanation": "Escape এর বিপরীত হলো Capture. আর Invest এর বিপরীত হলো Bankruptcy."
+        },
+        {
+          "uniqueKey": "b3-q1423",
+          "originalNumber": "1423",
+          "pdfPage": 43,
+          "bookPage": "267",
+          "solutionPdfPage": 43,
+          "direction": "Analogy",
+          "questionText": "LEVEE: RIVER::",
+          "targetWord": "LEVEE: RIVER",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "Seam: fabric" },
+            { "key": "b", "text": "Corona: sun" },
+            { "key": "c", "text": "Cordon: crowd" },
+            { "key": "d", "text": "Petal: flower" },
+            { "key": "e", "text": "Moat: castle" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Levee", "meaning": "বন্যা প্রতিরোধ করার জন্য নদীতীরে নির্মিত মাটির বাঁধ", "synonym": "" },
+            { "word": "Seam", "meaning": "স্তর; দুই প্রান্তের জোড়", "synonym": "" },
+            { "word": "Corona", "meaning": "সৌরমুকুট; আলোকমণ্ডল", "synonym": "" },
+            { "word": "Cordon", "meaning": "বেষ্টনী", "synonym": "" },
+            { "word": "Petal", "meaning": "পাপড়ি; পুষ্পপত্র", "synonym": "" },
+            { "word": "Moat", "meaning": "প্রশস্ত পরিখা", "synonym": "" }
+          ],
+          "solutionExplanation": "Levee এর মাধ্যমে River এর স্রোতকে থামানো হয় । আর Cordon এর মাধ্যমে Crowd এর স্রোতকে থামানো হয় ।"
+        },
+        {
+          "uniqueKey": "b3-q1424",
+          "originalNumber": "1424",
+          "pdfPage": 43,
+          "bookPage": "267",
+          "solutionPdfPage": 43,
+          "direction": "Antonym",
+          "questionText": "DISPUTE:",
+          "targetWord": "DISPUTE",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "Accept" },
+            { "key": "b", "text": "Simplify" },
+            { "key": "c", "text": "Frustrate" },
+            { "key": "d", "text": "Silence" },
+            { "key": "e", "text": "Understand" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Dispute", "meaning": "ঝগড়া করা; তর্ক করা", "synonym": "" },
+            { "word": "Simplify", "meaning": "সরল করা", "synonym": "" },
+            { "word": "Frustrate", "meaning": "ব্যর্থ করা; ব্যাহত করা; হতাশ করা", "synonym": "" },
+            { "word": "Silence", "meaning": "নীরবতা; শব্দহীনতা; চুপ করানো", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1425",
+          "originalNumber": "1425",
+          "pdfPage": 43,
+          "bookPage": "267",
+          "solutionPdfPage": 43,
+          "direction": "Antonym",
+          "questionText": "DORMANCY:",
+          "targetWord": "DORMANCY",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "Momentum" },
+            { "key": "b", "text": "Hysteria" },
+            { "key": "c", "text": "Availability" },
+            { "key": "d", "text": "Activity" },
+            { "key": "e", "text": "Cultivation" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Dormancy", "meaning": "সুপ্তাবস্থা", "synonym": "" },
+            { "word": "Momentum", "meaning": "ভরবেগ; গতিবেগ; প্রেরণা", "synonym": "" },
+            { "word": "Hysteria", "meaning": "মৃগীরোগ", "synonym": "" },
+            { "word": "Availability", "meaning": "সুলভ; সহজলভ্য", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1426",
+          "originalNumber": "1426",
+          "pdfPage": 43,
+          "bookPage": "267",
+          "solutionPdfPage": 43,
+          "direction": "Antonym",
+          "questionText": "STOCK:",
+          "targetWord": "STOCK",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "Unique" },
+            { "key": "b", "text": "Unfounded" },
+            { "key": "c", "text": "Desirable" },
+            { "key": "d", "text": "Unhealthy" },
+            { "key": "e", "text": "Trustworthy" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "S: table translates 'Unfounded' as 'অমূল; ভিত্তিহীন; নির্মূল' (where 'নির্মূল' is an odd gloss).",
+          "solutionTable": [
+            { "word": "Stock", "meaning": "মজুত; রক্ষিত; তহবিল", "synonym": "" },
+            { "word": "Unique", "meaning": "একক; অনন্য", "synonym": "" },
+            { "word": "Unfounded", "meaning": "অমূল; ভিত্তিহীন; নির্মূল", "synonym": "" },
+            { "word": "Desirable", "meaning": "আকাঙ্ক্ষিত", "synonym": "" },
+            { "word": "Unhealthy", "meaning": "অস্বাস্থ্যকর; রুগ্ন; স্বাস্থ্যহানিকর", "synonym": "" },
+            { "word": "Trustworthy", "meaning": "বিশ্বস্ত", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        }
+      ]
+    },
+    {
+      "examIndex": "b3-e3",
+      "originalHeading": "Shajalal Islami Bank Ltd. Trainee Officer (Cash) – 2016",
+      "normalizedExamName": "Shahjalal Islami Bank Ltd. Trainee Officer (Cash) – 2016",
+      "organization": "Shahjalal Islami Bank Ltd.",
+      "position": "Trainee Officer (Cash)",
+      "year": 2016,
+      "bankType": "private_bank",
+      "pdfPages": [43, 44, 45],
+      "bookPages": ["267", "268", "269", "270"],
+      "questions": [
+        {
+          "uniqueKey": "b3-q1427",
+          "originalNumber": "1427",
+          "pdfPage": 43,
+          "bookPage": "267",
+          "solutionPdfPage": 43,
+          "direction": "One Word Substitution",
+          "questionText": "One who dies without making a will-",
+          "targetWord": "Intestate",
+          "questionType": "one_word_substitution",
+          "options": [
+            { "key": "a", "text": "Intestate" },
+            { "key": "b", "text": "Illegitimate" },
+            { "key": "c", "text": "Irresponsible" },
+            { "key": "d", "text": "Intelligible" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "Heading prints 'Shajalal' (for 'Shahjalal').",
+          "solutionTable": [
+            { "word": "Intestate", "meaning": "মৃত্যুর আগে মৃত্যুপত্র বা উইল না রেখে মারা যাওয়া", "synonym": "" },
+            { "word": "Illegitimate", "meaning": "অবৈধ", "synonym": "" },
+            { "word": "Irresponsible", "meaning": "দায়িত্বহীন", "synonym": "" },
+            { "word": "Intelligible", "meaning": "বোধগম্য; বুদ্ধিগ্রাহ্য", "synonym": "" }
+          ],
+          "solutionExplanation": "প্রশ্নে বলা হচ্ছে, যে ব্যক্তি ওয়াসিয়ত না রেখে মারা যায়, তাকে নিচের কোনটি বলে?"
+        },
+        {
+          "uniqueKey": "b3-q1428",
+          "originalNumber": "1428",
+          "pdfPage": 44,
+          "bookPage": "268",
+          "solutionPdfPage": 44,
+          "direction": "One Word Substitution",
+          "questionText": "A person without manners or polish-",
+          "targetWord": "Boorish",
+          "questionType": "one_word_substitution",
+          "options": [
+            { "key": "a", "text": "Barbarian" },
+            { "key": "b", "text": "Boorish" },
+            { "key": "c", "text": "Rustic" },
+            { "key": "d", "text": "Naive" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Barbarian", "meaning": "অসভ্য (বর্বর ব্যক্তি)", "synonym": "" },
+            { "word": "Boorish", "meaning": "গেঁয়ো; বর্বর", "synonym": "" },
+            { "word": "Rustic", "meaning": "গ্রামীণ; সাদাসিধে; অমার্জিত", "synonym": "" },
+            { "word": "Naive", "meaning": "কথাবার্তা ও আচরণে সাদাসিধে ও ছলাকলাহীন", "synonym": "" }
+          ],
+          "solutionExplanation": "প্রশ্নে বলা হচ্ছে, যে ব্যক্তি Manner বা শিষ্টতা জানে না, তাকে নিচের কোনটি বলে?\nBoorish would be right. কারণ, A barbarian was someone not belonging to one of the great civilisations, Greek or Roman. অন্যদিকে Rustic simply means a person from the countryside."
+        },
+        {
+          "uniqueKey": "b3-q1429",
+          "originalNumber": "1429",
+          "pdfPage": 44,
+          "bookPage": "268",
+          "solutionPdfPage": 44,
+          "direction": "One Word Substitution",
+          "questionText": "A person who is skilled in horsemanship-",
+          "targetWord": "Jockey",
+          "questionType": "one_word_substitution",
+          "options": [
+            { "key": "a", "text": "Equestrian" },
+            { "key": "b", "text": "Jockey" },
+            { "key": "c", "text": "Cavalier" },
+            { "key": "d", "text": "Cavalryman" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Book prints 'ans. B' (Jockey); note option a) 'Equestrian' specifically denotes one skilled in horsemanship, and S: table lists 'Cavalry' where option c) prints 'Cavalier'.",
+          "solutionTable": [
+            { "word": "Equestrian", "meaning": "চতুর অশ্বারোহী", "synonym": "" },
+            { "word": "Jockey", "meaning": "ঘোড়দৌড়ের পেশাদার ঘোড়সওয়ার", "synonym": "" },
+            { "word": "Cavalry", "meaning": "অশ্বারোহী সেনাদল", "synonym": "" },
+            { "word": "Cavalryman", "meaning": "অশ্বারোহী", "synonym": "" }
+          ],
+          "solutionExplanation": "প্রশ্নে বলা হচ্ছে, যে ব্যক্তি অশ্ব চালনায় নিপুণ তাকে কি বলে?"
+        },
+        {
+          "uniqueKey": "b3-q1430",
+          "originalNumber": "1430",
+          "pdfPage": 44,
+          "bookPage": "268",
+          "solutionPdfPage": 44,
+          "direction": "One Word Substitution",
+          "questionText": "A temporary stay at a place-",
+          "targetWord": "Sojourn",
+          "questionType": "one_word_substitution",
+          "options": [
+            { "key": "a", "text": "Sojourn" },
+            { "key": "b", "text": "Oriental" },
+            { "key": "c", "text": "Utopian" },
+            { "key": "d", "text": "Wanton" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Sojourn", "meaning": "কারো সাথে কোথাও কিছু কালের জন্য থাকা", "synonym": "" },
+            { "word": "Oriental", "meaning": "প্রাচ্য সম্বন্ধীয়", "synonym": "" },
+            { "word": "Utopian", "meaning": "আকর্ষণীয় ও বাঞ্ছনীয় তবে অবাস্তব; আকাশকুসুম", "synonym": "" },
+            { "word": "Wanton", "meaning": "কৌতুক প্রিয়; দায়িত্বজ্ঞানহীন; খেয়ালি", "synonym": "" }
+          ],
+          "solutionExplanation": "প্রশ্নে বলা হচ্ছে, যে, কোথাও ক্ষণস্থায়ীভাবে কিছুক্ষণ থাকাকে কি বলে?"
+        },
+        {
+          "uniqueKey": "b3-q1431",
+          "originalNumber": "1431",
+          "pdfPage": 44,
+          "bookPage": "268",
+          "solutionPdfPage": 44,
+          "direction": "One Word Substitution",
+          "questionText": "A fictitious name used by an author-",
+          "targetWord": "Pseudonym",
+          "questionType": "one_word_substitution",
+          "options": [
+            { "key": "a", "text": "Taciturn" },
+            { "key": "b", "text": "Pseudonym" },
+            { "key": "c", "text": "Anonym" },
+            { "key": "d", "text": "Taboo" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Taciturn", "meaning": "অল্পভাষী", "synonym": "" },
+            { "word": "Pseudonym", "meaning": "ছদ্মনাম", "synonym": "" },
+            { "word": "Anonym", "meaning": "নামহীন", "synonym": "" },
+            { "word": "Taboo", "meaning": "(কোনো কোন ধর্ম বা জনগোষ্ঠীর মধ্যে) নিষিদ্ধ বলে বিবেচিত এমন কিছু", "synonym": "" }
+          ],
+          "solutionExplanation": "প্রশ্নে বলা হচ্ছে যে, লেখকের কাল্পনিক নাম ব্যবহার করাকে কি বলে?"
+        },
+        {
+          "uniqueKey": "b3-q1432",
+          "originalNumber": "1432",
+          "pdfPage": 44,
+          "bookPage": "268",
+          "solutionPdfPage": 44,
+          "direction": "Appropriate Preposition",
+          "questionText": "Do not shout _____ me.",
+          "targetWord": "at",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "to" },
+            { "key": "b", "text": "on" },
+            { "key": "c", "text": "towards" },
+            { "key": "d", "text": "at" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Shout at – কারো সাথে চিৎকার-চেঁচামেচি করা ।\nবাক্যের অর্থঃ আমার সাথে চিৎকার-চেঁচামেচি করো না ।"
+        },
+        {
+          "uniqueKey": "b3-q1433",
+          "originalNumber": "1433",
+          "pdfPage": 44,
+          "bookPage": "269",
+          "solutionPdfPage": 44,
+          "direction": "Appropriate Preposition",
+          "questionText": "He was cured _____ his diseases.",
+          "targetWord": "of",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "of" },
+            { "key": "b", "text": "with" },
+            { "key": "c", "text": "to" },
+            { "key": "d", "text": "from" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Cure somebody of something – (রোগ, শোক ইত্যাদি হতে) মুক্তি লাভ করা ।\nবাক্যের অর্থঃ সে রোগ হতে মুক্তি লাভ করেছিল ।"
+        },
+        {
+          "uniqueKey": "b3-q1434",
+          "originalNumber": "1434",
+          "pdfPage": 44,
+          "bookPage": "269",
+          "solutionPdfPage": 44,
+          "direction": "Appropriate Preposition",
+          "questionText": "The soldiers died _____ several wounds.",
+          "targetWord": "by",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "by" },
+            { "key": "b", "text": "from" },
+            { "key": "c", "text": "of" },
+            { "key": "d", "text": "with" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "Book prints 'ans. A' (by), whereas standard idiomatic English uses 'died from/of several wounds'.",
+          "solutionTable": [
+            { "word": "Die by", "meaning": "দুর্ঘটনায় মারা যাওয়া", "synonym": "" },
+            { "word": "Die from", "meaning": "অতি ভোজনে মারা যাওয়া", "synonym": "" },
+            { "word": "Die of", "meaning": "রোগে; অনাহার বা দুঃখে মারা যাওয়া", "synonym": "" },
+            { "word": "Die off", "meaning": "একে একে মরে যাওয়া", "synonym": "" },
+            { "word": "Die away", "meaning": "আস্তে আস্তে ক্ষীণ হওয়া; মিলিয়ে যাওয়া", "synonym": "" },
+            { "word": "Die out", "meaning": "অবলুপ্ত হওয়া", "synonym": "" },
+            { "word": "Die-cast", "meaning": "ছাঁচে ধাতু ঢালাই করে বানানো", "synonym": "" },
+            { "word": "Die-hard", "meaning": "অতিরিক্ত গোঁড়াসমর্থক", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ বিভিন্ন দুর্ঘটনায় সৈন্যগণ মারা গিয়েছে ।"
+        },
+        {
+          "uniqueKey": "b3-q1435",
+          "originalNumber": "1435",
+          "pdfPage": 44,
+          "bookPage": "269",
+          "solutionPdfPage": 44,
+          "direction": "Appropriate Preposition",
+          "questionText": "Have you come _____ train?",
+          "targetWord": "by",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "by" },
+            { "key": "b", "text": "with" },
+            { "key": "c", "text": "on" },
+            { "key": "d", "text": "to" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "Book S: prints 'Come on' (likely a misprint for 'on foot' / 'come on foot').",
+          "solutionTable": [],
+          "solutionExplanation": "পায়ে হেঁটে আসলে 'Come on' Phrase টি ব্যবহৃত হয় । আর নৌকা, ট্রেন, বাস বা অন্য কোনো উপায়ে আসলে 'Come by' Phrase টি ব্যবহৃত হয় ।\nবাক্যের অর্থঃ আপনি কি ট্রেনে এসেছেন?"
+        },
+        {
+          "uniqueKey": "b3-q1436",
+          "originalNumber": "1436",
+          "pdfPage": 44,
+          "bookPage": "269",
+          "solutionPdfPage": 44,
+          "direction": "Appropriate Preposition",
+          "questionText": "He was tired _____ walking.",
+          "targetWord": "of",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "of" },
+            { "key": "b", "text": "with" },
+            { "key": "c", "text": "by" },
+            { "key": "d", "text": "to" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Tire of – ক্লান্ত হওয়া ।\nবাক্যের অর্থঃ সে হেঁটে হেঁটে ক্লান্ত হয়েছেন ।"
+        },
+        {
+          "uniqueKey": "b3-q1437",
+          "originalNumber": "1437",
+          "pdfPage": 44,
+          "bookPage": "269",
+          "solutionPdfPage": 44,
+          "direction": "Synonym",
+          "questionText": "SPORADIC",
+          "targetWord": "SPORADIC",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "scattered" },
+            { "key": "b", "text": "irregular" },
+            { "key": "c", "text": "irksome" },
+            { "key": "d", "text": "frequent" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "S: table prints 'বিরক্তকর; ক্লেশকর' (meaning of 'irksome') next to 'Irregular'.",
+          "solutionTable": [
+            { "word": "Sporadic", "meaning": "মাঝে-মাঝে ঘটে কিংবা দেখা যায় এমন; বিক্ষিপ্ত", "synonym": "" },
+            { "word": "Scattered", "meaning": "ইতস্তত বিক্ষিপ্ত; ছড়ানো-ছিটানো", "synonym": "" },
+            { "word": "Irregular", "meaning": "বিরক্তকর; ক্লেশকর", "synonym": "" },
+            { "word": "Frequent", "meaning": "ঘন ঘন; বারংবার", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1438",
+          "originalNumber": "1438",
+          "pdfPage": 44,
+          "bookPage": "269",
+          "solutionPdfPage": 44,
+          "direction": "Synonym",
+          "questionText": "RIGOROUS",
+          "targetWord": "RIGOROUS",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "powerful" },
+            { "key": "b", "text": "severe" },
+            { "key": "c", "text": "strong" },
+            { "key": "d", "text": "violent" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Q.1439 is omitted in original book; numbering jumps directly from Q.1438 (Book p. 269 / PDF p. 44R) to Q.1440 (Book p. 270 / PDF p. 45L).",
+          "solutionTable": [
+            { "word": "Rigorous", "meaning": "কঠোর; প্রচণ্ড; তীব্র (আচরণ সম্পর্কিত)", "synonym": "" },
+            { "word": "Violent", "meaning": "প্রচণ্ড; হিংস্র (আচরণ সম্পর্কিত)", "synonym": "" },
+            { "word": "Severe", "meaning": "কড়া; কঠোর; তীব্র; প্রবল (এটা সাধারণত আবহাওয়া; রোগ ইত্যাদির ক্ষেত্রে ব্যবহৃত হয়)", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1440",
+          "originalNumber": "1440",
+          "pdfPage": 45,
+          "bookPage": "270",
+          "solutionPdfPage": 45,
+          "direction": "Synonym",
+          "questionText": "HAZARDOUS",
+          "targetWord": "HAZARDOUS",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "haphazard" },
+            { "key": "b", "text": "dangerous" },
+            { "key": "c", "text": "horrible" },
+            { "key": "d", "text": "tiresome" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Q.1439 is omitted in original book; numbering jumps directly from Q.1438 (Book p. 269) to Q.1440 (Book p. 270).",
+          "solutionTable": [
+            { "word": "Hazardous", "meaning": "ঝুঁকিপূর্ণ", "synonym": "" },
+            { "word": "Haphazard", "meaning": "বিশৃঙ্খল; পরিকল্পনাহীন; এলোমেলো", "synonym": "" },
+            { "word": "Horrible", "meaning": "বীভৎস; ভয়ানক; ভয়াবহ", "synonym": "" },
+            { "word": "Dangerous", "meaning": "বিপদজ্জনক; ঝুঁকিপূর্ণ", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1441",
+          "originalNumber": "1441",
+          "pdfPage": 45,
+          "bookPage": "270",
+          "solutionPdfPage": 45,
+          "direction": "Synonym",
+          "questionText": "COMPLACENT",
+          "targetWord": "COMPLACENT",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "self-satisfied" },
+            { "key": "b", "text": "pessimistic" },
+            { "key": "c", "text": "ecstatic" },
+            { "key": "d", "text": "tolerable" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Complacent", "meaning": "আত্মতুষ্ট; পরিতৃপ্ত", "synonym": "" },
+            { "word": "Self-satisfied", "meaning": "আত্মতুষ্ট", "synonym": "" },
+            { "word": "Pessimistic", "meaning": "হতাশাপ্রবণ; দুঃখবাদী", "synonym": "" },
+            { "word": "Tolerable", "meaning": "সহনীয়", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1442",
+          "originalNumber": "1442",
+          "pdfPage": 45,
+          "bookPage": "270",
+          "solutionPdfPage": 45,
+          "direction": "Synonym",
+          "questionText": "INTREPID",
+          "targetWord": "INTREPID",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "bold" },
+            { "key": "b", "text": "timid" },
+            { "key": "c", "text": "vigorous" },
+            { "key": "d", "text": "coy" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Intrepid", "meaning": "অকুতোভয়; শঙ্কাহীন", "synonym": "" },
+            { "word": "Bold", "meaning": "সাহসী; দুর্দান্ত", "synonym": "" },
+            { "word": "Timid", "meaning": "ভীরু; লাজুক; মুখচোরা", "synonym": "" },
+            { "word": "Vigorous", "meaning": "বলিষ্ঠ; বলবান; প্রবল", "synonym": "" },
+            { "word": "Coy", "meaning": "লাজুক; অতি-বিনয়ী; কপট-বিনয়ী", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        }
+      ]
+    },
+    {
+      "examIndex": "b3-e4",
+      "originalHeading": "City Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "City Bank Ltd. Probationary Officer – 2016",
+      "organization": "City Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bankType": "private_bank",
+      "pdfPages": [45, 46, 47, 48],
+      "bookPages": ["270", "271", "272", "273", "274", "275", "276"],
+      "questions": [
+        {
+          "uniqueKey": "b3-q1443",
+          "originalNumber": "1443",
+          "pdfPage": 45,
+          "bookPage": "270",
+          "solutionPdfPage": 45,
+          "direction": "Fill in the Blank (Vocabulary Based)\nএই প্রশ্নগুলোতে শূন্যস্থানের মাধ্যমে আপনার Vocabulary জ্ঞানকে পরীক্ষা করা হচ্ছে। এই প্রশ্নগুলোতে সরাসরি শব্দের অর্থ যেমন পরীক্ষা করা হয়, ঠিক তেমনি বিভিন্ন Idiom & Phrase এবং Appropriate Preposition ও পরীক্ষা করা হয় - যা মুখস্ত না থাকলে উত্তর করা সম্ভব নয়। তাই Vocabulary জানা আপনার জন্য আবশ্যক ।",
+          "questionText": "People _____ to work hard when you _____ certain conditions on them.",
+          "targetWord": "refuse, impose",
+          "questionType": "double_blank",
+          "options": [
+            { "key": "a", "text": "tend, refrain" },
+            { "key": "b", "text": "refuse, impose" },
+            { "key": "c", "text": "try, invoke" },
+            { "key": "d", "text": "strive, place" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Tend", "meaning": "প্রবণতা দেখানো; কোনো বিশেষ দিকে ঝোঁকা", "synonym": "" },
+            { "word": "Refrain", "meaning": "বিরত থাকা; নিরস্ত হওয়া", "synonym": "" },
+            { "word": "Refuse", "meaning": "অস্বীকার করা", "synonym": "" },
+            { "word": "Impose", "meaning": "চাপিয়ে দেওয়া", "synonym": "" },
+            { "word": "Try", "meaning": "চেষ্টা করা", "synonym": "" },
+            { "word": "Invoke", "meaning": "আহ্বান করা", "synonym": "" },
+            { "word": "Strive", "meaning": "প্রাণপণে চেষ্টা করা; চেষ্টা করা", "synonym": "" },
+            { "word": "Place", "meaning": "স্থাপন করা; রাখা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ লোকে কঠোর পরিশ্রম করতে অস্বীকার করে, যখন তুমি তাদের উপর কিছু শর্ত চাপিয়ে দাও ।"
+        },
+        {
+          "uniqueKey": "b3-q1444",
+          "originalNumber": "1444",
+          "pdfPage": 45,
+          "bookPage": "270",
+          "solutionPdfPage": 45,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "_____ my better judgment, I _____ your terms of contract.",
+          "targetWord": "against, accept",
+          "questionType": "double_blank",
+          "options": [
+            { "key": "a", "text": "despite, choose" },
+            { "key": "b", "text": "with, allow" },
+            { "key": "c", "text": "against, accept" },
+            { "key": "d", "text": "in accordance with, acknowledge" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "Stem, options, and answer key appear on Book p. 270 (PDF p. 45L); S: solution table and prose appear on Book p. 271 (PDF p. 45R).",
+          "solutionTable": [
+            { "word": "Despite", "meaning": "(কিছু) সত্ত্বেও", "synonym": "" },
+            { "word": "Terms of contract", "meaning": "চুক্তির শর্তাবলী", "synonym": "" },
+            { "word": "Against", "meaning": "বিরুদ্ধে; বিপক্ষে; প্রতিকূলে", "synonym": "" },
+            { "word": "Accept", "meaning": "গ্রহণ করা; একমত হওয়া; রাজি হওয়া", "synonym": "" },
+            { "word": "In accordance with", "meaning": "অনুযায়ী", "synonym": "" },
+            { "word": "Acknowledge", "meaning": "স্বীকার করা; প্রাপ্তি স্বীকার করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ বুদ্ধিমানের কাজ হবে না জেনেও আমি তোমার চুক্তির শর্তগুলো মেনে নিচ্ছি ।"
+        },
+        {
+          "uniqueKey": "b3-q1445",
+          "originalNumber": "1445",
+          "pdfPage": 45,
+          "bookPage": "271",
+          "solutionPdfPage": 45,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "The situation can only be _____ by _____ handling the parties involved.",
+          "targetWord": "managed, tactfully",
+          "questionType": "double_blank",
+          "options": [
+            { "key": "a", "text": "handled, properly" },
+            { "key": "b", "text": "settled, emphatically" },
+            { "key": "c", "text": "resolved, carefully" },
+            { "key": "d", "text": "managed, tactfully" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Handle", "meaning": "সামলানো", "synonym": "" },
+            { "word": "Properly", "meaning": "উপযুক্ত; সঠিকভাবে; যথোচিত", "synonym": "" },
+            { "word": "Settle", "meaning": "মীমাংসা/নিষ্পত্তি করা", "synonym": "" },
+            { "word": "Emphatically", "meaning": "জোরালোভাবে", "synonym": "" },
+            { "word": "Resolve", "meaning": "সমস্যা সমাধান করা", "synonym": "" },
+            { "word": "Carefully", "meaning": "সযত্নে; সতর্কভাবে", "synonym": "" },
+            { "word": "Manage", "meaning": "নিয়ন্ত্রণ করা; বশে আনা", "synonym": "" },
+            { "word": "Tactfully", "meaning": "কৌশলে; বিচক্ষণতার সঙ্গে", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ সংশ্লিষ্ট দলগুলোকে কৌশলে সামলানোর দ্বারাই কেবল পরিস্থিতিটি নিয়ন্ত্রণ করা যেতে পারে ।"
+        },
+        {
+          "uniqueKey": "b3-q1446",
+          "originalNumber": "1446",
+          "pdfPage": 45,
+          "bookPage": "271",
+          "solutionPdfPage": 45,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "It is not necessarily your opponent, but rather, your own actions that _____ your reputation.",
+          "targetWord": "blemishes",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "blemishes" },
+            { "key": "b", "text": "affects" },
+            { "key": "c", "text": "highlights" },
+            { "key": "d", "text": "changes" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Rather", "meaning": "বরং; বরঞ্চ", "synonym": "" },
+            { "word": "Opponent", "meaning": "প্রতিপক্ষ; প্রতিদ্বন্দ্বী; বিরোধী", "synonym": "" },
+            { "word": "Blemish", "meaning": "দাগ বা ত্রুটি; নৈতিক ত্রুটি; দোষ বা কলঙ্ক", "synonym": "" },
+            { "word": "Affect", "meaning": "প্রভাবিত করা; ক্ষতিগ্রস্ত করা", "synonym": "" },
+            { "word": "Highlight", "meaning": "ফুটিয়ে তোলা", "synonym": "" },
+            { "word": "Change", "meaning": "পরিবর্তন করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ আবশ্যকীয়ভাবে তোমার বিরোধী লোকজন নয়, বরং তোমার নিজের কর্মই তোমার খ্যাতিকে বিনষ্ট করে ।"
+        },
+        {
+          "uniqueKey": "b3-q1447",
+          "originalNumber": "1447",
+          "pdfPage": 45,
+          "bookPage": "271",
+          "solutionPdfPage": 45,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "A lot of times people's superiority complex is a result of one's _____.",
+          "targetWord": "arrogance",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "pride" },
+            { "key": "b", "text": "arrogance" },
+            { "key": "c", "text": "ineptitude" },
+            { "key": "d", "text": "caliber" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Superiority complex", "meaning": "নিজেকে অন্যের থেকে বড় মনে করা", "synonym": "" },
+            { "word": "Arrogance", "meaning": "ঔদ্ধত্য; অহংকার", "synonym": "" },
+            { "word": "Ineptitude", "meaning": "অপটুতা; অযোগ্যতা", "synonym": "" },
+            { "word": "Caliber", "meaning": "ধীশক্তি; চরিত্রশক্তি", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ অনেক সময় মানুষ যে নিজেকে অন্যের থেকে বড় মনে করে সেটা আসে তাদের ঔদ্ধত্যপূর্ণ আচরণ থেকে ।"
+        },
+        {
+          "uniqueKey": "b3-q1448",
+          "originalNumber": "1448",
+          "pdfPage": 45,
+          "bookPage": "271",
+          "solutionPdfPage": 45,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "It is yet to be ingrained in people who are _____, to believe that all men are equal and we must not discriminate on account of race, color, and creed.",
+          "targetWord": "narrow-minded",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "democratic" },
+            { "key": "b", "text": "narrow-minded" },
+            { "key": "c", "text": "intolerant" },
+            { "key": "d", "text": "sensitive" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Ingrained", "meaning": "শক্তভাবে গেড়ে বসা", "synonym": "" },
+            { "word": "Race", "meaning": "জাতি", "synonym": "" },
+            { "word": "Democratic", "meaning": "গণতান্ত্রিক", "synonym": "" },
+            { "word": "Narrow-minded", "meaning": "সঙ্কীর্ণমনা; সঙ্কীর্ণচিত্ত", "synonym": "" },
+            { "word": "Intolerant", "meaning": "অসহিষ্ণু; অসহনশীল", "synonym": "" },
+            { "word": "Sensitive", "meaning": "স্পর্শকাতর", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ \"সকল মানুষই সমান এবং জাতি, বর্ণ ও বিশ্বাসের কারণে কারো সাথে বৈষম্য করব না\" -এই বিশ্বাস বা ধারণা সংকীর্ণমনা মানুষের মধ্যে এখনো শক্তভাবে গেড়ে বসেনি ।"
+        },
+        {
+          "uniqueKey": "b3-q1449",
+          "originalNumber": "1449",
+          "pdfPage": 46,
+          "bookPage": "272",
+          "solutionPdfPage": 46,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "In the informal hearing, we did even not stand a chance in the face of the _____ lie he told.",
+          "targetWord": "blatant",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "blatant" },
+            { "key": "b", "text": "unashamed" },
+            { "key": "c", "text": "plausible" },
+            { "key": "d", "text": "convincing" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "Stem prints 'did even not stand'.",
+          "solutionTable": [
+            { "word": "Informal", "meaning": "অনানুষ্ঠানিক", "synonym": "" },
+            { "word": "Blatant", "meaning": "স্পষ্ট; জাজ্বল্যমান", "synonym": "" },
+            { "word": "Plausible", "meaning": "আপাতদৃষ্টিতে যথার্থ বা যুক্তিসঙ্গত", "synonym": "" },
+            { "word": "Convincing", "meaning": "বিশ্বাসযোগ্য; দৃঢ় প্রত্যয় উৎপাদক", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ অনানুষ্ঠানিক শুনানিতে সে যে স্পষ্ট মিথ্যাচার করেছিল তার মোকাবেলায় আমাদের সাফল্যের কোন সম্ভাবনাই ছিলো না ।"
+        },
+        {
+          "uniqueKey": "b3-q1450",
+          "originalNumber": "1450",
+          "pdfPage": 46,
+          "bookPage": "272",
+          "solutionPdfPage": 46,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "Despite the _____ of many critiques, many writers believe the current music culture is a means of _____ the different emotions of the contemporary society.",
+          "targetWord": "criticism, unlocking",
+          "questionType": "double_blank",
+          "options": [
+            { "key": "a", "text": "skepticism, deciphering" },
+            { "key": "b", "text": "antipathy, identifying" },
+            { "key": "c", "text": "criticism, unlocking" },
+            { "key": "d", "text": "enthusiasm, evaluating" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Skepticism", "meaning": "সন্দেহপ্রবণতা", "synonym": "" },
+            { "word": "Decipher", "meaning": "মর্ম উদ্ধার করা", "synonym": "" },
+            { "word": "Antipathy", "meaning": "পারস্পরিক বিদ্বেষ", "synonym": "" },
+            { "word": "Identify", "meaning": "শনাক্ত/ চিহ্নিত করা", "synonym": "" },
+            { "word": "Criticism", "meaning": "শিল্প-সাহিত্য সমালোচনা; খুঁতসন্ধান", "synonym": "" },
+            { "word": "Unlock", "meaning": "উন্মোচন করা; তালা খোলা", "synonym": "" },
+            { "word": "Enthusiasm", "meaning": "প্রবল উৎসাহ", "synonym": "" },
+            { "word": "Evaluate", "meaning": "মূল্যায়ন করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ অনেক সমালোচনামূলক নিবন্ধের সমালোচনা সত্ত্বেও অনেক লেখক বিশ্বাস করেন বর্তমান সঙ্গীত সংস্কৃতি হচ্ছে সমসাময়িক সমাজের বিভিন্ন আবেগকে উন্মোচন করার একটি উপায় ।"
+        },
+        {
+          "uniqueKey": "b3-q1451",
+          "originalNumber": "1451",
+          "pdfPage": 46,
+          "bookPage": "272",
+          "solutionPdfPage": 46,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "One can hardly expect a plan for contingencies, from one with such _____ outlook.",
+          "targetWord": "archaic",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "diverse" },
+            { "key": "b", "text": "varied" },
+            { "key": "c", "text": "pedantic" },
+            { "key": "d", "text": "archaic" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Diverse", "meaning": "নানা রকম; বিভিন্ন; একাধিক", "synonym": "" },
+            { "word": "Varied", "meaning": "বিচিত্র; বিবিধ", "synonym": "" },
+            { "word": "Pedantic", "meaning": "পণ্ডিতি মনোভাবসুলভ", "synonym": "" },
+            { "word": "Archaic", "meaning": "প্রাচীন; সেকেলে", "synonym": "" },
+            { "word": "Contingency", "meaning": "আকস্মিক ঘটনা; অনিশ্চিত সম্ভাবনা", "synonym": "" },
+            { "word": "Outlook", "meaning": "দৃষ্টিভঙ্গি", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ এমন সেকেলে দৃষ্টিভঙ্গির অধিকারী একজন ব্যক্তির নিকট হতে কোন ব্যক্তি আকস্মিক ঘটনা মোকাবেলার জন্য কোন পরিকল্পনার কথা প্রত্যাশা করতে পারে না বললেই চলে ।"
+        },
+        {
+          "uniqueKey": "b3-q1452",
+          "originalNumber": "1452",
+          "pdfPage": 46,
+          "bookPage": "272",
+          "solutionPdfPage": 46,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "It is only your _____ belief that your plan alone will succeed!",
+          "targetWord": "presumptuous",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "optimistic" },
+            { "key": "b", "text": "presumptuous" },
+            { "key": "c", "text": "accepted" },
+            { "key": "d", "text": "religious" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Optimistic", "meaning": "আশাবাদী", "synonym": "" },
+            { "word": "Presumptuous", "meaning": "ঔদ্ধত্যপূর্ণ", "synonym": "" },
+            { "word": "Accept", "meaning": "একমত হওয়া; গ্রহণ করতে সম্মত হওয়া", "synonym": "" },
+            { "word": "Religious", "meaning": "ধার্মিক; ধর্মনিষ্ঠ", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ এটা শুধুমাত্র তোমার ঔদ্ধত্যপূর্ণ বিশ্বাস শুধু যে তোমার পরিকল্পনাটা সফল হবে ।"
+        },
+        {
+          "uniqueKey": "b3-q1453",
+          "originalNumber": "1453",
+          "pdfPage": 46,
+          "bookPage": "272",
+          "solutionPdfPage": 46,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "All the branch managers of different locations came prepared on _____ from the regional head about the meeting.",
+          "targetWord": "requirement",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "explanation" },
+            { "key": "b", "text": "intimation" },
+            { "key": "c", "text": "account" },
+            { "key": "d", "text": "requirement" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Stem, options, and answer key appear on Book p. 272 (PDF p. 46L); S: solution table and prose appear on Book p. 273 (PDF p. 46R).",
+          "solutionTable": [
+            { "word": "Explanation", "meaning": "ব্যাখ্যা; কৈফিয়ত", "synonym": "" },
+            { "word": "Intimation", "meaning": "সংবাদ; ইঙ্গিত; বিজ্ঞপ্তি", "synonym": "" },
+            { "word": "Requirement", "meaning": "প্রয়োজন", "synonym": "" },
+            { "word": "Prepared", "meaning": "প্রস্তুত", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ মিটিং সম্পর্কে আঞ্চলিক প্রধানের নিকট হতে প্রয়োজনীয় বিভিন্ন বিষয়ের উপর প্রস্তুত হয়ে বিভিন্ন স্থানের সকল ব্রাঞ্চ ম্যানেজারেরা এসেছিল ।"
+        },
+        {
+          "uniqueKey": "b3-q1454",
+          "originalNumber": "1454",
+          "pdfPage": 46,
+          "bookPage": "273",
+          "solutionPdfPage": 46,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "It is _____ to see the privileged, well-housed and well-fed, criticizing the needs of the poor.",
+          "targetWord": "preposterous",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "preposterous" },
+            { "key": "b", "text": "wondrous" },
+            { "key": "c", "text": "critical" },
+            { "key": "d", "text": "unusual" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Preposterous", "meaning": "সম্পূর্ণ অযৌক্তিক; উদ্ভট; অসম্ভব", "synonym": "" },
+            { "word": "Wondrous", "meaning": "বিস্ময়কর", "synonym": "" },
+            { "word": "Critical", "meaning": "সঙ্কটপূর্ণ; সমালোচনামূলক", "synonym": "" },
+            { "word": "Unusual", "meaning": "অস্বাভাবিক; অদ্ভুত", "synonym": "" },
+            { "word": "Privileged", "meaning": "বিশেষাধিকার প্রাপ্ত", "synonym": "" },
+            { "word": "Criticize", "meaning": "সমালোচনা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ দরিদ্র লোকদের চাহিদা নিয়ে কথা বলার সময় বিশেষ সুবিধা প্রাপ্ত, ভালো বাসায় বসবাসকারী এবং ভালো খাবার খায় এমন ব্যক্তিদের সমালোচনা করাটা খুবই অযৌক্তিক"
+        },
+        {
+          "uniqueKey": "b3-q1455",
+          "originalNumber": "1455",
+          "pdfPage": 46,
+          "bookPage": "273",
+          "solutionPdfPage": 46,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "The committee needs to take action on the extent of his verbal abuse; for which he had already been _____ many times before.",
+          "targetWord": "admonished",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "reminded" },
+            { "key": "b", "text": "admonished" },
+            { "key": "c", "text": "told" },
+            { "key": "d", "text": "notified" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Remind", "meaning": "মনে করিয়ে দেওয়া; স্মরণ করানো", "synonym": "" },
+            { "word": "Admonish", "meaning": "সতর্ক করে দেওয়া; তিরস্কার করা", "synonym": "" },
+            { "word": "Notify", "meaning": "অবহিত; বিজ্ঞপ্তি দেওয়া; জানানো", "synonym": "" },
+            { "word": "Extent", "meaning": "পরিমাণ; মাত্রা", "synonym": "" },
+            { "word": "Abuse", "meaning": "গালাগালি", "synonym": "" },
+            { "word": "Take action", "meaning": "শাস্তিমূলক ব্যবস্থা নেওয়া", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ তার মুখের গালিগালাজপূর্ণ কথাবার্তার মাত্রার উপর কমিটির শাস্তিমূলক ব্যবস্থা গ্রহণ করা প্রয়োজন হয়ে পড়েছে, যে জন্য তাকে ইতোমধ্যে পূর্বে বহুবার সতর্ক করে দেয়া হয়েছিল ।"
+        },
+        {
+          "uniqueKey": "b3-q1456",
+          "originalNumber": "1456",
+          "pdfPage": 46,
+          "bookPage": "273",
+          "solutionPdfPage": 46,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "It was a _____ moment when the entire nation acknowledged the sacrifice of the fighters of the Liberation War.",
+          "targetWord": "historic",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "crucial" },
+            { "key": "b", "text": "historic" },
+            { "key": "c", "text": "subtle" },
+            { "key": "d", "text": "poignant" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Crucial", "meaning": "অত্যন্ত গুরুত্বপূর্ণ; সঙ্কটপূর্ণ; মীমাংসাসূচক", "synonym": "" },
+            { "word": "Historic", "meaning": "ঐতিহাসিক; ইতিহাসপ্রসিদ্ধ", "synonym": "" },
+            { "word": "Subtle", "meaning": "সূক্ষ্ম; অতিসূক্ষ্ম; নিগূঢ়", "synonym": "" },
+            { "word": "Poignant", "meaning": "তীক্ষ্ণ; মর্মভেদী", "synonym": "" },
+            { "word": "Entire", "meaning": "সমগ্র; সম্পূর্ণ", "synonym": "" },
+            { "word": "Sacrifice", "meaning": "ত্যাগ", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ এটি ছিল একটি ঐতিহাসিক মুহূর্ত যখন সমগ্র জাতি স্বাধীনতা যুদ্ধের যোদ্ধাদের ত্যাগের স্বীকৃতি দিয়েছিল ।"
+        },
+        {
+          "uniqueKey": "b3-q1457",
+          "originalNumber": "1457",
+          "pdfPage": 46,
+          "bookPage": "273",
+          "solutionPdfPage": 46,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "The traditional method of rice cultivation leads _____ a yield _____ about 700 kg./acre of Amon paddy.",
+          "targetWord": "to; of",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "to; for" },
+            { "key": "b", "text": "to; of" },
+            { "key": "c", "text": "on; of" },
+            { "key": "d", "text": "for; of" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Lead to – কোনো কিছু ঘটানো ।\nবাক্যের অর্থঃ চাল চাষের প্রচলিত পদ্ধতিতে প্রতি একরে প্রায় ৭০০ কেজি আমন ধান উৎপাদন করে ।"
+        },
+        {
+          "uniqueKey": "b3-q1458",
+          "originalNumber": "1458",
+          "pdfPage": 47,
+          "bookPage": "274",
+          "solutionPdfPage": 47,
+          "direction": "Sentence Based Synonym",
+          "questionText": "There is no reason for you to chide him over such a small issue!",
+          "targetWord": "chide",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "attack" },
+            { "key": "b", "text": "loathe" },
+            { "key": "c", "text": "reprimand" },
+            { "key": "d", "text": "help" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Chide", "meaning": "বকা দেয়া; তিরস্কার করা", "synonym": "" },
+            { "word": "Loathe", "meaning": "প্রচণ্ড ঘৃণা করা; অপছন্দ করা", "synonym": "" },
+            { "word": "Reprimand", "meaning": "কঠোর তিরস্কার করা", "synonym": "" },
+            { "word": "Reason", "meaning": "কারণ; হেতু", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ এরকম ছোটখাটো বিষয়ের উপর তোমার তাকে তিরস্কার করার কোনো যুক্তিই হয় না ।"
+        },
+        {
+          "uniqueKey": "b3-q1459",
+          "originalNumber": "1459",
+          "pdfPage": 47,
+          "bookPage": "274",
+          "solutionPdfPage": 47,
+          "direction": "Sentence Based Synonym",
+          "questionText": "Contrary to our initial fear that the impact of the project would be disastrous, we now have reason to believe that this will have salutary effects.",
+          "targetWord": "salutary",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "confounded" },
+            { "key": "b", "text": "beneficial" },
+            { "key": "c", "text": "surprising" },
+            { "key": "d", "text": "negative" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Confounded", "meaning": "বিভ্রান্ত; হতবুদ্ধি; বিস্মিত", "synonym": "" },
+            { "word": "Beneficial", "meaning": "লাভজনক; মঙ্গলকর; উপকারী", "synonym": "" },
+            { "word": "Surprising", "meaning": "বিস্ময়কর", "synonym": "" },
+            { "word": "Disastrous", "meaning": "দুর্ভাগ্যজনক; বিপর্যয়কারী", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ প্রকল্পটির প্রভাব ধ্বংসাত্মক হতে পারে আমাদের এই প্রাথমিক আশঙ্কার বিপরীতে আমাদের এখন বিশ্বাস করার যথেষ্ট কারণ রয়েছে যে এটা উপকারী ফলাফল নিয়ে আসবে ।"
+        },
+        {
+          "uniqueKey": "b3-q1460",
+          "originalNumber": "1460",
+          "pdfPage": 47,
+          "bookPage": "274",
+          "solutionPdfPage": 47,
+          "direction": "Sentence Based Synonym",
+          "questionText": "I understand if you cannot help; but to impede, that's just deplorable!",
+          "targetWord": "impede",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "officiate" },
+            { "key": "b", "text": "postpone" },
+            { "key": "c", "text": "delay" },
+            { "key": "d", "text": "hinder" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Impede", "meaning": "বাধা দেয়া", "synonym": "" },
+            { "word": "Deplorable", "meaning": "শোচনীয়", "synonym": "" },
+            { "word": "Postpone", "meaning": "মুলতবি করা; স্থগিত করা", "synonym": "" },
+            { "word": "Hinder", "meaning": "ব্যাহত/বিঘ্নিত/বিলম্বিত করা", "synonym": "" },
+            { "word": "Officiate", "meaning": "কোনো অফিস বা পদের সঙ্গে সংশ্লিষ্ট থেকে দায়িত্ব পালন করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ আমি বুঝতে পারছি যে তুমি যদি বাধা দেওয়া ব্যতীত সাহায্য করতে না পারো, তবে সেটা হবে কেবলই নিন্দনীয় কাজ ।"
+        },
+        {
+          "uniqueKey": "b3-q1461",
+          "originalNumber": "1461",
+          "pdfPage": 47,
+          "bookPage": "274",
+          "solutionPdfPage": 47,
+          "direction": "Sentence Based Synonym",
+          "questionText": "When you see the problem from both perspectives, you'll find yourself quite ambivalent about the solution - no longer willing to accept the seemingly obvious.",
+          "targetWord": "ambivalent",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "Decided" },
+            { "key": "b", "text": "hesitant" },
+            { "key": "c", "text": "ready" },
+            { "key": "d", "text": "sure" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Decide", "meaning": "সিদ্ধান্ত নেয়া", "synonym": "" },
+            { "word": "Hesitant", "meaning": "দ্বিধাগ্রস্ত", "synonym": "" },
+            { "word": "Ambivalent", "meaning": "দ্বিধাগ্রস্ত; অনিশ্চিত", "synonym": "" },
+            { "word": "Seemingly", "meaning": "আপাতদৃষ্টিতে", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ যখন আপনি সমস্যাটিকে উভয় দৃষ্টিকোণ থেকেই দেখবেন, তখন আপনি সমাধানের ব্যাপারে নিজেকে অনেকটা অনিশ্চিত অবস্থায় দেখবেন - আপনি আপাতদৃষ্টিতে স্পষ্ট কোন কিছুকে গ্রহণ করতে আর ইচ্ছুক হবেন না ।"
+        },
+        {
+          "uniqueKey": "b3-q1462",
+          "originalNumber": "1462",
+          "pdfPage": 47,
+          "bookPage": "274",
+          "solutionPdfPage": 47,
+          "direction": "Sentence Based Synonym",
+          "questionText": "He sure is a superb swordsman, parrying blows with dexterity.",
+          "targetWord": "parrying",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "dodging" },
+            { "key": "b", "text": "sending" },
+            { "key": "c", "text": "making" },
+            { "key": "d", "text": "using" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "Stem, options, and answer key appear on Book p. 274 (PDF p. 47L); S: solution table and prose appear on Book p. 275 (PDF p. 47R).",
+          "solutionTable": [
+            { "word": "Parry", "meaning": "ঠেকানো বা এড়িয়ে যাওয়া", "synonym": "" },
+            { "word": "Dodge", "meaning": "এড়িয়ে যাওয়া", "synonym": "" },
+            { "word": "Superb", "meaning": "চমৎকার", "synonym": "" },
+            { "word": "Dexterity", "meaning": "দক্ষতা; নিপুণতা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ সে নিশ্চয়ই একজন চমৎকার তলোয়ারবিদ, যিনি দক্ষতার সাথে আঘাতগুলোকে মোকাবেলা করেন ।"
+        },
+        {
+          "uniqueKey": "b3-q1463",
+          "originalNumber": "1463",
+          "pdfPage": 47,
+          "bookPage": "275",
+          "solutionPdfPage": 47,
+          "direction": "Sentence Based Antonym",
+          "questionText": "The total damage on account of the flood is an astounding figure.",
+          "targetWord": "astounding",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "astonishing" },
+            { "key": "b", "text": "significant" },
+            { "key": "c", "text": "puny" },
+            { "key": "d", "text": "absolute" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Astonishing", "meaning": "বিস্ময়কর; অদ্ভুত", "synonym": "" },
+            { "word": "Significant", "meaning": "গুরুত্বপূর্ণ", "synonym": "" },
+            { "word": "Puny", "meaning": "ছোট; ক্ষুদ্র", "synonym": "" },
+            { "word": "Absolute", "meaning": "চরম", "synonym": "" },
+            { "word": "Astounding", "meaning": "বিস্ময়কর", "synonym": "" },
+            { "word": "Damage", "meaning": "ক্ষতি; হানি; লোকসান", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ বন্যার কারণে ক্ষতির মোট পরিমাণ হয় একটা বিস্ময়কর অংকের ।"
+        },
+        {
+          "uniqueKey": "b3-q1464",
+          "originalNumber": "1464",
+          "pdfPage": 47,
+          "bookPage": "275",
+          "solutionPdfPage": 47,
+          "direction": "Sentence Based Antonym",
+          "questionText": "The sole purpose of learning to fight is for you to be able to thwart a blow.",
+          "targetWord": "thwart",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "impede" },
+            { "key": "b", "text": "exonerate" },
+            { "key": "c", "text": "stop" },
+            { "key": "d", "text": "attract" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Impede", "meaning": "ব্যাহত করা", "synonym": "" },
+            { "word": "Exonerate", "meaning": "(অভিযোগাদি হতে) মুক্তি দেয়া", "synonym": "" },
+            { "word": "Sole", "meaning": "একমাত্র", "synonym": "" },
+            { "word": "Blow", "meaning": "আঘাত", "synonym": "" },
+            { "word": "Thwart", "meaning": "প্রতিহত করা; বাধা দেওয়া", "synonym": "" },
+            { "word": "Able", "meaning": "সক্ষম", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ তোমার জন্য লড়াই করতে শেখার একমাত্র উদ্দেশ্য হলো তোমার নিজেকে আঘাত প্রতিহত করতে সক্ষম করে তোলা ।"
+        },
+        {
+          "uniqueKey": "b3-q1465",
+          "originalNumber": "1465",
+          "pdfPage": 47,
+          "bookPage": "275",
+          "solutionPdfPage": 47,
+          "direction": "Sentence Based Antonym",
+          "questionText": "He is an avid reader and has recently purchased a lot of books.",
+          "targetWord": "avid",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "ardent" },
+            { "key": "b", "text": "apathetic" },
+            { "key": "c", "text": "keen" },
+            { "key": "d", "text": "solitary" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Avid", "meaning": "উৎসুক", "synonym": "" },
+            { "word": "Purchase", "meaning": "ক্রয় করা; কেনা", "synonym": "" },
+            { "word": "Ardent", "meaning": "উৎসাহী", "synonym": "" },
+            { "word": "Apathetic", "meaning": "আগ্রহহীন", "synonym": "" },
+            { "word": "Keen", "meaning": "আগ্রহী", "synonym": "" },
+            { "word": "Solitary", "meaning": "একাকী; নিঃসঙ্গ", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ সে একজন উৎসুক পাঠক এবং ইদানিং প্রচুর বই কিনেছে ।"
+        },
+        {
+          "uniqueKey": "b3-q1466",
+          "originalNumber": "1466",
+          "pdfPage": 47,
+          "bookPage": "275",
+          "solutionPdfPage": 47,
+          "direction": "Sentence Based Antonym",
+          "questionText": "The houses on this side of the road are more shabby than those in the other side.",
+          "targetWord": "shabby",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "elegant" },
+            { "key": "b", "text": "tattered" },
+            { "key": "c", "text": "poor" },
+            { "key": "d", "text": "sleek" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Shabby", "meaning": "জীর্ণ; নোংরা", "synonym": "" },
+            { "word": "Elegant", "meaning": "রুচিশীল; অভিজাত", "synonym": "" },
+            { "word": "Tattered", "meaning": "(বস্ত্র সম্পর্কে) জীর্ণ; ছিন্নভিন্ন", "synonym": "" },
+            { "word": "Sleek", "meaning": "নরম; মসৃণ ও চকচকে", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ রাস্তার এই পাশের বাড়িগুলো অন্য পাশের বাড়িগুলোর চাইতে বেশি নোংরা ।"
+        },
+        {
+          "uniqueKey": "b3-q1467",
+          "originalNumber": "1467",
+          "pdfPage": 48,
+          "bookPage": "276",
+          "solutionPdfPage": 48,
+          "direction": "Sentence Based Antonym",
+          "questionText": "Please make a thorough appraisal of the proposal.",
+          "targetWord": "thorough",
+          "questionType": "antonym",
+          "options": [
+            { "key": "a", "text": "detailed" },
+            { "key": "b", "text": "exhaustive" },
+            { "key": "c", "text": "exclusive" },
+            { "key": "d", "text": "hasty" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "Book prints 'ans. C' (exclusive), which is a misprint; the correct antonym of 'thorough' is d) 'hasty'.",
+          "solutionTable": [
+            { "word": "Detail", "meaning": "ক্ষুদ্র; খুঁটিনাটি; বিশেষ তথ্য বা উপাত্ত", "synonym": "" },
+            { "word": "Exhaustive", "meaning": "সম্পূর্ণ; পুঙ্খানুপুঙ্খ", "synonym": "" },
+            { "word": "Exclusive", "meaning": "একচেটিয়া", "synonym": "" },
+            { "word": "Hasty", "meaning": "ত্বরিত; চটজলদি; দ্রুত", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ দয়া করে প্রস্তাবটির একটি বিস্তারিত মূল্য বিচার কর ।"
+        }
+      ]
+    },
+    {
+      "examIndex": "b3-e5",
+      "originalHeading": "Dhaka Bank Ltd. Trainee Officer – 2016",
+      "normalizedExamName": "Dhaka Bank Ltd. Trainee Officer – 2016",
+      "organization": "Dhaka Bank Ltd.",
+      "position": "Trainee Officer",
+      "year": 2016,
+      "bankType": "private_bank",
+      "pdfPages": [48],
+      "bookPages": ["276", "277"],
+      "questions": [
+        {
+          "uniqueKey": "b3-q1468",
+          "originalNumber": "1468",
+          "pdfPage": 48,
+          "bookPage": "276",
+          "solutionPdfPage": 48,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "Safayet avoided going by car _____ purpose.",
+          "targetWord": "on",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "in" },
+            { "key": "b", "text": "for" },
+            { "key": "c", "text": "by" },
+            { "key": "d", "text": "on" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "On purpose – ইচ্ছাকৃতভাবে ।\nবাক্যের অর্থঃ Safayet ইচ্ছাকৃতভাবে গাড়িতে যাওয়া এড়িয়ে ছিল ।"
+        },
+        {
+          "uniqueKey": "b3-q1469",
+          "originalNumber": "1469",
+          "pdfPage": 48,
+          "bookPage": "276",
+          "solutionPdfPage": 48,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "The kid has learnt the poem _____ heart.",
+          "targetWord": "by",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "in" },
+            { "key": "b", "text": "with" },
+            { "key": "c", "text": "by" },
+            { "key": "d", "text": "within" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Learn by heart – মুখস্থ করে শেখা ।\nবাক্যের অর্থঃ শিশুটি মুখস্থ কবিতা করেছে ।"
+        },
+        {
+          "uniqueKey": "b3-q1470",
+          "originalNumber": "1470",
+          "pdfPage": 48,
+          "bookPage": "276",
+          "solutionPdfPage": 48,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "I prefer tea _____ coffee.",
+          "targetWord": "to",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "than" },
+            { "key": "b", "text": "for" },
+            { "key": "c", "text": "from" },
+            { "key": "d", "text": "to" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "বাক্যের অর্থঃ আমি কফির চেয়ে চা বেশি পছন্দ করি ।"
+        },
+        {
+          "uniqueKey": "b3-q1471",
+          "originalNumber": "1471",
+          "pdfPage": 48,
+          "bookPage": "276",
+          "solutionPdfPage": 48,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "Students should _____ the rules.",
+          "targetWord": "abide by",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "aim at" },
+            { "key": "b", "text": "abide by" },
+            { "key": "c", "text": "bask in" },
+            { "key": "d", "text": "cohort in" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Abide by – কোন নিয়ম মেনে চলা ।\nবাক্যের অর্থঃ ছাত্রদের উচিত নিয়মগুলো মেনে চলা ।"
+        },
+        {
+          "uniqueKey": "b3-q1472",
+          "originalNumber": "1472",
+          "pdfPage": 48,
+          "bookPage": "276",
+          "solutionPdfPage": 48,
+          "direction": "Word Meaning (Bangla – English)",
+          "questionText": "বহনযোগ্য-",
+          "targetWord": "portable",
+          "questionType": "meaning",
+          "options": [
+            { "key": "a", "text": "lack" },
+            { "key": "b", "text": "unwanted" },
+            { "key": "c", "text": "sharp" },
+            { "key": "d", "text": "portable" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Portable – বহনযোগ্য ।"
+        },
+        {
+          "uniqueKey": "b3-q1473",
+          "originalNumber": "1473",
+          "pdfPage": 48,
+          "bookPage": "277",
+          "solutionPdfPage": 48,
+          "direction": "Word Meaning (Bangla – English)",
+          "questionText": "জেদী",
+          "targetWord": "obstinate",
+          "questionType": "meaning",
+          "options": [
+            { "key": "a", "text": "obstinate" },
+            { "key": "b", "text": "obedient" },
+            { "key": "c", "text": "occult" },
+            { "key": "d", "text": "social" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Obstinate", "meaning": "জেদী", "synonym": "" },
+            { "word": "Obedient", "meaning": "বাধ্য", "synonym": "" },
+            { "word": "Occult", "meaning": "গুপ্ত; অতিপ্রাকৃত", "synonym": "" },
+            { "word": "Social", "meaning": "দলবদ্ধভাবে বাস করে এমন", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1474",
+          "originalNumber": "1474",
+          "pdfPage": 48,
+          "bookPage": "277",
+          "solutionPdfPage": 48,
+          "direction": "Word Meaning (Bangla – English)",
+          "questionText": "বিষাক্ত",
+          "targetWord": "toxic",
+          "questionType": "meaning",
+          "options": [
+            { "key": "a", "text": "tousle" },
+            { "key": "b", "text": "ugly" },
+            { "key": "c", "text": "toxic" },
+            { "key": "d", "text": "plethora" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Tousle", "meaning": "অগোছালো করা", "synonym": "" },
+            { "word": "Ugly", "meaning": "কুৎসিত", "synonym": "" },
+            { "word": "Toxic", "meaning": "বিষাক্ত", "synonym": "" },
+            { "word": "Plethora", "meaning": "প্রয়োজনের চেয়ে অত্যধিক পরিমাণ", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1475",
+          "originalNumber": "1475",
+          "pdfPage": 48,
+          "bookPage": "277",
+          "solutionPdfPage": 48,
+          "direction": "Word Meaning (Bangla – English)",
+          "questionText": "প্রতিনিধি",
+          "targetWord": "representative",
+          "questionType": "meaning",
+          "options": [
+            { "key": "a", "text": "commend" },
+            { "key": "b", "text": "representative" },
+            { "key": "c", "text": "angel" },
+            { "key": "d", "text": "brigade" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Commend", "meaning": "প্রশংসা করা", "synonym": "" },
+            { "word": "Representative", "meaning": "প্রতিনিধি", "synonym": "" },
+            { "word": "Angel", "meaning": "দেবদূত", "synonym": "" },
+            { "word": "Brigade", "meaning": "বিশেষ উদ্দেশ্যে গঠিত কোনো দল", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1476",
+          "originalNumber": "1476",
+          "pdfPage": 48,
+          "bookPage": "277",
+          "solutionPdfPage": 48,
+          "direction": "Word Meaning (Bangla – English)",
+          "questionText": "পর্যাপ্ত",
+          "targetWord": "adequate",
+          "questionType": "meaning",
+          "options": [
+            { "key": "a", "text": "lack" },
+            { "key": "b", "text": "unwanted" },
+            { "key": "c", "text": "sharp" },
+            { "key": "d", "text": "adequate" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Lack", "meaning": "অভাব ঘটা", "synonym": "" },
+            { "word": "Unwanted", "meaning": "অবাঞ্ছিত; অনাবশ্যক", "synonym": "" },
+            { "word": "Sharp", "meaning": "ধারালো; শাণিত; তীক্ষ্ণ", "synonym": "" },
+            { "word": "Adequate", "meaning": "পর্যাপ্ত", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        },
+        {
+          "uniqueKey": "b3-q1477",
+          "originalNumber": "1477",
+          "pdfPage": 48,
+          "bookPage": "277",
+          "solutionPdfPage": 48,
+          "direction": "Word Meaning (Bangla – English)",
+          "questionText": "প্রশিক্ষণ",
+          "targetWord": "training",
+          "questionType": "meaning",
+          "options": [
+            { "key": "a", "text": "invest" },
+            { "key": "b", "text": "meeting" },
+            { "key": "c", "text": "conservation" },
+            { "key": "d", "text": "training" },
+            { "key": "e", "text": "None of these" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "S: table defines 'Invest' as 'তদন্ত; অনুসন্ধান' (confusing 'invest' with 'investigate').",
+          "solutionTable": [
+            { "word": "Invest", "meaning": "তদন্ত; অনুসন্ধান", "synonym": "" },
+            { "word": "Meeting", "meaning": "সভা; সমাবেশ", "synonym": "" },
+            { "word": "Conservation", "meaning": "সংরক্ষণ", "synonym": "" },
+            { "word": "Training", "meaning": "প্রশিক্ষণ", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        }
+      ]
+    },
+    {
+      "examIndex": "b3-e6",
+      "originalHeading": "Modhumoti Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "Modhumoti Bank Ltd. Probationary Officer – 2016",
+      "organization": "Modhumoti Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bankType": "private_bank",
+      "pdfPages": [48, 49],
+      "bookPages": ["277", "278"],
+      "questions": [
+        {
+          "uniqueKey": "b3-q1478",
+          "originalNumber": "1478",
+          "pdfPage": 48,
+          "bookPage": "277",
+          "solutionPdfPage": 49,
+          "direction": "Analogy",
+          "questionText": "REQUEST: COMMAND::",
+          "targetWord": "REQUEST: COMMAND",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "propose : stipulate" },
+            { "key": "b", "text": "enlist : support" },
+            { "key": "c", "text": "relegate : consign" },
+            { "key": "d", "text": "volunteer : accept" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "Stem, options, and answer key appear on Book p. 277 (PDF p. 48R); S: solution table and prose appear on Book p. 278 (PDF p. 49L).",
+          "solutionTable": [
+            { "word": "Request", "meaning": "অনুরোধ", "synonym": "" },
+            { "word": "Command", "meaning": "আদেশ করা", "synonym": "" },
+            { "word": "Propose", "meaning": "প্রস্তাব করা", "synonym": "" },
+            { "word": "Stipulate", "meaning": "জোর দিয়ে বলা", "synonym": "" },
+            { "word": "Enlist", "meaning": "তালিকাবদ্ধ করা", "synonym": "" },
+            { "word": "Support", "meaning": "সমর্থন করা", "synonym": "" },
+            { "word": "Relegate", "meaning": "কাউকে নিম্ন পদে নামিয়ে দেয়া", "synonym": "" },
+            { "word": "Consign", "meaning": "কোনো কিছু কারো কাছে পাঠানো", "synonym": "" },
+            { "word": "Volunteer", "meaning": "স্বেচ্ছাসেবক", "synonym": "" },
+            { "word": "Accept", "meaning": "গ্রহণ করতে সম্মত হওয়া", "synonym": "" }
+          ],
+          "solutionExplanation": "Request এর বিপরীত Command এর সম্পর্ক যেমন, ঠিক তেমনি Propose এর বিপরীত Stipulate এর সম্পর্ক ।"
+        },
+        {
+          "uniqueKey": "b3-q1479",
+          "originalNumber": "1479",
+          "pdfPage": 49,
+          "bookPage": "278",
+          "solutionPdfPage": 49,
+          "direction": "Analogy",
+          "questionText": "RENOUNCE : PLEDGE::",
+          "targetWord": "RENOUNCE : PLEDGE",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "exculpate : victim" },
+            { "key": "b", "text": "desecrate : shrine" },
+            { "key": "c", "text": "redeem : honor" },
+            { "key": "d", "text": "rescind : order" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "S: table prints 'পারিপার্শ্বিক অবস্থা' (meaning of environment/vicinity) for 'Victim'.",
+          "solutionTable": [
+            { "word": "Renounce", "meaning": "(কোন দাবি) ছেড়ে দেয়া", "synonym": "" },
+            { "word": "Pledge", "meaning": "অঙ্গীকার", "synonym": "" },
+            { "word": "Exculpate", "meaning": "অভিযোগ থেকে নিষ্কৃতি দেয়া", "synonym": "" },
+            { "word": "Victim", "meaning": "পারিপার্শ্বিক অবস্থা", "synonym": "" },
+            { "word": "Desecrate", "meaning": "অপবিত্র করা", "synonym": "" },
+            { "word": "Shrine", "meaning": "তীর্থস্থান", "synonym": "" },
+            { "word": "Redeem", "meaning": "পুনরুদ্ধার করা", "synonym": "" },
+            { "word": "Honor", "meaning": "সম্মান দেখানো; শ্রদ্ধা করা", "synonym": "" },
+            { "word": "Rescind", "meaning": "চুক্তি বাতিল করা", "synonym": "" },
+            { "word": "Order", "meaning": "আদেশ", "synonym": "" }
+          ],
+          "solutionExplanation": "Pledge না রাখলে তাকে বলে Renounce. আর Order না রাখলে তাকে বলে Rescind."
+        },
+        {
+          "uniqueKey": "b3-q1480",
+          "originalNumber": "1480",
+          "pdfPage": 49,
+          "bookPage": "278",
+          "solutionPdfPage": 49,
+          "direction": "Analogy",
+          "questionText": "COWARD : CRAVEN::",
+          "targetWord": "COWARD : CRAVEN",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "liar : facetious" },
+            { "key": "b", "text": "dupe : gullible" },
+            { "key": "c", "text": "commentator : caustic" },
+            { "key": "d", "text": "judge : impartial" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Coward", "meaning": "ভীরু", "synonym": "" },
+            { "word": "Craven", "meaning": "অতিরিক্ত ভীরু", "synonym": "" },
+            { "word": "Liar", "meaning": "মিথ্যাবাদী", "synonym": "" },
+            { "word": "Facetious", "meaning": "ঠাট্টা বিদ্রূপপূর্ণ", "synonym": "" },
+            { "word": "Dupe", "meaning": "প্রতারণা করা; বোকা বানানো", "synonym": "" },
+            { "word": "Gullible", "meaning": "সহজে প্রতারণাযোগ্য", "synonym": "" },
+            { "word": "Commentator", "meaning": "ভাষ্যকর", "synonym": "" },
+            { "word": "Caustic", "meaning": "তীব্র; তিক্ত", "synonym": "" },
+            { "word": "Judge", "meaning": "বিচারকের কাজ করা", "synonym": "" },
+            { "word": "Impartial", "meaning": "নিরপেক্ষ; পক্ষপাতহীন", "synonym": "" }
+          ],
+          "solutionExplanation": "অতিরিক্ত Coward হলো Craven. আর অতিরিক্ত Dupe হলো Gullible."
+        },
+        {
+          "uniqueKey": "b3-q1481",
+          "originalNumber": "1481",
+          "pdfPage": 49,
+          "bookPage": "278",
+          "solutionPdfPage": 49,
+          "direction": "Analogy",
+          "questionText": "SENSITIZATION : ALLERGIC ::",
+          "targetWord": "SENSITIZATION : ALLERGIC",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "immunity : vulnerable" },
+            { "key": "b", "text": "habituation : inured" },
+            { "key": "c", "text": "sleep : anesthetic" },
+            { "key": "d", "text": "disinfection : preventive" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Sensitization", "meaning": "সংবেদনশীলকরণ", "synonym": "" },
+            { "word": "Immunity", "meaning": "রোগব্যাধি থেকে নিরাপত্তা", "synonym": "" },
+            { "word": "Vulnerable", "meaning": "সহজেই ক্ষতিগ্রস্ত হতে পারে এমন", "synonym": "" },
+            { "word": "Habituation", "meaning": "খাপ খাইয়ে নেয়া", "synonym": "" },
+            { "word": "Inure", "meaning": "কষ্টকর পরিস্থিতিতে নিজেকে অভ্যস্ত করা", "synonym": "" },
+            { "word": "Sleep", "meaning": "ঘুম; নিদ্রা", "synonym": "" },
+            { "word": "Disinfection", "meaning": "সংক্রামক রোগজীবাণুনাশকরণ", "synonym": "" },
+            { "word": "Preventive", "meaning": "প্রতিষেধক; নিবারক", "synonym": "" },
+            { "word": "Allergic", "meaning": "কোন ব্যক্তি বা বস্তুর প্রতি বিরূপ প্রতিক্রিয়াশীল", "synonym": "" }
+          ],
+          "solutionExplanation": ""
+        }
+      ]
+    },
+    {
+      "examIndex": "b3-e7",
+      "originalHeading": "Mutual Trust Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "Mutual Trust Bank Ltd. Probationary Officer – 2016",
+      "organization": "Mutual Trust Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bankType": "private_bank",
+      "pdfPages": [49, 50],
+      "bookPages": ["279", "280"],
+      "questions": [
+        {
+          "uniqueKey": "b3-q1482",
+          "originalNumber": "1482",
+          "pdfPage": 49,
+          "bookPage": "279",
+          "solutionPdfPage": 49,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "The traditional method of rice cultivation leads _____ a yield _____ about 700 kg./acre of Amon paddy.",
+          "targetWord": "to; of",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "to; for" },
+            { "key": "b", "text": "to; of" },
+            { "key": "c", "text": "on; of" },
+            { "key": "d", "text": "for; of" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Lead to – কোনো কিছু ঘটানো ।\nবাক্যের অর্থঃ চাল চাষের প্রচলিত পদ্ধতিতে প্রতি একরে প্রায় ৭০০ কেজি আমন ধান উৎপাদন করে ।"
+        },
+        {
+          "uniqueKey": "b3-q1483",
+          "originalNumber": "1483",
+          "pdfPage": 49,
+          "bookPage": "279",
+          "solutionPdfPage": 49,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "On the night before the exam, she was seen poring _____ the books.",
+          "targetWord": "over",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "into" },
+            { "key": "b", "text": "through" },
+            { "key": "c", "text": "over" },
+            { "key": "d", "text": "in" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "Pore over – সতর্কতার/ নিবিষ্টভাবে সাথে (বই) পড়া ।\nবাক্যের অর্থঃ পরীক্ষার আগের রাতে তাকে নিবিষ্টভাবে বই পড়তে দেখা গিয়েছিল ।"
+        },
+        {
+          "uniqueKey": "b3-q1484",
+          "originalNumber": "1484",
+          "pdfPage": 49,
+          "bookPage": "279",
+          "solutionPdfPage": 49,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "He was so exhausted that he decided to _____ down for a while.",
+          "targetWord": "lay",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "lay" },
+            { "key": "b", "text": "laid" },
+            { "key": "c", "text": "lie" },
+            { "key": "d", "text": "lied" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "Book prints 'ans. A' (lay), which is a misprint; the grammatically correct answer (and the referenced Janata Bank Ltd. Senior Officer (IT) – 29.01.2016 solution, Q.1261) is c) 'lie'.",
+          "solutionTable": [],
+          "solutionExplanation": "See the solution of Janata Bank Ltd. Senior Officer (IT) – 29.01.2016"
+        },
+        {
+          "uniqueKey": "b3-q1485",
+          "originalNumber": "1485",
+          "pdfPage": 49,
+          "bookPage": "279",
+          "solutionPdfPage": 49,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "Onion prices have _____ too much this month.",
+          "targetWord": "risen",
+          "questionType": "grammar_vocab",
+          "options": [
+            { "key": "a", "text": "raised" },
+            { "key": "b", "text": "risen" },
+            { "key": "c", "text": "rise" },
+            { "key": "d", "text": "rose" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "See the solution of Janata Bank Ltd. Senior Officer (IT) – 29.01.2016"
+        },
+        {
+          "uniqueKey": "b3-q1486",
+          "originalNumber": "1486",
+          "pdfPage": 49,
+          "bookPage": "279",
+          "solutionPdfPage": 49,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "Mr. Mehedi welcomed the delegates _____ the conference.",
+          "targetWord": "to",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "into" },
+            { "key": "b", "text": "to" },
+            { "key": "c", "text": "at" },
+            { "key": "d", "text": "None of these" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "See the solution of Janata Bank Ltd. Senior Officer (IT) – 29.01.2016"
+        },
+        {
+          "uniqueKey": "b3-q1487",
+          "originalNumber": "1487",
+          "pdfPage": 49,
+          "bookPage": "279",
+          "solutionPdfPage": 49,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "You must ask for apology _____ him _____ your rudeness.",
+          "targetWord": "to, for",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "to, of" },
+            { "key": "b", "text": "at, for" },
+            { "key": "c", "text": "to, for" },
+            { "key": "d", "text": "with, by" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "বাক্যের অর্থঃ তোমাকে অবশ্যই তোমার রূঢ় ব্যবহারের জন্য তার কাছে ক্ষমা চাইতে হবে ।"
+        },
+        {
+          "uniqueKey": "b3-q1488",
+          "originalNumber": "1488",
+          "pdfPage": 49,
+          "bookPage": "279",
+          "solutionPdfPage": 49,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "I can give you no assurance _____ help.",
+          "targetWord": "for",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "for" },
+            { "key": "b", "text": "of" },
+            { "key": "c", "text": "about" },
+            { "key": "d", "text": "to" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "Book prints 'ans. A' (for); standard idiomatic English uses 'assurance of help' (b) 'of').",
+          "solutionTable": [],
+          "solutionExplanation": "বাক্যের অর্থঃ আমি তোমাকে সাহায্যের জন্য কোন নিশ্চয়তা দিতে পারি না ।"
+        },
+        {
+          "uniqueKey": "b3-q1489",
+          "originalNumber": "1489",
+          "pdfPage": 50,
+          "bookPage": "280",
+          "solutionPdfPage": 50,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "The principal had an inquiry _____ the case.",
+          "targetWord": "into",
+          "questionType": "preposition",
+          "options": [
+            { "key": "a", "text": "at" },
+            { "key": "b", "text": "in" },
+            { "key": "c", "text": "on" },
+            { "key": "d", "text": "into" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [],
+          "solutionExplanation": "See the solution of Janata Bank Ltd. Senior Officer (IT) – 29.01.2016"
+        },
+        {
+          "uniqueKey": "b3-q1490",
+          "originalNumber": "1490",
+          "pdfPage": 50,
+          "bookPage": "280",
+          "solutionPdfPage": 50,
+          "direction": "Fill in the Blank (Vocabulary Based)",
+          "questionText": "Due to _____, we could not continue with our business any longer.",
+          "targetWord": "lack of funds",
+          "questionType": "sentence_completion",
+          "options": [
+            { "key": "a", "text": "lacking borrowing" },
+            { "key": "b", "text": "dearth off investments" },
+            { "key": "c", "text": "shortage for money" },
+            { "key": "d", "text": "lack of funds" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "Option b) prints 'dearth off investments' verbatim.",
+          "solutionTable": [],
+          "solutionExplanation": "বাক্যের অর্থঃ তহবিলের অভাবে আমরা আর আমাদের ব্যবসা চালিয়ে যেতে পারলাম না ।"
+        }
+      ]
+    },
+    {
+      "examIndex": "b3-e8",
+      "originalHeading": "UCBL Bank Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "United Commercial Bank Ltd. (UCBL) Probationary Officer – 2016",
+      "organization": "United Commercial Bank Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bankType": "private_bank",
+      "pdfPages": [50],
+      "bookPages": ["280", "281"],
+      "questions": [
+        {
+          "uniqueKey": "b3-q1491",
+          "originalNumber": "1491",
+          "pdfPage": 50,
+          "bookPage": "280",
+          "solutionPdfPage": 50,
+          "direction": "Sentence Based Synonym",
+          "questionText": "The general public didn't care about the trial and was apathetic about the verdict.",
+          "targetWord": "apathetic",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "enraged" },
+            { "key": "b", "text": "indifferent" },
+            { "key": "c", "text": "suspicious" },
+            { "key": "d", "text": "saddened" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Apathetic", "meaning": "উদাসীন; আগ্রহহীন", "synonym": "" },
+            { "word": "Verdict", "meaning": "রায়", "synonym": "" },
+            { "word": "Enrage", "meaning": "রাগানো; ক্রুদ্ধ করা", "synonym": "" },
+            { "word": "Indifferent", "meaning": "উদাসীন", "synonym": "" },
+            { "word": "Suspicious", "meaning": "সন্দেহজনক", "synonym": "" },
+            { "word": "Sadden", "meaning": "বিষণ্ণ করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ সাধারণ লোকদের বিচারটির ব্যাপারে কোনো আগ্রহ ছিল না এবং রায়টির ব্যাপারে তারা উদাসীন ছিল ।"
+        },
+        {
+          "uniqueKey": "b3-q1492",
+          "originalNumber": "1492",
+          "pdfPage": 50,
+          "bookPage": "280",
+          "solutionPdfPage": 50,
+          "direction": "Sentence Based Synonym",
+          "questionText": "The thief jostled me in a crowd and was thus able to pick my pocket.",
+          "targetWord": "jostled",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "mugged" },
+            { "key": "b", "text": "bumped" },
+            { "key": "c", "text": "assailed" },
+            { "key": "d", "text": "hindered" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Jostle", "meaning": "কুনই দিয়ে ধাক্কা দেয়া", "synonym": "" },
+            { "word": "Mug", "meaning": "ছিনতাই করা", "synonym": "" },
+            { "word": "Bump", "meaning": "কোন কিছুর সাথে ধাক্কা খাওয়া", "synonym": "" },
+            { "word": "Assail", "meaning": "প্রচণ্ড শক্তিতে আক্রমণ করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ চোরটি ভিড়ের মধ্যে আমাকে ধাক্কা দিল এবং এভাবে আমার পকেট মারতে সক্ষম হলো ।"
+        },
+        {
+          "uniqueKey": "b3-q1493",
+          "originalNumber": "1493",
+          "pdfPage": 50,
+          "bookPage": "280",
+          "solutionPdfPage": 50,
+          "direction": "Sentence Based Synonym",
+          "questionText": "I relinquished my place in line to go back and talk with my friend.",
+          "targetWord": "relinquished",
+          "questionType": "synonym",
+          "options": [
+            { "key": "a", "text": "defended" },
+            { "key": "b", "text": "delayed" },
+            { "key": "c", "text": "yielded" },
+            { "key": "d", "text": "remanded" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Relinquish", "meaning": "ত্যাগ করা", "synonym": "" },
+            { "word": "Defend", "meaning": "আত্মরক্ষা করা", "synonym": "" },
+            { "word": "Delay", "meaning": "বিলম্ব করা", "synonym": "" },
+            { "word": "Yield", "meaning": "ত্যাগ করা", "synonym": "" }
+          ],
+          "solutionExplanation": "বাক্যের অর্থঃ পেছনে গিয়ে আমার বন্ধুর সাথে কথা বলার জন্য আমি লাইনে আমার জায়গা ছেড়ে দিলাম ।"
+        },
+        {
+          "uniqueKey": "b3-q1494",
+          "originalNumber": "1494",
+          "pdfPage": 50,
+          "bookPage": "280",
+          "solutionPdfPage": 50,
+          "direction": "Analogy",
+          "questionText": "FRAME : PICTURE",
+          "targetWord": "FRAME : PICTURE",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "display : museum" },
+            { "key": "b", "text": "fence : backyard" },
+            { "key": "c", "text": "nail : hammer" },
+            { "key": "d", "text": "shelf : refrigerator" }
+          ],
+          "originalBookAnswer": "B",
+          "editorialNote": "Stem, options, and answer key appear on Book p. 280 (PDF p. 50L); S: solution table and prose appear on Book p. 281 (PDF p. 50R).",
+          "solutionTable": [
+            { "word": "Frame", "meaning": "কাঠামো", "synonym": "" },
+            { "word": "Picture", "meaning": "ছবি", "synonym": "" },
+            { "word": "Display", "meaning": "প্রদর্শন করা", "synonym": "" },
+            { "word": "Museum", "meaning": "জাদুঘর", "synonym": "" },
+            { "word": "Fence", "meaning": "বেড়া", "synonym": "" },
+            { "word": "Backyard", "meaning": "বাড়ির পিছন দিকের উঠান", "synonym": "" },
+            { "word": "Nail", "meaning": "নখ", "synonym": "" },
+            { "word": "Hammer", "meaning": "হাতুড়ি", "synonym": "" },
+            { "word": "Shelf", "meaning": "তাক", "synonym": "" },
+            { "word": "Refrigerator", "meaning": "হিমায়নযন্ত্র", "synonym": "" }
+          ],
+          "solutionExplanation": "Picture এর চারিদিকে Frame থাকে । আর Backyard এর চারিদিকে Fence থাকে ।"
+        },
+        {
+          "uniqueKey": "b3-q1495",
+          "originalNumber": "1495",
+          "pdfPage": 50,
+          "bookPage": "281",
+          "solutionPdfPage": 50,
+          "direction": "Analogy",
+          "questionText": "RUN : JOG",
+          "targetWord": "RUN : JOG",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "trot : race" },
+            { "key": "b", "text": "swim : dive" },
+            { "key": "c", "text": "dance : ballet" },
+            { "key": "d", "text": "rain : drizzle" }
+          ],
+          "originalBookAnswer": "D",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Run", "meaning": "দৌড়ানো", "synonym": "" },
+            { "word": "Jog", "meaning": "ব্যায়ামের জন্য আস্তে আস্তে দৌড়ানো", "synonym": "" },
+            { "word": "Trot", "meaning": "মাঝামাঝি গতিতে চলা", "synonym": "" },
+            { "word": "Race", "meaning": "প্রতিযোগিতা", "synonym": "" },
+            { "word": "Rain", "meaning": "বৃষ্টি হওয়া", "synonym": "" },
+            { "word": "Drizzle", "meaning": "হালকাভাবে বৃষ্টি", "synonym": "" }
+          ],
+          "solutionExplanation": "Jog হলো এক ধরনের/ হালকা/ আস্তে দৌড় । আর Drizzle হলো একধরনের/ হালকা/ ঝিরঝিরে/ আস্তে আস্তে Rain."
+        },
+        {
+          "uniqueKey": "b3-q1496",
+          "originalNumber": "1496",
+          "pdfPage": 50,
+          "bookPage": "281",
+          "solutionPdfPage": 50,
+          "direction": "Analogy",
+          "questionText": "PHOBIC : FEARFUL",
+          "targetWord": "PHOBIC : FEARFUL",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "finicky : fussy" },
+            { "key": "b", "text": "cautious : emotional" },
+            { "key": "c", "text": "envious : desiring" },
+            { "key": "d", "text": "ridiculous : silly" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "S: table prints 'খুঁতখুঁতে' (meaning of 'finicky') next to 'Fearful'.",
+          "solutionTable": [
+            { "word": "Phobic", "meaning": "তীব্র অপছন্দ বা ভীতি প্রদর্শন করে এমন", "synonym": "" },
+            { "word": "Fearful", "meaning": "খুঁতখুঁতে", "synonym": "" },
+            { "word": "Finicky", "meaning": "খুঁতখুঁতে", "synonym": "" },
+            { "word": "Fussy", "meaning": "সবকিছু নিখুঁত চায় এমন", "synonym": "" },
+            { "word": "Cautious", "meaning": "সতর্ক", "synonym": "" },
+            { "word": "Emotion", "meaning": "আবেগ; অনুভূতি", "synonym": "" },
+            { "word": "Envious", "meaning": "হিংসুক; পরশ্রীকাতর", "synonym": "" },
+            { "word": "Ridicule", "meaning": "ব্যঙ্গ-বিদ্রূপ করা", "synonym": "" }
+          ],
+          "solutionExplanation": "Phobic ও Fearful সমার্থক শব্দ । আর Finicky ও Fussy সমার্থক শব্দ ।"
+        },
+        {
+          "uniqueKey": "b3-q1497",
+          "originalNumber": "1497",
+          "pdfPage": 50,
+          "bookPage": "281",
+          "solutionPdfPage": 50,
+          "direction": "Analogy",
+          "questionText": "INTEREST : OBSESSION",
+          "targetWord": "INTEREST : OBSESSION",
+          "questionType": "analogy",
+          "options": [
+            { "key": "a", "text": "mood : feeling" },
+            { "key": "b", "text": "weeping : sadness" },
+            { "key": "c", "text": "dream : fantasy" },
+            { "key": "d", "text": "plan : negation" }
+          ],
+          "originalBookAnswer": "C",
+          "editorialNote": "",
+          "solutionTable": [
+            { "word": "Interest", "meaning": "আগ্রহ", "synonym": "" },
+            { "word": "Obsession", "meaning": "আবিষ্টতা", "synonym": "" },
+            { "word": "Weep", "meaning": "ক্রন্দন করা; কাঁদা", "synonym": "" },
+            { "word": "Sadness", "meaning": "বিষাদ; বিষণ্ণতা", "synonym": "" },
+            { "word": "Dream", "meaning": "স্বপ্ন", "synonym": "" },
+            { "word": "Fantasy", "meaning": "অলীক কল্পনা", "synonym": "" }
+          ],
+          "solutionExplanation": "অতিরিক্ত Interest হলো Obsession. আর অতিরিক্ত Dream হলো Fantasy."
+        }
+      ]
+    },
+    {
+      "examIndex": "b3-e9",
+      "originalHeading": "Bank Asia Ltd. Probationary Officer – 2016",
+      "normalizedExamName": "Bank Asia Ltd. Probationary Officer – 2016",
+      "organization": "Bank Asia Ltd.",
+      "position": "Probationary Officer",
+      "year": 2016,
+      "bankType": "private_bank",
+      "pdfPages": [50],
+      "bookPages": ["281"],
+      "questions": [
+        {
+          "uniqueKey": "b3-q1498",
+          "originalNumber": "1498",
+          "pdfPage": 50,
+          "bookPage": "281",
+          "solutionPdfPage": 51,
+          "solutionContinuesOnNextBatch": true,
+          "direction": "One Word Substitution",
+          "questionText": "The line at which the earth or sea and sky seem to meet-",
+          "targetWord": "Horizon",
+          "questionType": "one_word_substitution",
+          "options": [
+            { "key": "a", "text": "Horizon" },
+            { "key": "b", "text": "Zenith" },
+            { "key": "c", "text": "Fringe" },
+            { "key": "d", "text": "Plinth" }
+          ],
+          "originalBookAnswer": "A",
+          "editorialNote": "Stem, options, and answer key ('ans. A') appear at the bottom of Book p. 281 (PDF p. 50R); its S: solution continues onto Book p. 282 (PDF p. 51L, book3_f).",
+          "solutionTable": [],
+          "solutionExplanation": ""
+        }
+      ]
+    }
+  ]
+}

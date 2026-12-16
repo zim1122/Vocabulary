@@ -1,0 +1,2031 @@
+[
+  {
+    "key": "a bone to pick",
+    "word": "A bone to pick",
+    "bengaliMeaning": "রাগান্বিত হওয়া, ঝগড়া, অভিযোগ বা মতবিরোধ",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Angry"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "A bone to pick = Angry – রাগান্বিত হওয়া, ঝগড়া, অভিযোগ বা মতবিরোধ ।"
+  },
+  {
+    "key": "a dark horse",
+    "word": "A Dark Horse",
+    "bengaliMeaning": "অপরিচিত ব্যক্তি যার সামর্থ্য সম্পর্কে অন্যদের কাছে যথাযথ তথ্য নেই",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "A Dark Horse – অপরিচিত ব্যক্তি যার সামর্থ্য সম্পর্কে অন্যদের কাছে যথাযথ তথ্য নেই ।"
+  },
+  {
+    "key": "a fool's paradise",
+    "word": "A fool's paradise",
+    "bengaliMeaning": "বোকার স্বর্গ বা বোকা বলে বা ভাবনাহীন আনন্দের মধ্যে থাকা",
+    "englishNote": "To live in illusions",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "A fool's paradise = To live in illusions – বোকার স্বর্গ বা বোকা বলে বা ভাবনাহীন আনন্দের মধ্যে থাকা ।"
+  },
+  {
+    "key": "a green horn",
+    "word": "A green horn",
+    "bengaliMeaning": "অনভিজ্ঞ ব্যক্তি যে সহজে প্রতারিত হয়",
+    "englishNote": "An inexperienced man",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "A green horn = An inexperienced man – অনভিজ্ঞ ব্যক্তি যে সহজে প্রতারিত হয় ।"
+  },
+  {
+    "key": "a snake in the grass",
+    "word": "A snake in the grass",
+    "bengaliMeaning": "বন্ধুবেশী প্রতারক",
+    "englishNote": "Secret or hidden enemy",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "A snake in the grass = Secret or hidden enemy – বন্ধুবেশী প্রতারক ।"
+  },
+  {
+    "key": "abacus",
+    "word": "Abacus",
+    "bengaliMeaning": "গণনা যন্ত্র",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Archivist – সংরক্ষক । Abacus – গণনা যন্ত্র । Sextant – জাহাজ/ বিমানের অবস্থান নির্ণয়ের যন্ত্র ।"
+  },
+  {
+    "key": "abandon",
+    "word": "Abandon",
+    "bengaliMeaning": "ছেড়ে যাওয়া।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Desert"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abandon = Desert – ছেড়ে যাওয়া।"
+  },
+  {
+    "key": "abase",
+    "word": "Abase",
+    "bengaliMeaning": "অন্যের চেয়ে নীচ/ হেয় অবস্থা",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Low"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abase = Low – অন্যের চেয়ে নীচ/ হেয় অবস্থা ।"
+  },
+  {
+    "key": "abate",
+    "word": "Abate",
+    "bengaliMeaning": "কমানো, প্রশমিত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abate – কমানো, প্রশমিত করা । Soothe – প্রশমিত করা ।"
+  },
+  {
+    "key": "abbreviate",
+    "word": "Abbreviate",
+    "bengaliMeaning": "সংক্ষিপ্ত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Protract – দীর্ঘকাল স্থায়ী । Abbreviate – সংক্ষিপ্ত করা ।"
+  },
+  {
+    "key": "abdicate",
+    "word": "Abdicate",
+    "bengaliMeaning": "বাতিল করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abdicate – বাতিল করা । Overrule – অতিরিক্ত ক্ষমতা বলে বাতিল ।"
+  },
+  {
+    "key": "aberration",
+    "word": "Aberration",
+    "bengaliMeaning": "নীতিভ্রংশ; বিপথগমন; বিচ্যুতি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Aberration – নীতিভ্রংশ; বিপথগমন; বিচ্যুতি । | Typical behavior – বিশিষ্ট আচরণ বা ব্যবহার"
+  },
+  {
+    "key": "abeyance",
+    "word": "Abeyance",
+    "bengaliMeaning": "স্থগিত অবস্থা, কোন আইন নিয়ম- কানুন ইত্যাদির মূলতবি হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Suspended Act"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Abeyance = Suspended Act – স্থগিত অবস্থা, কোন আইন নিয়ম- কানুন ইত্যাদির মূলতবি হওয়া ।"
+  },
+  {
+    "key": "abhor",
+    "word": "Abhor",
+    "bengaliMeaning": "ঘৃণা করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Abhor – ঘৃণা করা । Condense – জমাট বাঁধা ।"
+  },
+  {
+    "key": "abide by",
+    "word": "Abide by",
+    "bengaliMeaning": "কোন নিয়ম মেনে চলা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abide by – কোন নিয়ম মেনে চলা । | Obstinate – জেদী ।"
+  },
+  {
+    "key": "abolish",
+    "word": "Abolish",
+    "bengaliMeaning": "বাতিল করা, রহিত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abolish – বাতিল করা, রহিত করা ।"
+  },
+  {
+    "key": "above board",
+    "word": "Above board",
+    "bengaliMeaning": "খোলাখুলি, অকপট",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Frank"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Above board = Frank – খোলাখুলি, অকপট ।"
+  },
+  {
+    "key": "abrade",
+    "word": "Abrade",
+    "bengaliMeaning": "জোরে ঘষা দিয়ে তুলে ফেলা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abrade – জোরে ঘষা দিয়ে তুলে ফেলা। Friction – ঘর্ষণ। Vaporize – বাষ্পে পরিণত করা।"
+  },
+  {
+    "key": "abrasion",
+    "word": "Abrasion",
+    "bengaliMeaning": "ঘষে-তোলা; ঘষটানি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Lubricate – (যন্ত্রাংশে) তেল দেওয়া । | Abrasion – ঘষে-তোলা; ঘষটানি ।"
+  },
+  {
+    "key": "abridge",
+    "word": "Abridge",
+    "bengaliMeaning": "সংক্ষিপ্ত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Abridge – সংক্ষিপ্ত করা । Distend – বৃদ্ধি পাওয়া, ফুলে যাওয়া ।"
+  },
+  {
+    "key": "abridgement",
+    "word": "Abridgement",
+    "bengaliMeaning": "সারসংক্ষেপ, সংক্ষিপ্ত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abridgement – সারসংক্ষেপ, সংক্ষিপ্ত । Epitaph – সমাধিলিপি ।"
+  },
+  {
+    "key": "abscond",
+    "word": "Abscond",
+    "bengaliMeaning": "পলায়ন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Lurk – ওত পাতা । Abscond – পলায়ন ।"
+  },
+  {
+    "key": "absolve",
+    "word": "Absolve",
+    "bengaliMeaning": "(পাপ; দোষ ইত্যাদি থেকে) মুক্ত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Sought after – বহুল প্রত্যাশিত । Absolve – (পাপ; দোষ ইত্যাদি থেকে) মুক্ত করা । Pardon – ক্ষমা; মার্জনা ।"
+  },
+  {
+    "key": "absorb",
+    "word": "Absorb",
+    "bengaliMeaning": "শোষণ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Emit – নির্গত করা । Absorb – শোষণ করা ।"
+  },
+  {
+    "key": "abstain",
+    "word": "Abstain",
+    "bengaliMeaning": "বিরত থাকা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Abstain – বিরত থাকা । With hold – স্থগিত রাখা, আটকে রাখা ।"
+  },
+  {
+    "key": "abstinent",
+    "word": "Abstinent",
+    "bengaliMeaning": "সংযমী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Intractable – অবাধ্য । Wayward – স্বেচ্ছাচারী । Abstinent – সংযমী ।"
+  },
+  {
+    "key": "abundance",
+    "word": "Abundance",
+    "bengaliMeaning": "আধিক্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Dearth – অভাব । Abundance – আধিক্য ।"
+  },
+  {
+    "key": "abusive",
+    "word": "Abusive",
+    "bengaliMeaning": "গালিগালাজপূর্ণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Tirade – দীর্ঘ তিরস্কারপূর্ণ বক্তব্য । Abusive – গালিগালাজপূর্ণ । Encomium – উচ্চ প্রশংসা । Laudatory – প্রশংসাসূচক ।"
+  },
+  {
+    "key": "accede",
+    "word": "Accede",
+    "bengaliMeaning": "সম্মতি।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Compensate – ক্ষতিপূরণ। Accede – সম্মতি। Custodian – তত্ত্বাবধায়ক।"
+  },
+  {
+    "key": "accelerate",
+    "word": "Accelerate",
+    "bengaliMeaning": "কোন কিছু দ্রুত বা ত্বরান্বিত করা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Expedite"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Accelerate = Expedite – কোন কিছু দ্রুত বা ত্বরান্বিত করা। Impede – বাধা।"
+  },
+  {
+    "key": "acceleration",
+    "word": "Acceleration",
+    "bengaliMeaning": "গতিবৃদ্ধি করা; দ্রুততর হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Hastening"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Acceleration = Hastening – গতিবৃদ্ধি করা; দ্রুততর হওয়া ।"
+  },
+  {
+    "key": "accept",
+    "word": "Accept",
+    "bengaliMeaning": "গ্রহণ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Accept – গ্রহণ করা । Reject – বর্জন করা । Straight – সরলরেখা । Curved – বক্ররেখা ।"
+  },
+  {
+    "key": "access",
+    "word": "Access",
+    "bengaliMeaning": "প্রবেশাধিকার",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Access – প্রবেশাধিকার । Excess – আধিক্য ।"
+  },
+  {
+    "key": "accessible",
+    "word": "Accessible",
+    "bengaliMeaning": "সহজে কথা বলা যায় অথবা বন্ধুত্বপূর্ণ হওয়া যায় এমন",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Approachable"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Accessible = Approachable – সহজে কথা বলা যায় অথবা বন্ধুত্বপূর্ণ হওয়া যায় এমন ।"
+  },
+  {
+    "key": "accommodate",
+    "word": "Accommodate",
+    "bengaliMeaning": "আবাসিত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Accommodate – আবাসিত করা । | Demurrage – এক ধরনের শুল্ক ।"
+  },
+  {
+    "key": "accomplice",
+    "word": "Accomplice",
+    "bengaliMeaning": "খারাপ কাজে সাহায্যকারী",
+    "englishNote": "A person who helps you break the law",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Accomplice = A person who helps you break the law – খারাপ কাজে সাহায্যকারী ।"
+  },
+  {
+    "key": "accretion",
+    "word": "Accretion",
+    "bengaliMeaning": "জৈবিক সংযোজনের দ্বারা বৃদ্ধি; সংযোজন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Accretion – জৈবিক সংযোজনের দ্বারা বৃদ্ধি; সংযোজন । Erosion – ক্ষয় ।"
+  },
+  {
+    "key": "accrue",
+    "word": "Accrue",
+    "bengaliMeaning": "বৃদ্ধি",
+    "englishNote": "To increase over a period of time",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Amass– পুঞ্জিভূতকরা । Accrue = To increase over a period of time – বৃদ্ধি ।"
+  },
+  {
+    "key": "accumulate",
+    "word": "Accumulate",
+    "bengaliMeaning": "একত্রিত করা বা জমানো।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Economize – সঞ্চয় করা। Accumulate – একত্রিত করা বা জমানো।"
+  },
+  {
+    "key": "acidulous",
+    "word": "Acidulous",
+    "bengaliMeaning": "তিক্ত স্বাদ; , খুবই তিক্ত সমালোচনা, নির্দয়, রুক্ষ, তিক্ত আচরণ",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Vitriolic",
+      "Waspish",
+      "Acerbic"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Acidulous = Vitriolic = Waspish = Acerbic – তিক্ত স্বাদ; , খুবই তিক্ত সমালোচনা, নির্দয়, রুক্ষ, তিক্ত আচরণ"
+  },
+  {
+    "key": "acquaintance",
+    "word": "Acquaintance",
+    "bengaliMeaning": "অভিজ্ঞতালব্ধ জ্ঞান বা তথ্য; পরিচয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Acquaintance – অভিজ্ঞতালব্ধ জ্ঞান বা তথ্য; পরিচয় । | Impatience – অধৈর্য; অসহিষ্ণুতা ।"
+  },
+  {
+    "key": "acquisition",
+    "word": "Acquisition",
+    "bengaliMeaning": "অর্জন।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Purchase"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Acquisition = Purchase – অর্জন।"
+  },
+  {
+    "key": "acrimonious",
+    "word": "Acrimonious",
+    "bengaliMeaning": "উগ্র",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Acrimonious – উগ্র । Sympathetic – সহানুভূতিশীল ।"
+  },
+  {
+    "key": "active",
+    "word": "Active",
+    "bengaliMeaning": "সক্রিয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Quiescent – শান্ত বা সক্রিয় নয় এমন । Active – সক্রিয় ।"
+  },
+  {
+    "key": "acumen",
+    "word": "Acumen",
+    "bengaliMeaning": "অন্তর্দৃষ্টি, সূক্ষ্মবুদ্ধি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Acumen = অন্তর্দৃষ্টি, সূক্ষ্মবুদ্ধি । Insight = সূক্ষ্মদর্শিতা ।"
+  },
+  {
+    "key": "acute",
+    "word": "Acute",
+    "bengaliMeaning": "তীব্র।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Acute – তীব্র। Chronic – নিয়মিত ঘটা।"
+  },
+  {
+    "key": "adapt",
+    "word": "Adapt",
+    "bengaliMeaning": "মানিয়ে নেয়া।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Vary – ভিন্ন; পরিবর্তন করা। Moisture – আর্দ্রতা। Adapt – মানিয়ে নেয়া।"
+  },
+  {
+    "key": "add up",
+    "word": "Add up",
+    "bengaliMeaning": "",
+    "englishNote": "(Idiomatic) – To be reasonable; To make sense.",
+    "synonymsFromBook": [
+      "To be reasonable",
+      "To make sense"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "phrasal_verb",
+    "sampleRaw": "Add up (Idiomatic) – To be reasonable; To make sense."
+  },
+  {
+    "key": "addressed",
+    "word": "Addressed",
+    "bengaliMeaning": "উদ্দেশ্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Addressed – উদ্দেশ্য । Undertake – শুরু করা, রাজী হওয়া ।"
+  },
+  {
+    "key": "adept",
+    "word": "Adept",
+    "bengaliMeaning": "দক্ষ, প্রশিক্ষিত",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Skillful",
+      "Proficient",
+      "Expert",
+      "Practiced"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adept = Skillful = Proficient = Expert = Practiced – দক্ষ, প্রশিক্ষিত ।"
+  },
+  {
+    "key": "adequate",
+    "word": "Adequate",
+    "bengaliMeaning": "পর্যাপ্ত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adequate – পর্যাপ্ত । | Unwanted – অবাঞ্ছিত; অনাবশ্যক ।"
+  },
+  {
+    "key": "adhere",
+    "word": "Adhere",
+    "bengaliMeaning": "লেগে থাকা/সংলগ্ন।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adhere – লেগে থাকা/সংলগ্ন। Detach – কোন কিছু খুলে ফেলা।"
+  },
+  {
+    "key": "adhesion",
+    "word": "Adhesion",
+    "bengaliMeaning": "সংযুক্ত বা সংশ্লিষ্ট হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Decomposition – পৃথককরণ । | Adhesion – সংযুক্ত বা সংশ্লিষ্ট হওয়া ।"
+  },
+  {
+    "key": "admirable",
+    "word": "Admirable",
+    "bengaliMeaning": "প্রশংসাযোগ্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Mystique – স্পেশাল এবং অজানা । Admirable – প্রশংসাযোগ্য ।"
+  },
+  {
+    "key": "admonish",
+    "word": "Admonish",
+    "bengaliMeaning": "তিরস্কার করা / সাবধান করে দেয়া",
+    "englishNote": "To warn",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Admonish – তিরস্কার করা / সাবধান করে দেয়া । Chide – তিরস্কার করা ।"
+  },
+  {
+    "key": "admonition",
+    "word": "Admonition",
+    "bengaliMeaning": "মৃদু তিরস্কার করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Admonition – মৃদু তিরস্কার করা ।"
+  },
+  {
+    "key": "adopted",
+    "word": "Adopted",
+    "bengaliMeaning": "গ্রহণ করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adopted – গ্রহণ করা। Denied = Refused – অস্বীকার করা।"
+  },
+  {
+    "key": "adore",
+    "word": "Adore",
+    "bengaliMeaning": "গভীরভাবে ভালোবাসা ও শ্রদ্ধা করা; পূজা করা; উপাসনা করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adore – গভীরভাবে ভালোবাসা ও শ্রদ্ধা করা; পূজা করা; উপাসনা করা । Prejudice – কুসংস্কার ।"
+  },
+  {
+    "key": "adulation",
+    "word": "Adulation",
+    "bengaliMeaning": "অতি প্রশংসা বা অতিভক্তি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Adulation – অতি প্রশংসা বা অতিভক্তি । Criticism – সমালোচনা ।"
+  },
+  {
+    "key": "adult",
+    "word": "Adult",
+    "bengaliMeaning": "পূর্ণবয়স্ক; বয়স্ক।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adult – পূর্ণবয়স্ক; বয়স্ক। Kitten – বিড়ালের বাচ্চা।"
+  },
+  {
+    "key": "adulterate",
+    "word": "Adulterate",
+    "bengaliMeaning": "ভেজাল মেশানো",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adulterate – ভেজাল মেশানো । Dilute – ঘনত্ব কমে যাওয়া । Concentration – ঘন হয়ে যাওয়া ।"
+  },
+  {
+    "key": "adulterated",
+    "word": "Adulterated",
+    "bengaliMeaning": "ভেজাল মেশানো।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adulterated – ভেজাল মেশানো।"
+  },
+  {
+    "key": "advent",
+    "word": "Advent",
+    "bengaliMeaning": "আবির্ভাব",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Advent – আবির্ভাব । Prevalent = বহুল প্রচলিত"
+  },
+  {
+    "key": "adversary",
+    "word": "Adversary",
+    "bengaliMeaning": "প্রতিপক্ষ বা শত্রু",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ally – সহযোগী; বন্ধু । Adversary – প্রতিপক্ষ বা শত্রু ।"
+  },
+  {
+    "key": "adverse",
+    "word": "Adverse",
+    "bengaliMeaning": "প্রতিকূল",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Adverse – প্রতিকূল । Hostile – প্রতিকূল, বিরোধী ।"
+  },
+  {
+    "key": "advice",
+    "word": "Advice",
+    "bengaliMeaning": "উপদেশ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Advice – উপদেশ এবং advise – উপদেশ দেয়া । Heed – মনোযোগ বা মনোযোগ দেয়া ।"
+  },
+  {
+    "key": "advise",
+    "word": "advise",
+    "bengaliMeaning": "উপদেশ দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Advice – উপদেশ এবং advise – উপদেশ দেয়া । Heed – মনোযোগ বা মনোযোগ দেয়া ।"
+  },
+  {
+    "key": "advise candidly",
+    "word": "Advise candidly",
+    "bengaliMeaning": "খোলামনে উপদেশ দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Sycophancy – তোষামোদি/ বস্ যা বলে তা অবলীলায় মেনে নেয়া । Advise candidly – খোলামনে উপদেশ দেয়া ।"
+  },
+  {
+    "key": "affluence",
+    "word": "Affluence",
+    "bengaliMeaning": "বৈভব, প্রাচুর্য, সমৃদ্ধি",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Wealthy"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Affluence = Wealthy – বৈভব, প্রাচুর্য, সমৃদ্ধি ।"
+  },
+  {
+    "key": "affluent",
+    "word": "Affluent",
+    "bengaliMeaning": "ধনী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Affluent – ধনী । Profile – সংক্ষিপ্ত বৃত্তান্ত ।"
+  },
+  {
+    "key": "afford",
+    "word": "Afford",
+    "bengaliMeaning": "চালাতে সক্ষম",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Prefer – পছন্দ করা । Afford – চালাতে সক্ষম ।"
+  },
+  {
+    "key": "affront",
+    "word": "Affront",
+    "bengaliMeaning": "প্রকাশ্য অপমান",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Affront – প্রকাশ্য অপমান । Slur = দোষারোপ করা ।"
+  },
+  {
+    "key": "aftermath",
+    "word": "Aftermath",
+    "bengaliMeaning": "পরিণাম; ফলাফল।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Repercussion – প্রতিক্রিয়া; পাল্টা বিতাড়ন; পুনরায় ছুড়ে মারা। Aftermath – পরিণাম; ফলাফল।"
+  },
+  {
+    "key": "against",
+    "word": "Against",
+    "bengaliMeaning": "বিরুদ্ধে; বিপক্ষে; প্রতিকূলে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Against – বিরুদ্ধে; বিপক্ষে; প্রতিকূলে । | Accept – গ্রহণ করা; একমত হওয়া; রাজি হওয়া ।"
+  },
+  {
+    "key": "agenda",
+    "word": "Agenda",
+    "bengaliMeaning": "Meeting এর আলোচ্য বিষয়।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Agenda - Meeting এর আলোচ্য বিষয়।"
+  },
+  {
+    "key": "aggravate",
+    "word": "Aggravate",
+    "bengaliMeaning": "বেড়ে যাওয়া।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Alleviate – প্রশমিত করা / কমানো। Aggravate – বেড়ে যাওয়া।"
+  },
+  {
+    "key": "aggression",
+    "word": "Aggression",
+    "bengaliMeaning": "আগ্রাসন/রাগ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Reciprocate – পারস্পরিক । Aggression – আগ্রাসন/রাগ ।"
+  },
+  {
+    "key": "aggressive",
+    "word": "Aggressive",
+    "bengaliMeaning": "আক্রমণাত্মক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Categorized – ভাগ করা; শ্রেণী করা । Aggressive – আক্রমণাত্মক । Shy – লাজুক । Distracted – দূরে থাকা ।"
+  },
+  {
+    "key": "agile",
+    "word": "Agile",
+    "bengaliMeaning": "দ্রুততা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Rigid – দৃঢ় । Resilient – পুনরায় Shape এ ফিরে যাওয়া । Indolent – অভ্যাস বশত অলস । Agile – দ্রুততা ।"
+  },
+  {
+    "key": "agreeable",
+    "word": "Agreeable",
+    "bengaliMeaning": "মনোজ্ঞ; প্রীতিকর; মনোরম",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Unfeigned – অকৃত্রিম; অকপট । | Agreeable – মনোজ্ঞ; প্রীতিকর; মনোরম ।"
+  },
+  {
+    "key": "agreement",
+    "word": "Agreement",
+    "bengaliMeaning": "লিখিত চুক্তি",
+    "englishNote": "Explicit undertaking to do something",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Agreement = Explicit undertaking to do something – লিখিত চুক্তি ।"
+  },
+  {
+    "key": "alchemy",
+    "word": "Alchemy",
+    "bengaliMeaning": "প্রাচীন Science",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Alchemy – প্রাচীন Science. Nostrum – রোগ Remedy'র প্রাচীন নিয়ম ।"
+  },
+  {
+    "key": "alien",
+    "word": "Alien",
+    "bengaliMeaning": "বিদেশী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Native – স্বদেশী । Alien –বিদেশী ।"
+  },
+  {
+    "key": "alienation",
+    "word": "Alienation",
+    "bengaliMeaning": "বিচ্ছিন্নতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Prosperity – উন্নতি । Alienation – বিচ্ছিন্নতা ।"
+  },
+  {
+    "key": "allayed",
+    "word": "Allayed",
+    "bengaliMeaning": "প্রশমিত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Appraise – মূল্য পরিমাপ করা । Allayed – প্রশমিত করা ।"
+  },
+  {
+    "key": "alleviate",
+    "word": "Alleviate",
+    "bengaliMeaning": "প্রশমিত করা / কমানো।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Alleviate – প্রশমিত করা / কমানো। Aggravate – বেড়ে যাওয়া।"
+  },
+  {
+    "key": "alligator",
+    "word": "Alligator",
+    "bengaliMeaning": "কুমির",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Alligator – কুমির । Daisy – এক ধরনের ফুল বিশেষ ।"
+  },
+  {
+    "key": "alluring",
+    "word": "Alluring",
+    "bengaliMeaning": "অত্যন্ত Attractive এবং আশা জাগানিয়া।",
+    "englishNote": "= Highly attractive and arouse hope or desire",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Alluring = Highly attractive and arouse hope or desire – অত্যন্ত Attractive এবং আশা জাগানিয়া।"
+  },
+  {
+    "key": "ally",
+    "word": "Ally",
+    "bengaliMeaning": "ঐক্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ally – ঐক্য । Enemy – শত্রু ।"
+  },
+  {
+    "key": "along",
+    "word": "Along",
+    "bengaliMeaning": "সম্মুখগামিতা বুঝাতে Verb এর সাথে ব্যবহৃত হয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Belt – বলয় । | Along – সম্মুখগামিতা বুঝাতে Verb এর সাথে ব্যবহৃত হয় ।"
+  },
+  {
+    "key": "aloof",
+    "word": "Aloof",
+    "bengaliMeaning": "দূরে দূরে থাকা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Isolationist – স্বাতন্ত্র্যবাদী । | Aloof – দূরে দূরে থাকা ।"
+  },
+  {
+    "key": "aloofness",
+    "word": "Aloofness",
+    "bengaliMeaning": "উদাসীনতা; পৃথক; আলাদা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Aloofness – উদাসীনতা; পৃথক; আলাদা । Exaggeration – অতিরঞ্জন । Concern – উদ্বিগ্ন; চিন্তিত ।"
+  },
+  {
+    "key": "altruistic",
+    "word": "Altruistic",
+    "bengaliMeaning": "দাতা, উপকারী, পরার্থপর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Altruistic – দাতা, উপকারী, পরার্থপর । Generous – উদার, মহৎ, অকৃপণ ।"
+  },
+  {
+    "key": "amalgamate",
+    "word": "Amalgamate",
+    "bengaliMeaning": "একত্রিত করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Amalgamate – একত্রিত করা। Isolate – পৃথক করে রক্ষা করা।"
+  },
+  {
+    "key": "amass",
+    "word": "Amass",
+    "bengaliMeaning": "পুঞ্জিভূতকরা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Amass– পুঞ্জিভূতকরা । Accrue = To increase over a period of time – বৃদ্ধি ।"
+  },
+  {
+    "key": "amateur",
+    "word": "Amateur",
+    "bengaliMeaning": "অপেশাদার; আনাড়ি",
+    "englishNote": "One who plays a game for pleasure and not professionally",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Amateur = One who plays a game for pleasure and not professionally – অপেশাদার; আনাড়ি ।"
+  },
+  {
+    "key": "ambidextrous",
+    "word": "Ambidextrous",
+    "bengaliMeaning": "সব্যসাচী, উভয় হাত সমানভাবে ব্যবহার করতে পারে এমন ব্যক্তি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ambidextrous – সব্যসাচী, উভয় হাত সমানভাবে ব্যবহার করতে পারে এমন ব্যক্তি ।"
+  },
+  {
+    "key": "ambiguous",
+    "word": "Ambiguous",
+    "bengaliMeaning": "দুই ধরনের অর্থ প্রকাশক।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ambiguous – দুই ধরনের অর্থ প্রকাশক। Unclear – অস্পষ্ট।"
+  },
+  {
+    "key": "ambivalent",
+    "word": "Ambivalent",
+    "bengaliMeaning": "উভয়মুখী বা দোদুল্যমান",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ambivalent – উভয়মুখী বা দোদুল্যমান । Decisive = চূড়ান্ত ।"
+  },
+  {
+    "key": "ameliorate",
+    "word": "Ameliorate",
+    "bengaliMeaning": "উন্নত/ শক্তিশালী হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ameliorate – উন্নত/ শক্তিশালী হওয়া । Strengthen – শক্তিশালী হওয়া ।"
+  },
+  {
+    "key": "amenable",
+    "word": "Amenable",
+    "bengaliMeaning": "বাধ্য; অনুগত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Amenable – বাধ্য; অনুগত । Unwilling – অনিচ্ছুক ।"
+  },
+  {
+    "key": "amenities",
+    "word": "Amenities",
+    "bengaliMeaning": "সুযোগ-সুবিধা; আরাম",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Blown away – উড়িয়ে নিয়ে যাওয়া; কোনো কিছুতে প্রচণ্ড রকম মুগ্ধ হওয়া । Amenities – সুযোগ-সুবিধা; আরাম ।"
+  },
+  {
+    "key": "amethyst",
+    "word": "Amethyst",
+    "bengaliMeaning": "পান্না জাতীয় দামি পাথর।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Topaz – হলুদ রঙের স্বচ্ছ রঙ্গিন পদার্থ। Amethyst – পান্না জাতীয় দামি পাথর।"
+  },
+  {
+    "key": "amicable",
+    "word": "Amicable",
+    "bengaliMeaning": "বন্ধুভাবাপন্ন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Amicable – বন্ধুভাবাপন্ন । Friendly – বন্ধুত্বপূর্ণ ।"
+  },
+  {
+    "key": "amity",
+    "word": "Amity",
+    "bengaliMeaning": "মিত্রতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Enmity – শত্রুতা । Amity – মিত্রতা ।"
+  },
+  {
+    "key": "amnesty",
+    "word": "Amnesty",
+    "bengaliMeaning": "সাধারণ ক্ষমা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Amnesty – সাধারণ ক্ষমা"
+  },
+  {
+    "key": "amorphous",
+    "word": "Amorphous",
+    "bengaliMeaning": "আকারহীন; নিরাকার",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Autonomous – স্বায়ত্তশাসন । Amorphous – আকারহীন; নিরাকার ।"
+  },
+  {
+    "key": "amphibians",
+    "word": "Amphibians",
+    "bengaliMeaning": "উভচর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Amphibians – উভচর ।"
+  },
+  {
+    "key": "an alien",
+    "word": "An Alien",
+    "bengaliMeaning": "বিদেশী; বহিরাগত; ভিনদেশী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Impressive – শান্তিপূর্ণ । An Alien – বিদেশী; বহিরাগত; ভিনদেশী ।"
+  },
+  {
+    "key": "analogous",
+    "word": "Analogous",
+    "bengaliMeaning": "অনুরূপ, সদৃশ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Analogous – অনুরূপ, সদৃশ । Lacking similarity – এক ধরনের নয় ।"
+  },
+  {
+    "key": "ancient",
+    "word": "Ancient",
+    "bengaliMeaning": "প্রাচীন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Cannibal – রাক্ষস; নরমাংসভোজী । Ancient – প্রাচীন ।"
+  },
+  {
+    "key": "ancillary",
+    "word": "Ancillary",
+    "bengaliMeaning": "সহায়ক; অধীন; অন্তর্ভুক্ত।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ancillary – সহায়ক; অধীন; অন্তর্ভুক্ত। Compulsory – বাধ্যতামূলক।"
+  },
+  {
+    "key": "anemometer",
+    "word": "Anemometer",
+    "bengaliMeaning": "বাতাসের বেগ নির্ণায়ক যন্ত্র",
+    "englishNote": "An instrument for measuring the force of the wind",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Anemometer = An instrument for measuring the force of the wind – বাতাসের বেগ নির্ণায়ক যন্ত্র"
+  },
+  {
+    "key": "animate",
+    "word": "Animate",
+    "bengaliMeaning": "সজীব/সচেতন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Animate – সজীব/সচেতন । Comfort – স্বস্তি/আরাম ।"
+  },
+  {
+    "key": "animated",
+    "word": "Animated",
+    "bengaliMeaning": "উজ্জীবিত।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Animated – উজ্জীবিত। Lively – প্রাণবন্ত।"
+  },
+  {
+    "key": "animosity",
+    "word": "Animosity",
+    "bengaliMeaning": "শত্রুতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Run out – ফুরিয়ে যাওয়া; শেষ হওয়া । | Animosity – শত্রুতা ।"
+  },
+  {
+    "key": "annotate",
+    "word": "Annotate",
+    "bengaliMeaning": "Annotate এর মাধ্যমে Text সম্পর্কে অতিরিক্ত তথ্য দেয়া হয়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Annotate এর মাধ্যমে Text সম্পর্কে অতিরিক্ত তথ্য দেয়া হয় । আর Caption এর মাধ্যমে Photograph এর সম্পর্কে অতিরিক্ত তথ্য দেয়া হয় ।"
+  },
+  {
+    "key": "annoyed",
+    "word": "Annoyed",
+    "bengaliMeaning": "বিরক্ত",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Rude"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Lenient = Kind – দয়া মায়া প্রবণ । Annoyed = Rude – বিরক্ত । Harsh – কঠোর ।"
+  },
+  {
+    "key": "annul",
+    "word": "Annul",
+    "bengaliMeaning": "আইন, চুক্তি ইত্যাদি বাতিল হওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Annul – আইন, চুক্তি ইত্যাদি বাতিল হওয়া । | Exotic – বিদেশী । Lucid – স্পষ্ট ।"
+  },
+  {
+    "key": "anomalous",
+    "word": "Anomalous",
+    "bengaliMeaning": "ব্যতিক্রমী, সচরাচর",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Anomalous – ব্যতিক্রমী, সচরাচর । Vicious – দূষিত, কুলষিত ।"
+  },
+  {
+    "key": "anonymous",
+    "word": "Anonymous",
+    "bengaliMeaning": "নামহীন।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Anonymous – নামহীন। Identity – ব্যক্তিগত পরিচয়।"
+  },
+  {
+    "key": "antagonism",
+    "word": "Antagonism",
+    "bengaliMeaning": "প্রতিদ্বন্দ্বিতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Antagonism – প্রতিদ্বন্দ্বিতা । Amateur – অপেশাদার, সৌখিন ।"
+  },
+  {
+    "key": "anthropology",
+    "word": "Anthropology",
+    "bengaliMeaning": "Human Kind's Development সংক্রান্ত বিদ্যা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Anthropology – Human Kind's Development সংক্রান্ত বিদ্যা । Biology – Life System সংক্রান্ত বিদ্যা ।"
+  },
+  {
+    "key": "antibiotic",
+    "word": "Antibiotic",
+    "bengaliMeaning": "জীবাণু-নাশক।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Antibiotic – জীবাণু-নাশক। Coagulant – জমাট বাঁধাতে সাহায্যকারক।"
+  },
+  {
+    "key": "anticipated",
+    "word": "Anticipated",
+    "bengaliMeaning": "বুঝতে পারা; পূর্ব হতেই আন্দাজ করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Primitive = Primeval – পুরানো। Anticipated – বুঝতে পারা; পূর্ব হতেই আন্দাজ করা।"
+  },
+  {
+    "key": "antidote",
+    "word": "Antidote",
+    "bengaliMeaning": "টীকা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Antidote – টীকা । Tonic – শক্তিবর্ধক । Lethargy – ক্লান্তি ।"
+  },
+  {
+    "key": "antipathy",
+    "word": "Antipathy",
+    "bengaliMeaning": "তীব্র ঘৃণা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Hatred – ঘৃণা । Antipathy – তীব্র ঘৃণা ।"
+  },
+  {
+    "key": "anxiety",
+    "word": "Anxiety",
+    "bengaliMeaning": "উদ্বিগ্ন, দুশ্চিন্তা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Anxiety – উদ্বিগ্ন, দুশ্চিন্তা । Worry – উদ্বেগ, আকুলতা ।"
+  },
+  {
+    "key": "apartheid",
+    "word": "Apartheid",
+    "bengaliMeaning": "জাতিগত বৈষম্য",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Apartheid – জাতিগত বৈষম্য । Controlling – নিয়ন্ত্রণমূলক ।"
+  },
+  {
+    "key": "apathetic",
+    "word": "Apathetic",
+    "bengaliMeaning": "উদাসীন; আগ্রহহীন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Apathetic – উদাসীন; আগ্রহহীন । | Indifferent – উদাসীন ।"
+  },
+  {
+    "key": "apex",
+    "word": "Apex",
+    "bengaliMeaning": "চূড়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Apex = চূড়া ।"
+  },
+  {
+    "key": "apiary",
+    "word": "Apiary",
+    "bengaliMeaning": "মৌচাক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Ranch – ঘোড়াশাল; চারণভূমি । Apiary – মৌচাক ।"
+  },
+  {
+    "key": "apologize",
+    "word": "Apologize",
+    "bengaliMeaning": "মাফ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Forgive – ক্ষমা করা । Apologize – মাফ করা ।"
+  },
+  {
+    "key": "apology for",
+    "word": "Apology for",
+    "bengaliMeaning": "কোন কারণে ক্ষমা চাওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Apology to – কারো কাছে ক্ষমা চাওয়া । Apology for – কোন কারণে ক্ষমা চাওয়া ।"
+  },
+  {
+    "key": "apology to",
+    "word": "Apology to",
+    "bengaliMeaning": "কারো কাছে ক্ষমা চাওয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Apology to – কারো কাছে ক্ষমা চাওয়া । Apology for – কোন কারণে ক্ষমা চাওয়া ।"
+  },
+  {
+    "key": "appall",
+    "word": "Appall",
+    "bengaliMeaning": "আতঙ্কিত করা; মর্মাহত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Appall – আতঙ্কিত করা; মর্মাহত করা । Dismay – বিষণ্ণ করা; নিরাপদ করা ।"
+  },
+  {
+    "key": "appeared to be",
+    "word": "Appeared to be",
+    "bengaliMeaning": "প্রতীয়মান হয়েছিল",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Hanker after – কিছুর জন্য অত্যন্ত লোভ পোষণ করা । | Appeared to be – প্রতীয়মান হয়েছিল ।"
+  },
+  {
+    "key": "applaud",
+    "word": "Applaud",
+    "bengaliMeaning": "করতালি দিয়ে অভিনন্দন ;সমর্থন জানানো ; প্রশংসা করা",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Praise"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Applaud – করতালি দিয়ে অভিনন্দন ;সমর্থন জানানো ; প্রশংসা করা ।"
+  },
+  {
+    "key": "apple of discard",
+    "word": "Apple of discard",
+    "bengaliMeaning": "বিরোধের বস্তু / কারণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Apple of discard – বিরোধের বস্তু / কারণ ।"
+  },
+  {
+    "key": "apposite",
+    "word": "Apposite",
+    "bengaliMeaning": "সঠিক, যথার্থ",
+    "englishNote": "Very appropriate",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Apposite = Very appropriate – সঠিক, যথার্থ । Hostile – শত্রুতাপূর্ণ ।"
+  },
+  {
+    "key": "appraisal",
+    "word": "Appraisal",
+    "bengaliMeaning": "কোন কিছুর মূল্য পরিমাপ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Estimate of the value – কোন কিছুর মূল্য পরিমাপ করা । Appraisal – কোন কিছুর মূল্য পরিমাপ করা ।"
+  },
+  {
+    "key": "appraise",
+    "word": "Appraise",
+    "bengaliMeaning": "যাচাই বা মূল্য নিরূপণ করা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Evaluate"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Appraise = Evaluate – যাচাই বা মূল্য নিরূপণ করা।"
+  },
+  {
+    "key": "appreciate",
+    "word": "Appreciate",
+    "bengaliMeaning": "প্রশংসা করা, মূল্য বৃদ্ধি করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Frown – ভ্রুকুটি/তিরস্কার করা । Appreciate – প্রশংসা করা, মূল্য বৃদ্ধি করা ।"
+  },
+  {
+    "key": "approximation",
+    "word": "Approximation",
+    "bengaliMeaning": "প্রায় সঠিক পরিমাণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Paraphrase – কোনো লেখাকে অন্যভাষায় প্রকাশ করা । Approximation – প্রায় সঠিক পরিমাণ ।"
+  },
+  {
+    "key": "arbitrary",
+    "word": "Arbitrary",
+    "bengaliMeaning": "স্বৈরাচারী",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Indiscriminate",
+      "Capricious"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Transient – ক্ষণস্থায়ী । Poignant – দুঃখ উদ্রেককারী, দ্রুত বোঝা যায় এমন । Arbitrary – স্বৈরাচারী ।"
+  },
+  {
+    "key": "arbitrate",
+    "word": "Arbitrate",
+    "bengaliMeaning": "সালিস দ্বারা নিষ্পত্তি করা; মধ্যস্থতা করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Arbitrate – সালিস দ্বারা নিষ্পত্তি করা; মধ্যস্থতা করা । | Commingle – সহমিশ্রিত করা ।"
+  },
+  {
+    "key": "arc",
+    "word": "Arc",
+    "bengaliMeaning": "বৃত্তচাপ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Segment – অংশ । Arc – বৃত্তচাপ ।"
+  },
+  {
+    "key": "archaeology",
+    "word": "Archaeology",
+    "bengaliMeaning": "প্রত্নতত্ত্ব বিদ্যা বলে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Archaeology – প্রত্নতত্ত্ব বিদ্যা বলে ।"
+  },
+  {
+    "key": "archaic",
+    "word": "Archaic",
+    "bengaliMeaning": "প্রাচীন; সেকেলে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Criticism – শিল্প-সাহিত্য সমালোচনা; খুঁতসন্ধান । | Archaic – প্রাচীন; সেকেলে ।"
+  },
+  {
+    "key": "archivist",
+    "word": "Archivist",
+    "bengaliMeaning": "সংরক্ষক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Archivist – সংরক্ষক । Abacus – গণনা যন্ত্র । Sextant – জাহাজ/ বিমানের অবস্থান নির্ণয়ের যন্ত্র ।"
+  },
+  {
+    "key": "ardent",
+    "word": "Ardent",
+    "bengaliMeaning": "অত্যন্ত আগ্রহী।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ardent – অত্যন্ত আগ্রহী। Eager – আগ্রহী।"
+  },
+  {
+    "key": "arduous",
+    "word": "Arduous",
+    "bengaliMeaning": "কষ্টসাধ্য পরিশ্রমসাধ্য কিছু",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Onerous"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Endearing = সহানুভূতির উদ্রেক করে এমন । Arduous = Onerous = কষ্টসাধ্য পরিশ্রমসাধ্য কিছু ।"
+  },
+  {
+    "key": "aristocracy",
+    "word": "Aristocracy",
+    "bengaliMeaning": "অভিজাত বংশের লোক; অভিজাতশ্রেণী",
+    "englishNote": "A government by the nobles",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Aristocracy = A government by the nobles – অভিজাত বংশের লোক; অভিজাতশ্রেণী ।"
+  },
+  {
+    "key": "aristocratic",
+    "word": "Aristocratic",
+    "bengaliMeaning": "অভিজাত; আভিজাত্যপূর্ণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Outline – আকার বা সীমানা চিহ্নিতকারী রেখা; রূপরেখা । Aristocratic – অভিজাত; আভিজাত্যপূর্ণ ।"
+  },
+  {
+    "key": "aromatic",
+    "word": "Aromatic",
+    "bengaliMeaning": "সুগন্ধময়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Aromatic – সুগন্ধময় ।"
+  },
+  {
+    "key": "arouse",
+    "word": "Arouse",
+    "bengaliMeaning": "উত্তেজিত করা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Provoke"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Arouse = Provoke – উত্তেজিত করা।"
+  },
+  {
+    "key": "arrhythmic",
+    "word": "Arrhythmic",
+    "bengaliMeaning": "অনিয়মিত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Separate – বিভক্ত; পৃথক; বিচ্ছিন্ন; আলাদা । | Arrhythmic – অনিয়মিত ।"
+  },
+  {
+    "key": "arrogance",
+    "word": "Arrogance",
+    "bengaliMeaning": "ঔদ্ধত্য; অহংকার",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Blemish – দাগ বা ত্রুটি; নৈতিক ত্রুটি; দোষ বা কলঙ্ক । | Arrogance – ঔদ্ধত্য; অহংকার ।"
+  },
+  {
+    "key": "artery",
+    "word": "Artery",
+    "bengaliMeaning": "আর Artery শিরা / ধমনী এর মধ্যে দিয়ে Blood যায়",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "analogy",
+    "sampleRaw": "Conduit নল /Pipe এর মধ্যে দিয়ে Water যায় । আর Artery শিরা / ধমনী এর মধ্যে দিয়ে Blood যায় ।"
+  },
+  {
+    "key": "articulate",
+    "word": "Articulate",
+    "bengaliMeaning": "স্পষ্টভাবে উচ্চারণ করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Articulate – স্পষ্টভাবে উচ্চারণ করা। Express – প্রকাশ করা।"
+  },
+  {
+    "key": "artless",
+    "word": "Artless",
+    "bengaliMeaning": "সরল, কৌশলহীন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Sly – চতুর, ধূর্ত । Artless – সরল, কৌশলহীন ।"
+  },
+  {
+    "key": "ascent",
+    "word": "Ascent",
+    "bengaliMeaning": "আরোহণ।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Climb"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Ascent = Climb – আরোহণ।"
+  },
+  {
+    "key": "asia",
+    "word": "Asia",
+    "bengaliMeaning": "এভাবে Asia হলো একটি Continent",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "analogy",
+    "sampleRaw": "Earth (পৃথিবী) হলো একটি Planet (গ্রহ) । May হলো একটি Month. এভাবে Asia হলো একটি Continent."
+  },
+  {
+    "key": "aspersion",
+    "word": "Aspersion",
+    "bengaliMeaning": "অযৌক্তিক মন্তব্য, তিরস্কার করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Cast aspersion on – নিন্দা করা । Tout – প্রশংসা, দালালি করা । Aspersion – অযৌক্তিক মন্তব্য, তিরস্কার করা ।"
+  },
+  {
+    "key": "aspire",
+    "word": "Aspire",
+    "bengaliMeaning": "ইচ্ছা পোষণ করা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Wish"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Aspire = Wish – ইচ্ছা পোষণ করা।"
+  },
+  {
+    "key": "assent to",
+    "word": "Assent to",
+    "bengaliMeaning": "কোন কিছুতে official বা formal অনুমোদন দেয়া; সম্মত হওয়া; সম্মতি দেয়া",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "Assent to – কোন কিছুতে official বা formal অনুমোদন দেয়া; সম্মত হওয়া; সম্মতি দেয়া ।"
+  },
+  {
+    "key": "assert",
+    "word": "Assert",
+    "bengaliMeaning": "দৃঢ়ভাবে কোন কিছু বলা।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Affirm"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Assert = Affirm- দৃঢ়ভাবে কোন কিছু বলা। Deny – দৃঢ়ভাবে অস্বীকার করা।"
+  },
+  {
+    "key": "assiduous",
+    "word": "Assiduous",
+    "bengaliMeaning": "অধ্যবসায়ী / কঠোর পরিশ্রমী।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Assiduous – অধ্যবসায়ী / কঠোর পরিশ্রমী।"
+  },
+  {
+    "key": "assimilate",
+    "word": "Assimilate",
+    "bengaliMeaning": "(ভাব; চিন্তা ইত্যাদি) আত্মস্থ করা; নিজের করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Assimilate – (ভাব; চিন্তা ইত্যাদি) আত্মস্থ করা; নিজের করা। Adhere – লেগে থাকা ।"
+  },
+  {
+    "key": "assuage",
+    "word": "Assuage",
+    "bengaliMeaning": "কমানো/প্রশমিত করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Assuage – কমানো/প্রশমিত করা । Irritate – বিরক্ত কর, উত্ত্যক্ত করা ।"
+  },
+  {
+    "key": "assume",
+    "word": "Assume",
+    "bengaliMeaning": "অনুমান করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Assume – অনুমান করা ।"
+  },
+  {
+    "key": "assumed",
+    "word": "Assumed",
+    "bengaliMeaning": "অনুমান করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Hypothetical – প্রমাণিত নয় এমন জিনিস। Assumed – অনুমান করা।"
+  },
+  {
+    "key": "astute",
+    "word": "Astute",
+    "bengaliMeaning": "চতুর, তীক্ষ্ণবুদ্ধি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Astute – চতুর, তীক্ষ্ণবুদ্ধি । Wisdom – জ্ঞান, প্রজ্ঞা । Expeditious – দ্রুত কার্যকর, বেশ গতিশীল ।"
+  },
+  {
+    "key": "asylum",
+    "word": "Asylum",
+    "bengaliMeaning": "আশ্রয়, নিরাপত্তা",
+    "englishNote": "A place that provides refuge",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Asylum = A place that provides refuge – আশ্রয়, নিরাপত্তা"
+  },
+  {
+    "key": "at bottom",
+    "word": "At bottom",
+    "bengaliMeaning": "প্রকৃতপক্ষে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "phrase",
+    "sampleRaw": "At bottom – প্রকৃতপক্ষে ।"
+  },
+  {
+    "key": "at large",
+    "word": "At Large",
+    "bengaliMeaning": "স্বাধীন",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Free"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "At Large = Free – স্বাধীন ।"
+  },
+  {
+    "key": "atheist",
+    "word": "Atheist",
+    "bengaliMeaning": "নাস্তিক",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Doubt = সংশয়; অনিশ্চয়তা; সন্দেহ করা । Atheist = নাস্তিক ।"
+  },
+  {
+    "key": "attentive",
+    "word": "Attentive",
+    "bengaliMeaning": "মনোযোগী",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Attentive – মনোযোগী । Officious – দৃষ্টিকটুভাবে মনোযোগী । Interference – বাধা দেওয়া ।"
+  },
+  {
+    "key": "attenuate",
+    "word": "Attenuate",
+    "bengaliMeaning": "উপশম করা, পাতলা করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Attenuate – উপশম করা, পাতলা করা । Strengthen – শক্তিশালী, মোটা করা ।"
+  },
+  {
+    "key": "attitude",
+    "word": "Attitude",
+    "bengaliMeaning": "মনোভাব",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Attitude – মনোভাব । Nastiness – ঘৃণা ।"
+  },
+  {
+    "key": "attract",
+    "word": "Attract",
+    "bengaliMeaning": "আকর্ষণ করা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Repel – তাড়িয়ে দেওয়া । | Attract – আকর্ষণ করা ।"
+  },
+  {
+    "key": "attribute",
+    "word": "Attribute",
+    "bengaliMeaning": "আরোপ করা, গুণ, ধর্ম",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Impute – আরোপ করা । Attribute – আরোপ করা, গুণ, ধর্ম ।"
+  },
+  {
+    "key": "attrition",
+    "word": "Attrition",
+    "bengaliMeaning": "ক্ষয়; পরস্পর ঘর্ষণ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Venation – শিরাবিন্যাস – Attrition – ক্ষয়; পরস্পর ঘর্ষণ । Diminution – হ্রাসপ্রাপ্তি, অবনতি ।"
+  },
+  {
+    "key": "audacious",
+    "word": "Audacious",
+    "bengaliMeaning": "অশান্ত / ধৃষ্ট",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Implacbable"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Audacious = Implacbable – অশান্ত / ধৃষ্ট ।"
+  },
+  {
+    "key": "augur",
+    "word": "Augur",
+    "bengaliMeaning": "ভবিষ্যৎবাণী করা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Augur – ভবিষ্যৎবাণী করা।"
+  },
+  {
+    "key": "austere",
+    "word": "Austere",
+    "bengaliMeaning": "সাধারন",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Austere – সাধারন । Luxurious – বিলাসবহুল ।"
+  },
+  {
+    "key": "authentic",
+    "word": "Authentic",
+    "bengaliMeaning": "খাঁটি",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Authentic – খাঁটি । Counterfeit – ভেজাল ।"
+  },
+  {
+    "key": "author : copyright",
+    "word": "Author : Copyright",
+    "bengaliMeaning": "Author তার লেখাকে Copyright এর মাধ্যমে নকল হতে রক্ষা করে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "analogy",
+    "sampleRaw": "Author তার লেখাকে Copyright এর মাধ্যমে Inventor আবিস্কারকে Patent এর মাধ্যমে নকল হতে রক্ষা করে ।"
+  },
+  {
+    "key": "autobiography",
+    "word": "Autobiography",
+    "bengaliMeaning": "নিজের জীবনী নিজে লেখা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Autobiography = নিজের জীবনী নিজে লেখা । Biography = অন্য কেউ অন্যের জীবনী লেখা ।"
+  },
+  {
+    "key": "autonomous",
+    "word": "Autonomous",
+    "bengaliMeaning": "স্বায়ত্তশাসিত",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "Self-governing"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "vocab",
+    "sampleRaw": "Autonomous = Self-governing – স্বায়ত্তশাসিত ।"
+  },
+  {
+    "key": "avarice",
+    "word": "Avarice",
+    "bengaliMeaning": "লোভ; লালসা; স্পৃহা; কৃপণতা",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Avarice – লোভ; লালসা; স্পৃহা; কৃপণতা ।"
+  },
+  {
+    "key": "aver",
+    "word": "Aver",
+    "bengaliMeaning": "দৃঢ় কণ্ঠে স্বীকার করা / নিশ্চয়তা সহকারে বলা।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Aver – দৃঢ় কণ্ঠে স্বীকার করা / নিশ্চয়তা সহকারে বলা। Deny – অস্বীকার করা।"
+  },
+  {
+    "key": "avidly",
+    "word": "Avidly",
+    "bengaliMeaning": "লোলুপ দৃষ্টিতে",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Avidly – লোলুপ দৃষ্টিতে । Earnestly – করজোরে; আন্তরিকভাবে ।"
+  },
+  {
+    "key": "bad for",
+    "word": "Bad for",
+    "bengaliMeaning": "অসুস্থ; পীড়িত",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Bad for – অসুস্থ; পীড়িত । Depart from – প্রস্থান করা; চলে যাওয়া ।"
+  },
+  {
+    "key": "balance",
+    "word": "Balance",
+    "bengaliMeaning": "ভারসাম্যপূর্ণ।",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Distort – বিকৃত করা। Twist – সংকুচিত করা, মোচড়ানো। Harmonize – মিল করা। Balance – ভারসাম্যপূর্ণ।"
+  },
+  {
+    "key": "ball to the wall",
+    "word": "Ball to the wall",
+    "bengaliMeaning": "পুরোদমে।",
+    "englishNote": "",
+    "synonymsFromBook": [
+      "In full force"
+    ],
+    "antonymsFromBook": [],
+    "entryType": "idiom",
+    "sampleRaw": "Ball to the wall = In full force – পুরোদমে।"
+  },
+  {
+    "key": "balmy",
+    "word": "Balmy",
+    "bengaliMeaning": "স্নিগ্ধ",
+    "englishNote": "",
+    "synonymsFromBook": [],
+    "antonymsFromBook": [],
+    "entryType": "word",
+    "sampleRaw": "Debonair – সদা হাসি খুশি । Balmy – স্নিগ্ধ ।"
+  }
+]
