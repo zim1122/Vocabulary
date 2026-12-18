@@ -337,7 +337,7 @@ export default function LearnBatchPage({ params }) {
 
       {/* MODE 1: FLASHCARDS */}
       {mode === "flashcards" && currentCard && (
-        <div className="max-w-2xl mx-auto space-y-2.5">
+        <div className="max-w-4xl mx-auto space-y-2.5">
           <div className="flex items-center justify-between text-xs text-slate-500">
             <span>
               Card {cardIdx + 1} of {words.length} (Press Space to flip, ←/→ to navigate)
@@ -355,15 +355,19 @@ export default function LearnBatchPage({ params }) {
 
           <div
             onClick={() => setFlipped((f) => !f)}
-            className="perspective-1000 cursor-pointer select-none h-[260px] sm:h-[280px]"
+            className="perspective-1000 cursor-pointer select-none"
           >
             <div
-              className={`relative w-full h-full transition-transform duration-500 preserve-3d ${
+              className={`grid w-full transition-transform duration-500 preserve-3d ${
                 flipped ? "rotate-y-180" : ""
               }`}
             >
               {/* Front */}
-              <Card className="absolute inset-0 backface-hidden p-4 sm:p-6 flex flex-col justify-between">
+              <Card
+                className={`col-start-1 row-start-1 backface-hidden min-h-[240px] p-5 sm:p-6 flex flex-col justify-between ${
+                  flipped ? "pointer-events-none" : ""
+                }`}
+              >
                 <div className="flex items-center justify-between">
                   <ContentOriginBadge
                     kind={currentCard.isAdditionalExamVocab ? "additional_learning" : "original_book"}
@@ -396,7 +400,11 @@ export default function LearnBatchPage({ params }) {
               </Card>
 
               {/* Back */}
-              <Card className="absolute inset-0 backface-hidden rotate-y-180 p-4 sm:p-5 flex flex-col justify-between overflow-y-auto">
+              <Card
+                className={`col-start-1 row-start-1 backface-hidden rotate-y-180 p-4 sm:p-5 flex flex-col justify-between gap-2.5 ${
+                  !flipped ? "pointer-events-none" : ""
+                }`}
+              >
                 <div className="flex justify-between items-center">
                   <span className="font-bold text-lg">{currentCard.headword}</span>
                   <Badge color="blue">
@@ -406,45 +414,46 @@ export default function LearnBatchPage({ params }) {
                   </Badge>
                 </div>
 
-                <div className="space-y-2 my-1.5 text-sm">
-                  <div className="p-2.5 rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900">
-                    <p className="text-[11px] font-bold uppercase text-blue-700 dark:text-blue-400">
-                      Original Book Meaning
-                    </p>
-                    <p className="font-bengali text-base font-semibold mt-0.5">
-                      {currentCard.originalContent?.bengaliMeaning ||
-                        currentCard.enrichment?.englishDefinition}
-                    </p>
-                  </div>
+                <div className="px-3 py-2 rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900">
+                  <p className="text-[11px] font-bold uppercase text-blue-700 dark:text-blue-400">
+                    Original Book Meaning
+                  </p>
+                  <p className="font-bengali text-sm sm:text-base font-semibold mt-0.5">
+                    {currentCard.originalContent?.bengaliMeaning ||
+                      currentCard.enrichment?.englishDefinition}
+                  </p>
+                </div>
 
-                  <div>
-                    <p className="text-xs text-slate-500 font-semibold uppercase">Definition</p>
-                    <p>{currentCard.enrichment?.englishDefinition}</p>
-                  </div>
+                <p className="text-xs sm:text-sm leading-snug">
+                  <span className="text-[11px] text-slate-500 font-semibold uppercase mr-1.5">
+                    Definition:
+                  </span>
+                  {currentCard.enrichment?.englishDefinition}
+                </p>
 
-                  <div className="flex flex-wrap gap-1.5">
-                    {(currentCard.enrichment?.synonyms || []).slice(0, 4).map((s) => (
-                      <Badge key={s} color="emerald">
-                        = {s}
-                      </Badge>
-                    ))}
-                    {(currentCard.enrichment?.antonyms || []).slice(0, 3).map((a) => (
-                      <Badge key={a} color="rose">
-                        ≠ {a}
-                      </Badge>
-                    ))}
-                  </div>
+                <div className="flex flex-wrap gap-1.5">
+                  {(currentCard.enrichment?.synonyms || []).slice(0, 4).map((s) => (
+                    <Badge key={s} color="emerald">
+                      = {s}
+                    </Badge>
+                  ))}
+                  {(currentCard.enrichment?.antonyms || []).slice(0, 3).map((a) => (
+                    <Badge key={a} color="rose">
+                      ≠ {a}
+                    </Badge>
+                  ))}
+                </div>
 
-                  <div className="text-xs space-y-1">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs">
+                  <div className="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 space-y-0.5">
                     <p className="italic">&ldquo;{currentCard.enrichment?.exampleSentence}&rdquo;</p>
                     <p className="font-bengali text-slate-500">
                       {currentCard.enrichment?.exampleBengaliTranslation}
                     </p>
                   </div>
-
-                  <p className="text-xs font-bengali text-violet-700 dark:text-violet-300">
+                  <div className="px-3 py-2 rounded-xl bg-violet-50/70 dark:bg-violet-950/30 border border-violet-200/70 dark:border-violet-900/60 font-bengali text-violet-800 dark:text-violet-300">
                     <strong>Memory Trick:</strong> {currentCard.enrichment?.mnemonic}
-                  </p>
+                  </div>
                 </div>
               </Card>
             </div>
