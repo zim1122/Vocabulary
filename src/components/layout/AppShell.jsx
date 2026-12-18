@@ -43,6 +43,7 @@ export function AppShell({ children }) {
   const { theme, toggleTheme, user, authenticated, logout } = useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [quickQuery, setQuickQuery] = useState("");
+  const isCompactStudyRoute = pathname.startsWith("/learn/") || pathname === "/revision";
 
   function handleQuickSearch(e) {
     e.preventDefault();
@@ -55,7 +56,7 @@ export function AppShell({ children }) {
     <div className="min-h-screen flex bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
       {/* Desktop Sidebar */}
       <aside className="hidden lg:flex lg:w-64 lg:flex-col lg:fixed lg:inset-y-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 z-30">
-        <div className="h-16 px-5 flex items-center gap-3 border-b border-slate-200 dark:border-slate-800">
+        <div className="h-14 px-5 flex items-center gap-3 border-b border-slate-200 dark:border-slate-800">
           <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-sm">
             <GraduationCap className="w-5 h-5" />
           </div>
@@ -130,7 +131,7 @@ export function AppShell({ children }) {
       {/* Main Column */}
       <div className="flex-1 lg:pl-64 flex flex-col min-w-0">
         {/* Top Bar */}
-        <header className="sticky top-0 z-20 h-16 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-slate-200 dark:border-slate-800 px-4 lg:px-8 flex items-center justify-between gap-3">
+        <header className="sticky top-0 z-20 h-14 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-slate-200 dark:border-slate-800 px-4 lg:px-8 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 lg:hidden">
             <button
               onClick={() => setMobileMenuOpen((v) => !v)}
@@ -182,7 +183,7 @@ export function AppShell({ children }) {
 
         {/* Mobile Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden fixed inset-0 top-16 z-40 bg-white dark:bg-slate-900 p-4 overflow-y-auto space-y-3">
+          <div className="lg:hidden fixed inset-0 top-14 z-40 bg-white dark:bg-slate-900 p-4 overflow-y-auto space-y-3">
             <form onSubmit={handleQuickSearch} className="flex gap-2">
               <input
                 type="text"
@@ -214,7 +215,13 @@ export function AppShell({ children }) {
           </div>
         )}
 
-        <main className="flex-1 p-4 sm:p-6 lg:p-8 pb-24 lg:pb-10 max-w-7xl w-full mx-auto">
+        <main
+          className={`flex-1 max-w-7xl w-full mx-auto ${
+            isCompactStudyRoute
+              ? "px-4 pt-2.5 pb-24 sm:px-6 sm:pt-3 lg:px-8 lg:pt-3.5 lg:pb-8"
+              : "p-4 sm:p-6 lg:p-8 pb-24 lg:pb-10"
+          }`}
+        >
           {children}
         </main>
 

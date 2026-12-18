@@ -133,16 +133,18 @@ export default function RevisionPage() {
   const cw = currentCard?.word;
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-3">
       {/* Header Summary */}
-      <Card className="p-6 space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <Badge color="emerald">SM-2 Spaced Repetition Engine</Badge>
-            <h1 className="text-2xl font-bold mt-2">
-              Revision, Bookmarks & Weak Vocabulary Hub
-            </h1>
-            <p className="text-sm text-slate-500 dark:text-slate-400">
+      <Card className="p-4 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="space-y-0.5">
+            <div className="flex flex-wrap items-center gap-2">
+              <h1 className="text-lg sm:text-xl font-bold">
+                Revision, Bookmarks & Weak Vocabulary Hub
+              </h1>
+              <Badge color="emerald">SM-2 Engine</Badge>
+            </div>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
               Automatically prioritizes words missed in mandatory 10-mark exams and tracks your
               SM-2 memory intervals, difficulty tags, bookmarks, and past exam results.
             </p>
@@ -152,26 +154,26 @@ export default function RevisionPage() {
           </Button>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <div className="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div className="px-3 py-2 flex items-center justify-between rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60">
             <p className="text-xs text-amber-700 dark:text-amber-300">Revision Due Today</p>
-            <p className="text-2xl font-bold text-amber-700 dark:text-amber-300">{dueToday.length}</p>
+            <p className="text-lg font-bold text-amber-700 dark:text-amber-300">{dueToday.length}</p>
           </div>
-          <div className="p-3.5 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800/60">
-            <p className="text-xs text-rose-700 dark:text-rose-300">Difficult / Missed Words</p>
-            <p className="text-2xl font-bold text-rose-700 dark:text-rose-300">
+          <div className="px-3 py-2 flex items-center justify-between rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800/60">
+            <p className="text-xs text-rose-700 dark:text-rose-300">Difficult / Missed</p>
+            <p className="text-lg font-bold text-rose-700 dark:text-rose-300">
               {difficultWords.length}
             </p>
           </div>
-          <div className="p-3.5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800/60">
+          <div className="px-3 py-2 flex items-center justify-between rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800/60">
             <p className="text-xs text-blue-700 dark:text-blue-300">Bookmarked Cards</p>
-            <p className="text-2xl font-bold text-blue-700 dark:text-blue-300">
+            <p className="text-lg font-bold text-blue-700 dark:text-blue-300">
               {bookmarkedWords.length}
             </p>
           </div>
-          <div className="p-3.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60">
-            <p className="text-xs text-emerald-700 dark:text-emerald-300">Exam Attempts Logged</p>
-            <p className="text-2xl font-bold text-emerald-700 dark:text-emerald-300">
+          <div className="px-3 py-2 flex items-center justify-between rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60">
+            <p className="text-xs text-emerald-700 dark:text-emerald-300">Exam Attempts</p>
+            <p className="text-lg font-bold text-emerald-700 dark:text-emerald-300">
               {pastAttempts.length}
             </p>
           </div>
@@ -225,7 +227,7 @@ export default function RevisionPage() {
           ) : (
             <>
               {cw && (
-                <Card className="p-6 sm:p-8 space-y-5 border-2 border-emerald-500/30">
+                <Card className="p-4 sm:p-5 space-y-3 border-2 border-emerald-500/30">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex flex-wrap items-center gap-2">
                       <Badge color="emerald">
@@ -248,10 +250,10 @@ export default function RevisionPage() {
 
                   <div
                     onClick={() => setFlipped((f) => !f)}
-                    className="rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 p-6 sm:p-10 text-center space-y-4 cursor-pointer select-none min-h-[240px] flex flex-col items-center justify-center"
+                    className="rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 p-5 sm:p-6 text-center space-y-3 cursor-pointer select-none min-h-[195px] flex flex-col items-center justify-center"
                   >
                     <div className="flex items-center justify-center gap-3">
-                      <h2 className="text-3xl sm:text-4xl font-extrabold">{cw.headword}</h2>
+                      <h2 className="text-2xl sm:text-3xl font-extrabold">{cw.headword}</h2>
                       <button
                         type="button"
                         onClick={(e) => {
